@@ -1,4 +1,4 @@
-with **Bower**
+Install with **Bower**
 
 ```javascript
 // You can install with
@@ -8,7 +8,7 @@ bower install angular-validation-ghiscoding
 bower install ghiscoding.angular-validation
 ```
 <br/>
-with **NuGet** (see the [NuGet Package Here](http://www.nuget.org/packages/Angular-Validation-Ghiscoding))
+Install with **NuGet** (see the [NuGet Package Here](http://www.nuget.org/packages/Angular-Validation-Ghiscoding))
 ```javascript
 PM> Install-Package Angular-Validation-Ghiscoding
 ```
