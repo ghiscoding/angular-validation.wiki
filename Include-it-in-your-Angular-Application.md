@@ -42,7 +42,7 @@ Angular-Validation requires the element which will use validation to have an htm
 *The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
 
 ###CSS Styling
-You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border. So for my personal config, I use the following CSS:
+You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text. So for my personal config, I use the following CSS:
 ```css
 /* AngularJS Form validation styling */
 .validation.help-block {
