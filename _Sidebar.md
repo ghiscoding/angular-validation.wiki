@@ -2,7 +2,7 @@
     
 * [Angular-Validation Wiki](/ghiscoding/angular-validation/wiki)
 * Installation
-    * [Bower/NuGet Packages](/ghiscoding/angular-validation/wiki/Download-It)
+    * [Bower/NuGet Packages](/ghiscoding/angular-validation/wiki/Download-and-Install-it)
     * [Include it in your Angular Application project](/ghiscoding/angular-validation/wiki/Include-it-in-your-Angular-Application)
     * [Locales (languages)](/ghiscoding/angular-validation/wiki/Locales-(languages))
 * Code Samples
