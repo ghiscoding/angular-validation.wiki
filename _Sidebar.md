@@ -15,7 +15,7 @@
     * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
 * Validators
     * [Available Validator Rules](/ghiscoding/angular-validation/wiki/Available-Validators-(rules))
-    * [Regular Expression (regex)](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex))
+    * [Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex))
 * Misc
     * [Changelog](/ghiscoding/angular-validation/wiki/CHANGELOG)
     * [License](/ghiscoding/angular-validation/wiki/License)
