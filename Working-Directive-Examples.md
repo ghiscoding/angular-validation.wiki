@@ -3,6 +3,8 @@ Let's start with a simple example and then let's get down to real business.
 P.S. For real live sample, see the [live plunker demo](#plunker) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual form with validation is inside `templates/testingFormDirective.html` for a better separation.
 
 *To define the debounce globally (for all form elements), you could use `$scope.$validationOptions = { debounce: 1500 };` or set it independently on each element `<input debounce="1500" ... />`*
+
+####Directive (html)
 ```html
 <!-- example 1 -->
 <!-- optionally add a friendly-name to your elements, will be used in ValidationSummary  -->
