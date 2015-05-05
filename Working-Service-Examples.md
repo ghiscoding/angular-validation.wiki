@@ -1,5 +1,5 @@
 P.S. For real live sample, see the [live demo](#plunker) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual form with validation is inside `templates/testingFormService.html` for a better separation.
-####Service
+####Service (ngController)
 ```javascript
   // start by creating the service
   var myValidation = new validationService();
