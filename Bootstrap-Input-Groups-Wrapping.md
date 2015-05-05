@@ -39,7 +39,7 @@ var myValidation = new validationService();
 // same as html attribute validation-error-to, but camelCase: validationErrorTo
 myValidation.addValidator({
   elmName: 'input2',
-  validationErrorTo: '.errorClassName' // for a DOM
+  validationErrorTo: '.errorClassName' // for a class
 })
 .addValidator({
   elmName: 'input3',
