@@ -1,5 +1,3 @@
-Regular Expressions (Regex)
---------------------
 From the example displayed, I introduce the custom regular expression, there is no limitation on regex itself and you can even use the pipe " | " within it and without being scared of interfering with the other validation filters BUT you have to follow a specific pattern (a writing pattern that is), and if you don't, well it will simply fail. Let's explain how it works...
 
 Regex validation is divided in 4 specific parts (Step #1-4).
