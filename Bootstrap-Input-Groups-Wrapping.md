@@ -36,9 +36,13 @@ Well let's face it, having the `<span>` for error display right after the elemen
 var myValidation = new validationService();
 
 // when defining your validators, you can define the validationErrorTo property
-// same properties as html attribute, but camelCase, validation-error-to  becomes  validationErrorTo
+// same as html attribute validation-error-to, but camelCase: validationErrorTo
 myValidation.addValidator({
   elmName: 'input2',
-  validationErrorTo: '.errorClassName' // for an ID, use '#myErrorId' or simply 'myErrorId'
+  validationErrorTo: '.errorClassName' // for a DOM
+})
+.addValidator({
+  elmName: 'input3',
+  validationErrorTo: '.myErrorId' // for an ID or use '#myErrorId'
 });
 ```
