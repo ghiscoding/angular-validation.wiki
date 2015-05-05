@@ -33,3 +33,11 @@ P.S. For real live sample, see the [live demo](#plunker) or download the Github 
   };
 
 ```
+
+###What to do when default behavior of error element displaying (by Angular-Validation) does not fit your needs?
+In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. Some examples are:
+* Using Bootstrap and `input-group` 
+* We don't want our error right after our element, we want it elsewhere
+* Anything else that does not work with default behavior
+
+For that matter, please look at [Editing Bootstrap Input Groups Wrapping](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
