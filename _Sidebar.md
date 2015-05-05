@@ -1,4 +1,4 @@
 Contents
 * Installation
-    * [Download It](/angular-validation/wiki/Download-It)
-    * [Depedencies](/angular-validation/wiki/Dependencies)
+    * [Download It](/ghiscoding/angular-validation/wiki/Download-It)
+    * [Depedencies](/ghiscoding/angular-validation/wiki/Dependencies)
