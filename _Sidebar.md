@@ -6,7 +6,6 @@
     * [Depedencies](/ghiscoding/angular-validation/wiki/Dependencies)
     * [Include it in your Angular Application project](/ghiscoding/angular-validation/wiki/Include-it-in-your-Angular-Application)
     * [Locales (languages)](/ghiscoding/angular-validation/wiki/Locales-(languages))
-    * [Requirements](/ghiscoding/angular-validation/wiki/Requirements)
 * Code Samples
     * [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
