@@ -60,6 +60,9 @@ P.S. For real live sample, see the [live plunker demo](#plunker) or download the
 <!-- EXCEPTIONS: We could also use our own custom <span> or <div> element when needed, for example input groups wrapper, see next step -->
 ```
 
+###What to do when default creation of error element (by Angular-Validation) does not fit your needs?
+In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. For example:
+
 ###Global Options
 To change default options, you can change the `$scope.$validationOptions`, currently only supporting the `debounce` option but this might expand in the future. These global options can be defined from both the Directive or the Service.
 ```javascript
