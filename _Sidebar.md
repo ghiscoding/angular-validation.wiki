@@ -9,7 +9,7 @@
     * [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
     * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
-    * [Bootstrap Input Group Wrapping - DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
+    * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
     * [Submit and Validation](/ghiscoding/angular-validation/wiki/Form-Submit-and-Validation)
     * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
 * Validators
