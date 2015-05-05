@@ -14,4 +14,4 @@ Huge rewrite to have a better code separation and also adding support to Service
 
 [Validation summary](/ghiscoding/angular-validation/wiki/Validation-Summary) was also recently added to easily show all validation errors that are still active on the form and you can also use 2 ways of dealing with the [Submit](/ghiscoding/angular-validation/wiki/Form-Submit-and-Validation) button.
 
-If you do use it, please click on the Star and add it as a favourite. The more star ratings there is, the more chances it could found by other users as a populate trend. That is the only support I ask you... thanks ;)
+If you do use Angular-Validation, please click on the **Star** and add it as a favourite. The more star ratings there is, the more chances it could found by other users inside the popular trend. That is the only support I ask you... thanks ;)
