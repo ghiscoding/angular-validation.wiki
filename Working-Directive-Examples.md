@@ -1,4 +1,3 @@
-## Some Working Examples (Directive)
 Let's start with a simple example and then let's get down to real business.
 
 P.S. For real live sample, see the [live plunker demo](#plunker) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual form with validation is inside `templates/testingFormDirective.html` for a better separation.
