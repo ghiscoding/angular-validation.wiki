@@ -1,5 +1,6 @@
-**Contents**
-    * [Angular-Validation Wiki](/ghiscoding/angular-validation/wiki)
+**Contents**    
+    
+* [Angular-Validation Wiki](/ghiscoding/angular-validation/wiki)
 * Installation
     * [Download It](/ghiscoding/angular-validation/wiki/Download-It)
     * [Depedencies](/ghiscoding/angular-validation/wiki/Dependencies)
