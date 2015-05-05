@@ -40,3 +40,35 @@ myApp.config(function ($translateProvider) {
 Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
 
 *The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
+
+###CSS Styling
+You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border. So for my personal config, I use the following CSS:
+```css
+/* AngularJS Form validation styling */
+.validation.help-block {
+    color: #E07676;
+    font-style: italic;
+}
+
+/* invalid and (dirty or touched) => red -- CSS3 only */
+input.ng-invalid.ng-dirty:not(:focus),
+input.ng-invalid.ng-touched:not(:focus),
+select.ng-invalid.ng-dirty:not(:focus),
+select.ng-invalid.ng-touched:not(:focus),
+textarea.ng-invalid.ng-dirty:not(:focus),
+textarea.ng-invalid.ng-touched:not(:focus) {
+    border-color: #e74c3c;
+}
+
+/* valid and dirty => green */
+input.ng-valid.ng-dirty,
+select.ng-valid.ng-dirty,
+textarea.ng-valid.ng-dirty {
+    border-color: #2ecc71;
+}
+
+/* error display font italic, text-danger is red in BS */
+.validation.text-danger {
+    font-style: italic;
+}
+```
