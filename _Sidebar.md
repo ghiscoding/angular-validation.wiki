@@ -2,7 +2,7 @@
     
 * [Angular-Validation Wiki](/ghiscoding/angular-validation/wiki)
 * Installation
-    * [Download It](/ghiscoding/angular-validation/wiki/Download-It)
+    * [Bower/NuGet](/ghiscoding/angular-validation/wiki/Download-It)
     * [Depedencies](/ghiscoding/angular-validation/wiki/Dependencies)
 * Code Samples
     * [Directive](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
