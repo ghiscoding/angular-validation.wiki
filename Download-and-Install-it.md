@@ -1,5 +1,3 @@
-Download and Install it
------
 with **Bower**
 
 ```javascript
