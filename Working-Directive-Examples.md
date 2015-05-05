@@ -59,3 +59,11 @@ P.S. For real live sample, see the [live plunker demo](#plunker) or download the
 
 <!-- EXCEPTIONS: We could also use our own custom <span> or <div> element when needed, for example input groups wrapper, see next step -->
 ```
+
+###Global Options
+To change default options, you can change the `$scope.$validationOptions`, currently only supporting the `debounce` option but this might expand in the future. These global options can be defined from both the Directive or the Service.
+```javascript
+myApp.controller('Ctrl', function ($scope) {
+  $scope.$validationOptions = { debounce: 1500 }; // set the debounce globally
+});
+```
