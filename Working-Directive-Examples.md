@@ -65,6 +65,7 @@ P.S. For real live sample, see the [live plunker demo](#plunker) or download the
 ###Display only last error message on each element
 You might find that there is too many error messages showing on your elements, you could then optionally use the following: 
 ```javascript
+// make sure to inject the `validationService` into your controller
 new validationService().setDisplayOnlyLastErrorMsg(true);
 ```
 
