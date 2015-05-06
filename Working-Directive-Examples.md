@@ -62,6 +62,12 @@ P.S. For real live sample, see the [live plunker demo](#plunker) or download the
 <!-- EXCEPTIONS: We could also use our own custom <span> or <div> element when needed, for example input groups wrapper, see next step -->
 ```
 
+###Display only last error message on each element
+You might find that there is too many error messages showing on your elements, you could then optionally use the following: 
+```javascript
+new validationService().setDisplayOnlyLastErrorMsg(true);
+```
+
 ###What to do when default behavior of error element displaying (by Angular-Validation) does not fit your needs?
 In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. Some examples are:
 * Using Bootstrap and `input-group` 
