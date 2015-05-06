@@ -1,8 +1,9 @@
 Let's start with a simple example and then let's get down to real business.
 
-P.S. For real live sample, see the [live plunker demo](#plunker) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual form with validation is inside `templates/testingFormDirective.html` for a better separation.
+P.S. For real live sample, see the [live Plunker demo](http://plnkr.co/jADq7H) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual forms are inside the `\templates\` folder for a better code separation.
 
-*To define the debounce globally (for all form elements), you could use `$scope.$validationOptions = { debounce: 1500 };` or set it independently on each element `<input debounce="1500" ... />`*
+###Requirements
+Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
 
 ####Directive (html)
 ```html
@@ -69,6 +70,13 @@ You might find that there is too many error messages showing on your elements, y
 new validationService().setDisplayOnlyLastErrorMsg(true);
 ```
 
+###Global Options
+To change default options globally, you can use the `$scope.$validationOptions`, it currently only support the `debounce` option but this might expand for more properties in the future. These global options can be defined for both the Directive or the Service.
+```javascript
+myApp.controller('Ctrl', function ($scope) {
+  $scope.$validationOptions = { debounce: 1500 }; // set the debounce globally
+});
+```
 ###What to do when default behavior of error element displaying (by Angular-Validation) does not fit your needs?
 In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. Some examples are:
 * Using Bootstrap and `input-group` 
@@ -76,11 +84,3 @@ In some cases the default behavior (by Angular-Validation) of creating a `<span>
 * Anything else that does not work with default behavior
 
 For that matter, please look at [Editing Bootstrap Input Groups Wrapping](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
-
-###Global Options
-To change default options, you can change the `$scope.$validationOptions`, currently only supporting the `debounce` option but this might expand in the future. These global options can be defined from both the Directive or the Service.
-```javascript
-myApp.controller('Ctrl', function ($scope) {
-  $scope.$validationOptions = { debounce: 1500 }; // set the debounce globally
-});
-```
