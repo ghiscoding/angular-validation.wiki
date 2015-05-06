@@ -9,6 +9,8 @@ The Angular-Validation concept was first introduced with the use `ngDisabled` on
 <button type="submit" ng-click="submitForm()" ng-click="">Save</button>
 ```
 ```javascript
+// make sure to inject the `validationService` into your controller
+
 // Option #2 will need to call the `checkFormValidity()` function checking the form before doing a real submit
 // $validationSummary can be found in 2 variables (depending if your form as a name or not)
 // you can use `checkFormValidity($scope.yourFormName)` or this `checkFormValidity($scope)`
