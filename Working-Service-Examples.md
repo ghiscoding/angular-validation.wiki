@@ -39,7 +39,8 @@ P.S. For real live sample, see the [live demo](#plunker) or download the Github 
 You might find that there is too many error messages showing on your elements, you could then optionally use the following: 
 ```javascript
 // make sure to inject the `validationService` into your controller
-new validationService().setDisplayOnlyLastErrorMsg(true);
+var myValidation = new validationService();
+myValidation.setDisplayOnlyLastErrorMsg(true);
 ```
 
 ###What to do when default behavior of error element displaying (by Angular-Validation) does not fit your needs?
