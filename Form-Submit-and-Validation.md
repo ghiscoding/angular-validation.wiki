@@ -2,16 +2,16 @@ The Angular-Validation concept was first introduced with the use `ngDisabled` on
 
 *You could also use the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) for displaying all errors as a header, footer or anywhere you want to place it*
 ```html
-<!-- Option #1 - disable the submit button -->
-<button type="submit" ng-disabled="form1.$invalid">Save</button>
-
-<!-- Option #2 - click on submit button will call a function -->
+<!-- Option #1 - click on submit button will call a function -->
 <button type="submit" ng-click="submitForm()" ng-click="">Save</button>
+
+<!-- Option #2 - disable the submit button -->
+<button type="submit" ng-disabled="form1.$invalid">Save</button>
 ```
 ```javascript
 // make sure to inject the `validationService` into your Controller
 
-// Option #2 will need to call the `checkFormValidity()` function checking the form before doing a real submit
+// Option #1 will need to call the `checkFormValidity()` function checking the form before doing a real submit
 // $validationSummary can be found in 2 variables (depending if your form as a name or not)
 // you can use `checkFormValidity($scope.yourFormName)` or this `checkFormValidity($scope)`
 // If your form does not have a name attribute, your only choice is `checkFormValidity($scope)`
@@ -26,7 +26,7 @@ $scope.submitForm = function() {
   }
 }
 
-// Option #3 - You could also use the $validationSummary to be displayed after a Submit
+// Option #2 - You could also use the $validationSummary to be displayed after a Submit
 // and prevent it from submitting if any errors remain
 $scope.submit = function (event) {
     if($scope.form1.$invalid) {
