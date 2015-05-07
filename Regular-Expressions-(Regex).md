@@ -2,7 +2,7 @@ From the example displayed, I introduce the custom regular expression, there is 
 
 Regex validation is divided in 4 specific parts (Step #1-4).
 
-Let's use the previous [Examples #5](#examples-directive) and extract the information out of it to see how it works.
+Let's use the previous [Examples #5](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and extract the information out of it to see how it works.
 Step #1-4 are for explanation only, at the end we show the full regex (make sure there is no spaces).
 
 1. Start &amp; end the filter with the following `regex: :regex` which tells the directive where to extract it.
