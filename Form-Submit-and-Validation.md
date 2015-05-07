@@ -1,4 +1,4 @@
-The Angular-Validation concept was first introduced with the use `ngDisabled` on the submit button, but you could also leave the submit button available but run an extra function to check the form validity before proceeding with our submit (that function is available through the ValidationService).
+The Angular-Validation concept was first introduced with the use `ngDisabled` on the submit button, but you could also leave the submit button available but run an extra function to check the form validity before proceeding with our submit (that function is available through the ValidationService as `checkFormValidity()`).
 
 *You could also use the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) for displaying all errors as a header, footer or anywhere you want to place it*
 ```html
