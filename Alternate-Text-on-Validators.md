@@ -26,6 +26,6 @@ myApp.controller('CtrlValidationService', function ($scope, $translate, validati
 
   // Example #3, use $translate as alternate text
   // you can use the $translate.instant() function
-  myValidationService.addValidator('input1', 'min_len:5|required:alt=' + $translate.instant('YOUR_TEXT'))
+  myValidationService.addValidator('input1', 'min_len:5|required:alt=' + $translate.instant('YOUR_TEXT'));
 });
 ```
