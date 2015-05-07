@@ -1,7 +1,6 @@
 Display a validation summary of all the current form errors. Validation summary can be called through 2 properties `$scope.$validationSummary` or `$scope.formName.$validationSummary`(the latter will only work if your html Form object has a name attribute. For example `<form name="form1">` would then have a `$scope.form1.$validationSummary`). 
 
 Each items appearing in the validation summary are holding 3 properties: 
-
 `{ field: 'input1', friendlyName: 'First Name', message 'Field is Required' }`. 
 
 The `friendlyName` only exist if you used the `friendly-name="Your Friendly Name"` attribute on your element. Also note that the `friendly-name` attribute will ONLY be used in the ValidationSummary, so if you do plan to use the ValidationSummary then you would probably want to add a friendly name, otherwise you could skip it.
