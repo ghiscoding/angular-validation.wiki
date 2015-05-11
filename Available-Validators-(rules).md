@@ -66,7 +66,7 @@ All validators are written as `snake_case` but it's up to the user's taste and c
 * `min_num:n` Checks numeric value to be higher or equal than the number (n).
 * `numeric` Only positive numeric value (float, integer).
 * `numeric_signed` Only numeric value (float, integer) can also be signed (-/+).
-* `regex` Ensure it follows a regular expression pattern... please see [Regex](#regex) section
+* `regex` Ensure it follows a regular expression pattern... please see [Regex](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) section
 * `required` Ensures the specified key value exists and is not empty
 * `time` Ensure time follows the format of (hh:mm) or (hh:mm:ss)
 * `url` Check for valid URL or subdomain
