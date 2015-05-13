@@ -1,4 +1,13 @@
 Removing a Validator is only available when you use the Angular-Validation Service, this will not work with the Directive.
+```html
+<!-- Add a remove button in your html -->
+<span class="text-right">
+    <button ng-click="removeInputValidator('input2');">
+        Remove Input2 Validator
+    </button>
+</span>
+```
+and then in Javascript, call the `removeValidator()` function by passing your Form object and input name
 ```javascript
 // you can also remove a Validator with an ngClick or whichever way you prefer by calling .removeValidator()
   $scope.removeInputValidator = function ( elmName ) {
