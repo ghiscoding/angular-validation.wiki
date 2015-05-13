@@ -9,6 +9,9 @@ Removing a Validator is only available when you use the Angular-Validation Servi
 ```
 and then in Javascript, call the `removeValidator()` function by passing your Form object and input name
 ```javascript
+// you need reference to your previous Service variable creation
+var myValidation = new validationService();
+
 // you can also remove a Validator with an ngClick or whichever way you prefer by calling .removeValidator()
   $scope.removeInputValidator = function ( elmName ) {
     // 1st argument is the object holding our $validationSummary `$scope.yourFormName`
