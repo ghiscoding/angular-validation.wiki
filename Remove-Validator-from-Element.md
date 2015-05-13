@@ -9,7 +9,7 @@ Removing a Validator is only available when you defined your Validations through
 ```
 and then in Javascript, call the `removeValidator()` function by passing your Form object and input name
 ```javascript
-// you need reference to your previous Service variable creation
+// you need reference to your previous Service object variable
 var myValidation = new validationService();
 
 // you can also remove a Validator with an ngClick or whichever way you prefer by calling .removeValidator()
