@@ -10,6 +10,7 @@
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
     * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
+    * [Remove Validator](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
     * [Submit and Validation](/ghiscoding/angular-validation/wiki/Form-Submit-and-Validation)
     * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
 * Validators
