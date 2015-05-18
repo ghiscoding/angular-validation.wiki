@@ -16,6 +16,8 @@
 * Validators
     * [Available Validator Rules](/ghiscoding/angular-validation/wiki/Available-Validators-(rules))
     * [Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex))
+* Tests
+    * [End-to-End Tests with Protractor](/ghiscoding/angular-validation/wiki/Tested-with-Protractor)
 * Misc
     * [Changelog](/ghiscoding/angular-validation/wiki/CHANGELOG)
     * [License](/ghiscoding/angular-validation/wiki/License)
