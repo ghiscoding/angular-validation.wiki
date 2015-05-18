@@ -1,4 +1,6 @@
-Removing a Validator can work for both the Directive and the Service but in all situation you need to call it through the controller and for that matter you still need to use the `validationService()`
+Removing a Validator can work for both the Directive and the Service but in all situation you need to call it through the controller and for that matter you still need to use the `validationService` and the call to the `removeValidator()` function by passing your Form object and input name.
+
+For example, we can use a simple button to remove a validator, like so:
 ```html
 <!-- Add a remove button in your html -->
 <span class="text-right">
@@ -7,11 +9,8 @@ Removing a Validator can work for both the Directive and the Service but in all 
     </button>
 </span>
 ```
-and then in Javascript, call the `removeValidator()` function by passing your Form object and input name
+possibly make a remove function inside your controller
 ```javascript
-// you need reference to your previous Service object variable
-var myValidation = new validationService();
-
 // you can also remove a Validator with an ngClick or whichever way you prefer by calling .removeValidator()
   $scope.removeInputValidator = function ( elmName ) {
     // 1st argument is the object holding our $validationSummary `$scope.yourFormName`
@@ -21,3 +20,39 @@ var myValidation = new validationService();
     myValidation.removeValidator($scope.form1, elmName);
   };
 ```
+
+####Directive
+```html
+<!-- a simple input that we want to remove a validator -->
+<form name="form1"
+   <input type="text" name="input1" ng-model="input1" validation="min_len:2|max_len:10|alpha_dash_spaces|required" />
+   <input type="text" name="input2" ng-model="input2" validation="required" />
+</form>
+```
+```javascript
+myApp.controller('CtrlDirective', function($scope, validationService) {
+    // remove a defined validator by the form and element name
+    new validationService().removeValidator($scope.form1, 'input1');
+
+    // or use the removeInputValidator() function as shown over
+});
+```
+
+####Service
+Almost identical, except that you probably already have a reference to your `validationService` object.
+```javascript
+myApp.controller('Ctrlservice', function($scope, validationService) {
+    // you need reference to your previous Service object variable
+    var myValidation = new validationService();
+    myValidation
+        .setGlobalOptions({ debounce: 1500, scope: $scope })
+        .addValidator('input1', 'min_len:2|max_len:10|alpha_dash_spaces|required')
+        .addValidator('input2', 'required')
+
+    // remove a defined validator by the form and element name
+    myValidation.removeValidator($scope.form1, 'input1');
+
+    // or use the removeInputValidator() function as shown over
+});
+```
+
