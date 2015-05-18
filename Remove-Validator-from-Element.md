@@ -1,4 +1,4 @@
-Removing a Validator is only available when you defined your Validations through the **Angular-Validation Service**, this will not work with Validations defined by the Directive (defined in the DOM will not work).
+Removing a Validator can work for both the Directive and the Service but in all situation you need to call it through the controller and for that matter you still need to use the `validationService()`
 ```html
 <!-- Add a remove button in your html -->
 <span class="text-right">
