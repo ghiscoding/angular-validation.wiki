@@ -61,7 +61,7 @@ Same thing but your validator rules are defined in the controller
 It's up to your taste on what to use but I would personally use the error message returned from the server and at same time use the `ng-if ... form1.input1.$processing` to advise the user that something is happening and is taking some time to process. You could also add a loading logo or text while doing this process, the nomenclature is: `yourFormName.yourElementName.$processing`
 ```html
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="alpha|min_len:2|remote:customRemoteValidationCall:alt=Remote error|required" />
+    validation="remote:customRemoteValidationCall|required" />
 <div ng-if="form1.input1.$processing">
      Validating from Server....
 </div>
