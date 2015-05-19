@@ -22,15 +22,42 @@ $scope.customRemoteValidationCall = function() {
 ```
 Then calling it inside the DOM with the Directive would be as easy as declaring another Validator inside your validation declaration (see below). For the error message display, it's preferable to deal with it directly inside your defined function (as we just saw on top) and resolve the promise with an object that will include your error message, for example: `deferred.resolve({ isValid: false, message: 'Server error message.'});` You could also use the alternate text but I would suggest not to and instead use the suggestion I just gave before. Please note that resolving the error message from the server will only show *after* the promise finished, while on the other hand if you decide to use the `alt=`, that would instead show right away (without waiting for server response). 
 
+####Directive
 ```html
 <!-- defining the remote function call by using `remote:` -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="alpha|min_len:2|remote:customRemoteValidationCall:alt=Remote error|required" />
+    validation="remote:customRemoteValidationCall|required" />
 
 <!-- using alternate text but is probably not suggested -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="alpha|min_len:2|remote:customRemoteValidationCall:alt=Remote error|required" />
+    validation="remote:customRemoteValidationCall:alt=Remote error|required" />
+
+<!-- You can combine that with other validators as well -->
+<input type="text" class="form-control" name="input1" ng-model="input1" 
+    validation="alpha|min_len:2|remote:customRemoteValidationCall|required" />
 ```
+
+####Service
+Same thing but your validator rules are defined in the controller
+```javascript
+  // start by creating the service
+  var myValidation = new validationService();
+
+  myValidation.addValidator({
+    elmName: 'input1',
+    scope: $scope,
+    rules: 'remote:customRemoteValidationCall|required'
+  });
+
+  // or combine it with multiple validators
+  myValidation.addValidator({
+    elmName: 'input1',
+    scope: $scope,
+    rules: 'alpha|min_len:2|remote:customRemoteValidationCall|required'
+  });
+```
+
+####Advise user while processing...
 It's up to your taste on what to use but I would personally use the error message returned from the server and at same time use the `ng-if ... form1.input1.$processing` to advise the user that something is happening and is taking some time to process. You could also add a loading logo or text while doing this process, the nomenclature is: `yourFormName.yourElementName.$processing`
 ```html
 <input type="text" class="form-control" name="input1" ng-model="input1" 
