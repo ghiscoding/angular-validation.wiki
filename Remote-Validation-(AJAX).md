@@ -66,3 +66,12 @@ It's up to your taste on what to use but I would personally use the error messag
      Validating from Server....
 </div>
 ```
+or add a Bootstrap progress bar
+```html
+<input type="text" class="form-control" name="input1" ng-model="input1" 
+    validation="remote:customRemoteValidationCall|required" />
+<div ng-if="form1.input1.$processing" class="progress">
+    <div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+    </div>
+</div>
+```
