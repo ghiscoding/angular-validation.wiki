@@ -11,7 +11,7 @@ $scope.customRemoteValidationCall = function() {
       var isValid = ($scope.input1 === "abc") ? true : false;
 
       // you can return a boolean for isValid
-      //deferred.resolve(isValid);
+      deferred.resolve(isValid);
 
       // or you can return an object as { isValid: bool, message: msg }
       deferred.resolve({ isValid: isValid, message: 'Returned error from promise.'});
