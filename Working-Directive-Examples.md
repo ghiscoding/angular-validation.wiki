@@ -71,13 +71,16 @@ new validationService().setDisplayOnlyLastErrorMsg(true);
 ```
 
 ###Global Options
-To change default options globally, you can use the `$scope.$validationOptions`, it currently only support the `debounce` option but this might expand for more properties in the future. These global options can be defined for both the Directive or the Service.
+To change default options globally, you can use the `$scope.$validationOptions`. These global options can be defined for both the Directive and/or the Service.
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
-  $scope.$validationOptions = { debounce: 1500 }; // set the debounce globally
+  $scope.$validationOptions = { 
+    debounce: 1500,                // set the debounce globally
+    preValidateFormElements: false // pre-validate all form elements, false by default
+  }; 
 });
 ```
-###What to do when default behavior of error element displaying (by Angular-Validation) does not fit your needs?
+###What to do when default behavior of error element displaying right after input (by Angular-Validation) does not fit your needs?
 In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. Some examples are:
 * Using Bootstrap and `input-group` 
 * We don't want our error right after our element, we want it elsewhere
