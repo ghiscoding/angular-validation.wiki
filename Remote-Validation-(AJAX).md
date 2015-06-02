@@ -8,8 +8,8 @@ $scope.customRemoteValidationCall = function() {
 
     // probably use $http or any other AJAX service to talk to your server
     /*
-    $http.get('/someUrl').success(function(data, status, headers, config) {
-        return { isValid: data.isValid, message: 'Returned error from promise.'};
+    $http.get('/someUrl').success(function(data) {
+        deferred.resolve({ isValid: data.isValid, message: data.message });
     });
     */
 
