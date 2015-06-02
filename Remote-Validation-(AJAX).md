@@ -16,6 +16,7 @@ $scope.customRemoteValidationCall = function() {
       deferred.resolve(isValid);
 
       // or you can return an object as { isValid: bool, message: msg }
+      // this is to my opinion the best option to use
       deferred.resolve({ isValid: isValid, message: 'Returned error from promise.'});
     }, 1000);
 
