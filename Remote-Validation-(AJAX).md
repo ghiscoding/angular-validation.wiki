@@ -1,6 +1,6 @@
 Required version `1.3.25+`
 
-For a Remote Validation to work, I expect a declared function in your `Controller` that will return a `Promise`. There is 2 ways of resolving a result, but the 2nd option is preferable, see them below.
+For a Remote Validation to work, it is expected that a declared function in your `Controller` will return a `Promise` in all cases. There is 2 ways of resolving a result, but the 2nd option is preferable, see them below.
 ```javascript
 // define a function in your Controller which return a Promise
 $scope.customRemoteValidationCall = function() {
