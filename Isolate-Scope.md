@@ -21,10 +21,10 @@ myApp.controller('Ctrl', function ($scope) {
   var myValidation = new validationService();
 
   // set property of preValidateFormElements (false by default)
-  myValidation.setGlobalOptions({scope: $scope, isolatedScope: yourScope });
+  myValidation.setGlobalOptions({ scope: $scope, isolatedScope: yourScope });
 
   // for the Service you could also directly use the scope property
   // so this would also work
-  myValidation.setGlobalOptions({scope: yourScope });
+  myValidation.setGlobalOptions({ scope: yourScope });
 });
 ```
