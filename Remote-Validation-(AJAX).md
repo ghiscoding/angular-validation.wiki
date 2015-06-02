@@ -13,7 +13,7 @@ $scope.customRemoteValidationCall = function() {
     });
     */
 
-    // For example purpose
+    // For example purposes
     // we simulate a server delay by using a simple setTimeout
     setTimeout(function() {
       // for simple test, let's just make sure user typed "abc"
