@@ -6,7 +6,14 @@ For a Remote Validation to work, it is expected that a declared function in your
 $scope.customRemoteValidationCall = function() {
     var deferred = $q.defer();
 
-    // to simulate a server delay, we add a setTimeout
+    // you would probably use an $http or any other AJAX service you want to talk to your server
+    /*
+    $http.get('/someUrl').success(function(data, status, headers, config) {
+        deferred.resolve({ isValid: data.isValid, message: 'Returned error from promise.'});
+    });
+    */
+
+    // For example purpose, we simulate a server delay by using a simple setTimeout
     setTimeout(function() {
       // you probably want to use an $http.get or whatever AJAX call you want to do
       // for simple test, let's just make sure user typed "abc"
