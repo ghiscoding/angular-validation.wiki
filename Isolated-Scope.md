@@ -1,4 +1,4 @@
-Required version `1.3.27+`
+Since version `1.3.27+`
 
 When you have an isolated scope or when you simply do not know which scope holds your complete Form object. This is especially true when you create a dynamic Form or when you create a Form inside a Modal Window.
 
