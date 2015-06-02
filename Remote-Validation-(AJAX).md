@@ -1,4 +1,4 @@
-Introduced with `version 1.3.25+`
+Introduced with `version 1.3.25`+
 
 For a Remote Validation to work, I expect a declared function in your `Controller` that will return a `Promise`. There is 2 ways of resolving a result, but the 2nd option is preferable, see them below.
 ```javascript
