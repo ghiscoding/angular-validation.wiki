@@ -1,3 +1,5 @@
+Introduced with `version 1.3.27+`
+
 When you have an isolated scope or when you simply do not know which scope holds your complete Form object. This is especially true when you create a dynamic Form or when you create a Form inside a Modal Window.
 
 The problem is more obvious when you want to run the `checkFormValidity()` or get the `$validationSummary`. 
@@ -5,10 +7,12 @@ The problem is more obvious when you want to run the `checkFormValidity()` or ge
 The way to go around this is to alternatively pass your own isolated scope to the Angular-Validation through the global options.
 
 ####Directive
-Change the Angular-Validation default options
+Change the Angular-Validation default options inside your controller with the isolated, for example a Modal Window Controller
 ```javascript
-myApp.controller('Ctrl', function ($scope) {
-  $scope.$validationOptions = { isolatedScope: yourScope }; 
+myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
+
+  // this will replace the scope that Angular-Validation is using
+  $scope.$validationOptions = { isolatedScope: $scope };
 });
 ```
 
@@ -16,15 +20,16 @@ myApp.controller('Ctrl', function ($scope) {
 From the Service you can also change it the following way.
 P.S. This only works when all your elements have been defined by the Angular-Validation Service
 ```javascript
-myApp.controller('Ctrl', function ($scope) {
+myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
+
   // start by creating the service
   var myValidation = new validationService();
 
-  // set property of preValidateFormElements (false by default)
-  myValidation.setGlobalOptions({ scope: $scope, isolatedScope: yourScope });
+  // define the scope and isolatedScope, the scope property always needs to be there
+  myValidation.setGlobalOptions({ scope: $scope, isolatedScope: $scope });
 
   // for the Service you could also directly use the scope property
-  // so this would also work
-  myValidation.setGlobalOptions({ scope: yourScope });
+  // so this would also work and is equivalent
+  myValidation.setGlobalOptions({ scope: $scope });
 });
 ```
