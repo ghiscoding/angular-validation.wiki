@@ -13,9 +13,9 @@ $scope.customRemoteValidationCall = function() {
     });
     */
 
-    // For example purpose, we simulate a server delay by using a simple setTimeout
+    // For example purpose
+    // we simulate a server delay by using a simple setTimeout
     setTimeout(function() {
-      // you probably want to use an $http.get or whatever AJAX call you want to do
       // for simple test, let's just make sure user typed "abc"
       var isValid = ($scope.input1 === "abc") ? true : false;
 
