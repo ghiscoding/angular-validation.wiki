@@ -3,7 +3,7 @@ Since version `1.3.25` but is most stable with version `1.3.27+`
 For a Remote Validation to work, it is expected that a declared function in your `Controller` will return a `Promise` in all cases. There is 2 ways of resolving a result, but the 2nd option is preferable, see them below.
 ```javascript
 // define a function in your Controller which return a Promise
-$scope.customRemoteValidationCall = function() {
+$scope.customRemoteValidationCheck = function() {
     var deferred = $q.defer();
 
     // probably use $http or any other AJAX service to talk to your server
@@ -36,11 +36,11 @@ Then calling it inside the DOM with the Directive would be as easy as declaring 
 ```html
 <!-- defining the remote function call by using `remote:` -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="remote:customRemoteValidationCall|required" />
+    validation="remote:customRemoteValidationCheck|required" />
 
 <!-- or if you use the Controller As alias -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="remote:vm.customRemoteValidationCall|required" />
+    validation="remote:vm.customRemoteValidationCheck|required" />
 
 <!-- using alternate text but is probably not suggested -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
@@ -48,7 +48,7 @@ Then calling it inside the DOM with the Directive would be as easy as declaring 
 
 <!-- You can combine that with other validators as well -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="alpha|min_len:2|remote:customRemoteValidationCall|required" />
+    validation="alpha|min_len:2|remote:customRemoteValidationCheck|required" />
 ```
 
 ####Service
@@ -60,17 +60,17 @@ Same thing but your validator rules are defined in the controller
   myValidation.addValidator({
     elmName: 'input1',
     scope: $scope,
-    rules: 'remote:customRemoteValidationCall|required'
+    rules: 'remote:customRemoteValidationCheck|required'
   });
 
   // or if you use the Controller As alias
-  // rules: 'remote:vm.customRemoteValidationCall|required'
+  // rules: 'remote:vm.customRemoteValidationCheck|required'
 
   // or combine it with multiple validators
   myValidation.addValidator({
     elmName: 'input1',
     scope: $scope,
-    rules: 'alpha|min_len:2|remote:customRemoteValidationCall|required'
+    rules: 'alpha|min_len:2|remote:customRemoteValidationCheck|required'
   });
 ```
 
@@ -78,7 +78,7 @@ Same thing but your validator rules are defined in the controller
 It's up to your taste on what to use but I would personally use the error message returned from the server and at same time use the `ng-if ... form1.input1.$processing` to advise the user that something is happening and is taking some time to process. You could also add a loading logo or text while doing this process, the nomenclature is: `yourFormName.yourElementName.$processing`
 ```html
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="remote:customRemoteValidationCall|required" />
+    validation="remote:customRemoteValidationCheck|required" />
 <div ng-if="form1.input1.$processing">
      Validating from Server....
 </div>
@@ -86,7 +86,7 @@ It's up to your taste on what to use but I would personally use the error messag
 or add a Bootstrap progress bar
 ```html
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="remote:customRemoteValidationCall|required" />
+    validation="remote:customRemoteValidationCheck|required" />
 <div ng-if="form1.input1.$processing" class="progress">
     <div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
     </div>
