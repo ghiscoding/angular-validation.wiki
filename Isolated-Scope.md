@@ -11,7 +11,8 @@ Change the Angular-Validation default options inside your controller with the is
 ```javascript
 myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
 
-  // this will replace the scope that Angular-Validation is using
+  // Modal Window uses it's own isolate scope, so pass it to Angular-Validation 
+  // this will make the $validationSummary and checkFormValidity() to work properly
   $scope.$validationOptions = { isolatedScope: $scope };
 
   // now calling the checkFormValidity() is possible
