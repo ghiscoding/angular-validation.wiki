@@ -16,6 +16,8 @@
     * [Remove a Validator](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
     * [Submit and Validation](/ghiscoding/angular-validation/wiki/Form-Submit-and-Validation)
     * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
+* Demo
+    * [Live Demo on Plunker](http://plnkr.co/jADq7H)
 * Validators
     * [Available Validator Rules](/ghiscoding/angular-validation/wiki/Available-Validators-(rules))
     * [Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex))
