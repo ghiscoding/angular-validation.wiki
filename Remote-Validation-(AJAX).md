@@ -38,7 +38,7 @@ Then calling it inside the DOM with the Directive would be as easy as declaring 
 <input type="text" class="form-control" name="input1" ng-model="input1" 
     validation="remote:customRemoteValidationCall|required" />
 
-<!-- or if you use the As vm alias -->
+<!-- or if you use the Controller As alias -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
     validation="remote:vm.customRemoteValidationCall|required" />
 
@@ -63,7 +63,7 @@ Same thing but your validator rules are defined in the controller
     rules: 'remote:customRemoteValidationCall|required'
   });
 
-  // or if you use the As vm alias
+  // or if you use the Controller As alias
   // rules: 'remote:vm.customRemoteValidationCall|required'
 
   // or combine it with multiple validators
