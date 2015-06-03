@@ -4,7 +4,7 @@ When you have an isolated scope or when you simply do not know which scope holds
 
 The problem is more obvious when you want to run the `checkFormValidity()` or get the `$validationSummary`. 
 
-The way to go around this is to alternatively pass your own isolated scope to the Angular-Validation through the global options.
+The way to go around this is to alternatively pass your own isolated scope to the Angular-Validation through the global options as shown below. Then after that, you could even use `$compileProvider.debugInfoEnabled(false);` without any problems.
 
 ####Directive
 Change the Angular-Validation default options inside your controller with the isolated, for example a Modal Window Controller
@@ -53,4 +53,4 @@ This is kind of a hack, in most cases, passing the isolated scope might actually
 
 `$scope.form1: { $name: "form1", $validationSummary: [], specialNote: "Created by Angular-Validation...." }`
 
-All that to say, the hack make it possible, but please do not use it for anything else and do not post any issues in that regard either.
+All that to say, the hack makes this possible without any problems, but please do not use it for anything else but only for `$validationSummary` and `checkFormValidity()` and the `Angular-Validation` itself... but please do not post any issues saying that it does not hold this or that.
