@@ -44,7 +44,7 @@ Then calling it inside the DOM with the Directive would be as easy as declaring 
 
 <!-- using alternate text but is probably not suggested -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
-    validation="remote:customRemoteValidationCall:alt=Remote error|required" />
+    validation="remote:customRemoteValidationCheck:alt=Remote error|required" />
 
 <!-- You can combine that with other validators as well -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
