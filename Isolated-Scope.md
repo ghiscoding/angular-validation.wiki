@@ -13,6 +13,13 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
 
   // this will replace the scope that Angular-Validation is using
   $scope.$validationOptions = { isolatedScope: $scope };
+
+  // now calling the checkFormValidity() is possible
+  $scope.save = function() {
+    if(new validationService().checkFormValidity($scope.form1)) {
+      // proceed with submit
+    }
+  }
 });
 ```
 
@@ -31,5 +38,12 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
   // for the Service you could also directly use the scope property
   // so this would also work and is equivalent
   myValidation.setGlobalOptions({ scope: $scope });
+
+   // now calling the checkFormValidity() is possible
+   $scope.save = function() {
+    if(new validationService().checkFormValidity($scope.form1)) {
+      // proceed with submit
+    }
+  }
 });
 ```
