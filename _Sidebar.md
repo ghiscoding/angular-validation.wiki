@@ -10,6 +10,7 @@
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
     * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
+    * [Isolated Scope](/ghiscoding/angular-validation/wiki/Isolated-Scope)
     * [PreValidate Form (on page load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
     * [Remove a Validator](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
