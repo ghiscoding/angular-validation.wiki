@@ -92,4 +92,4 @@ or add a Bootstrap progress bar
     </div>
 </div>
 ```
-or even better, make a CSS3 animation as shown on this [StackOverflow answer](http://stackoverflow.com/a/26283602/1212166)
+or even better, make a CSS3 animation as shown on this [StackOverflow answer](http://stackoverflow.com/a/26283602/1212166). You can check the [Live Demo on Plunker](http://plnkr.co/jADq7H), which is showing that, don't forget to update your CSS.
