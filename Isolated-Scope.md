@@ -48,5 +48,5 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
 });
 ```
 
-#####Sepcial Note
+#####Special Note
 This is kind of a hack, in most cases, passing the isolated scope might actually not be the real scope when your Form is declared, and in that case this hack will work but showing the `$scope.form1` in the console will present you with an object that does hold much, it has the `$validationSummary` and the `$name` and a `specialNote` saying that this was created by the Angular-Validation. All that to say, the hack make it possible, but please do not use it for anything else and do not post any issues in that regard either.
