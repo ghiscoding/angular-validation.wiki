@@ -18,6 +18,8 @@
     * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
 * Demo
     * [Live Demo on Plunker](http://plnkr.co/jADq7H)
+* Properties & Options
+    * [Inputs (local options)](/ghiscoding/angular-validation/wiki/Inputs-(local-options))
 * Validators
     * [Available Validator Rules](/ghiscoding/angular-validation/wiki/Available-Validators-(rules))
     * [Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex))
