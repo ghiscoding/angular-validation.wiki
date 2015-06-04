@@ -16,7 +16,7 @@ myApp.controller('Ctrl', function ($scope) {
 });
 ```
 
-
+-------------------------------------
 All of them can also be defined with the Service, but they will only works when all your elements have been defined by the Angular-Validation Service
 ######Service
 ```javascript
