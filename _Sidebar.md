@@ -20,6 +20,7 @@
     * [Live Demo on Plunker](http://plnkr.co/jADq7H)
 * Properties & Options
     * [Inputs (all local options)](/ghiscoding/angular-validation/wiki/Inputs-(local-options))
+    * [Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
 * Validators
     * [Available Validator Rules](/ghiscoding/angular-validation/wiki/Available-Validators-(rules))
     * [Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex))
