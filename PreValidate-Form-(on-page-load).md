@@ -1,4 +1,4 @@
-Since version `1.3.26+`
+Stable since version `1.3.27+`
 
 By default `Angular-Validation` does not display any error at first, at least not until user start typing test in each of the Form Elements. You can change this behavior and display the error right from the beginning by simply change a global option.
 
