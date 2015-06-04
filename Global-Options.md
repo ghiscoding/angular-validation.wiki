@@ -15,3 +15,27 @@ myApp.controller('Ctrl', function ($scope) {
   }; 
 });
 ```
+
+######Service
+NOTE: This only works when all your elements have been defined by the Angular-Validation Service
+```javascript
+myApp.controller('Ctrl', function ($scope) {
+  // start by creating the service
+  var myValidation = new validationService();
+
+  // define the scope and isolatedScope, the scope property always needs to be there
+  myValidation.setGlobalOptions({ 
+    // set the debounce globally  
+    debounce: 1500, 
+
+    // set which scope Angular-Validation will use, mainly for $validationSummary and checkFormValidity()
+    // scope & isolatedScope are equivalent but scope is mandatory while isolatedScope is not, so it is suggested to just use scope:
+    scope: $scope, 
+    isolatedScope: $scope, 
+
+    // pre-validate all form elements, false by default
+    preValidateFormElements: false 
+  });
+
+}); 
+```
