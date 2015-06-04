@@ -14,7 +14,7 @@ myApp.controller('Ctrl', function ($scope) {
 ```
 
 ####Service
-From the Service you can also change it the following way.
+From the Service you can also change it by the following ways.
 P.S. This only works when all your elements have been defined by the Angular-Validation Service
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
