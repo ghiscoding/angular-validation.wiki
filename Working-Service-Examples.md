@@ -40,7 +40,7 @@ Angular-Validation requires the element which will use validation to have an htm
 ```
 
 ###Display only last error message on each element
-You might find that there is too many error messages showing on your elements, you could then optionally use the following: 
+You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
 // make sure to inject the `validationService` into your controller
 var myValidation = new validationService();
