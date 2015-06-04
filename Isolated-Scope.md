@@ -27,7 +27,7 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
 ####Service
 From the Service you can also change it the following way.
 
-P.S. This only works when all your elements have been defined by the Angular-Validation Service
+*P.S. This only works when all your elements have been defined by the Angular-Validation Service*
 ```javascript
 myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
 
