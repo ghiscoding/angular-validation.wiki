@@ -64,10 +64,10 @@ Angular-Validation requires the element which will use validation to have an htm
 ```
 
 ###Display only last error message on each element
-You might find that there is too many error messages showing on your elements, you could then optionally use the following: 
+You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
-// make sure to inject the `validationService` into your controller
-new validationService().setDisplayOnlyLastErrorMsg(true);
+// simply specify it inside your setGlobalOptions
+myValidation.setGlobalOptions({ scope: $scope, displayOnlyLastErrorMsg: false })
 ```
 
 ###Global Options
@@ -76,6 +76,7 @@ To change default options globally, you can use the `$scope.$validationOptions`.
 myApp.controller('Ctrl', function ($scope) {
   $scope.$validationOptions = { 
     debounce: 1500,                // set the debounce globally
+    displayOnlyLastErrorMsg: false // display only last error message on each element (false by default)
     preValidateFormElements: false // pre-validate all form elements, false by default
   }; 
 });
