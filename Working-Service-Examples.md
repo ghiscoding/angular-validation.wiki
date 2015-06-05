@@ -23,7 +23,7 @@ Angular-Validation requires the element which will use validation to have an htm
   //    #1 .addValidtor('myElementName', 'myRules') ... #2 .addValidator({ elmName: 'inputX', rules: 'myRules'})
   // the available object properties are the exact same set as the directive except that they are camelCase
   myValidation
-    .setGlobalOptions({ debounce: 1500, scope: $scope, preValidateFormElements: false })
+    .setGlobalOptions({ debounce: 1500, scope: $scope, preValidateFormElements: false, displayOnlyLastErrorMsg: false })
     .addValidator('input3', 'float_signed|between_num:-0.6,99.5|required')
     .addValidator('input4', 'exact_len:4|regex:YYWW:=^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$:regex|required|integer')
     .addValidator('input5', 'email|required|min_len:6', $translate.instant('EMAIL')); // use 3rd argument for a friendlyName
@@ -42,9 +42,8 @@ Angular-Validation requires the element which will use validation to have an htm
 ###Display only last error message on each element
 You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
-// make sure to inject the `validationService` into your controller
-var myValidation = new validationService();
-myValidation.setDisplayOnlyLastErrorMsg(true);
+// simply specify it inside your setGlobalOptions
+myValidation.setGlobalOptions({ scope: $scope, displayOnlyLastErrorMsg: false })
 ```
 
 ###What to do when default behavior of error element displaying (by Angular-Validation) does not fit your needs?
