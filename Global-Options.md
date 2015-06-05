@@ -9,7 +9,7 @@ myApp.controller('Ctrl', function ($scope) {
     
     // display only last error message on each element 
     // for example if 3 errors are on the element, only the last message would show up
-    displayOnlyLastErrorMsg,
+    displayOnlyLastErrorMsg: true,
 
     // set which scope Angular-Validation will use, mainly for $validationSummary and checkFormValidity()
     isolatedScope: $scope,         
@@ -36,7 +36,7 @@ myApp.controller('Ctrl', function ($scope) {
 
     // display only last error message on each element 
     // for example if 3 errors are on the element, only the last message would show up
-    displayOnlyLastErrorMsg,
+    displayOnlyLastErrorMsg: true,
 
     // set which scope Angular-Validation will use, mainly for $validationSummary and checkFormValidity()
     // scope & isolatedScope are equivalent but scope is mandatory while isolatedScope is not, so it is suggested to just use scope:
