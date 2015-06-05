@@ -7,7 +7,7 @@ myApp.controller('Ctrl', function ($scope) {
     // set the debounce globally
     debounce: 1500,
     
-    // display only last error message on each element (false by default)
+    // display only last error message on each input element (false by default)
     // for example if 3 errors are on the element, only the last message would show up
     displayOnlyLastErrorMsg: false,
 
@@ -34,7 +34,7 @@ myApp.controller('Ctrl', function ($scope) {
     // set the debounce globally  
     debounce: 1500, 
 
-    // display only last error message on each element (false by default)
+    // display only last error message on each input element (false by default)
     // for example if 3 errors are on the element, only the last message would show up
     displayOnlyLastErrorMsg: false,
 
