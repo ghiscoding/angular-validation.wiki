@@ -67,7 +67,7 @@ Angular-Validation requires the element which will use validation to have an htm
 You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
 // simply specify it inside your setGlobalOptions
-myValidation.setGlobalOptions({ scope: $scope, displayOnlyLastErrorMsg: false })
+$scope.$validationOptions = { displayOnlyLastErrorMsg: false };
 ```
 
 ###Global Options
