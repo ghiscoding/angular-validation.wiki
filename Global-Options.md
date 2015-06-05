@@ -7,9 +7,9 @@ myApp.controller('Ctrl', function ($scope) {
     // set the debounce globally
     debounce: 1500,
     
-    // display only last error message on each element 
+    // display only last error message on each element (false by default)
     // for example if 3 errors are on the element, only the last message would show up
-    displayOnlyLastErrorMsg: true,
+    displayOnlyLastErrorMsg: false,
 
     // set which scope Angular-Validation will use, mainly for $validationSummary and checkFormValidity()
     isolatedScope: $scope,         
@@ -34,9 +34,9 @@ myApp.controller('Ctrl', function ($scope) {
     // set the debounce globally  
     debounce: 1500, 
 
-    // display only last error message on each element 
+    // display only last error message on each element (false by default)
     // for example if 3 errors are on the element, only the last message would show up
-    displayOnlyLastErrorMsg: true,
+    displayOnlyLastErrorMsg: false,
 
     // set which scope Angular-Validation will use, mainly for $validationSummary and checkFormValidity()
     // scope & isolatedScope are equivalent but scope is mandatory while isolatedScope is not, so it is suggested to just use scope:
