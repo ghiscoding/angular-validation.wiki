@@ -33,8 +33,6 @@ possibly make a remove function inside your controller
 myApp.controller('CtrlDirective', function($scope, validationService) {
     // remove a defined validator by the form and element name
     new validationService().removeValidator($scope.form1, 'input1');
-
-    // or use the removeInputValidator() function as shown over
 });
 ```
 
@@ -51,8 +49,6 @@ myApp.controller('Ctrlservice', function($scope, validationService) {
 
     // remove a defined validator by the form and element name
     myValidation.removeValidator($scope.form1, 'input1');
-
-    // or use the removeInputValidator() function as shown over
 });
 ```
 
