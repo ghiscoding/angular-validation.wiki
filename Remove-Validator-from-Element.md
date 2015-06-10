@@ -20,7 +20,7 @@ possibly make a remove function inside your controller
     myValidation.removeValidator($scope.form1, elmName);
   };
 ```
-
+-------------------------------
 ####Directive
 ```html
 <!-- a simple input that we want to remove a validator -->
