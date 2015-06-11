@@ -1,4 +1,4 @@
-More stable with version `1.3.29+`
+Support both Directive & Service since version `1.3.29+`
 
 Removing a Validator can work for both the Directive and the Service but in all situation you need make a call through your Controller and then use the `validationService` to call the `removeValidator()` function by passing your Form object and input name.
 
