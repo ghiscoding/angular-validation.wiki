@@ -14,7 +14,6 @@
     * [PreValidate Form (on page load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
     * [Remove a Validator](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
-    * [Reset Form](/ghiscoding/angular-validation/wiki/Reset-Form)
     * [Submit and Validation](/ghiscoding/angular-validation/wiki/Form-Submit-and-Validation)
     * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
 * Demo
