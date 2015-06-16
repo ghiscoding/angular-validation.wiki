@@ -39,6 +39,5 @@ $scope.reset = function(form) {
       form.$setPristine();
       form.$setUntouched();
     }
-    $scope.user = angular.copy($scope.master);
 };
 ```
