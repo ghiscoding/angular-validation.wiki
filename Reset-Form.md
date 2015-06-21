@@ -13,7 +13,7 @@ myApp.controller('Ctrl', function ($scope) {
 ```
 
 #####Reset Form with options (remove all validators, everything becomes valid)
-You can see this behavior in the [Plunker Live Demo](http://plnkr.co/jADq7H) under `2 Forms` page. Once clicking on Reset Form, your form will never be invalid again and all input values will also be cleared.
+You can see this behavior in the [Plunker Live Demo](http://plnkr.co/jADq7H) under `2 Forms` page. Once clicking on Reset Form, all input values will be cleared and your form will never be invalid again since there is no more validators associated.
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
   // reset the form and pass some options
