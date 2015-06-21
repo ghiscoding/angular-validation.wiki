@@ -2,7 +2,7 @@ Angular-Validation proposes multiple ways of resetting a form with subtle variat
 
 ###Some examples (works for both the Directive & Service)
 #####Reset Form (visual reset, form remains invalid)
-This is the default behavior, you can see it in the [Plunker Live Demo](http://plnkr.co/jADq7H) under the Directive / Service. Click on Reset Form, then click on Submit will still show as invalid. 
+This is the default behavior, you can see it in the [Plunker Live Demo](http://plnkr.co/jADq7H) under the `Directive` or `Service` pages. Click on Reset Form, then click on Submit `checkFormValidity()` will still show as an invalid form (if not filled correctly). 
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
   // reset the form without passing any options
