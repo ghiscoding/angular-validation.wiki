@@ -1,4 +1,4 @@
-Angular-Validation proposes multiple ways of resetting a form with subtle variations. You can reset the form without necessarily making the form ever valid (it will simply make it visually reset and untouched, but it is still an invalid form in the background), or you could also make it completely reset (remove all validators & make the form valid). The `resetForm()` function is called through the `validationService` and works with both the `Directive` & `Service`.
+Angular-Validation proposes multiple ways of resetting a form with subtle variations. You can reset the form without necessarily making the form ever valid (it will simply make it visually reset and untouched, but it is still an invalid form in the background), or you could also make it completely reset (remove all validators & make the form valid). The `resetForm()` function is called through the `validationService` and requires at least 1 argument being your form object, and function works with both the `Directive` & `Service`.
 
 ###Some examples (works for both the Directive & Service)
 #####Reset Form (visual reset, form remains invalid)
