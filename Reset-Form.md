@@ -18,10 +18,13 @@ You can see this behavior in the [Plunker Live Demo](http://plnkr.co/jADq7H) und
 myApp.controller('Ctrl', function ($scope) {
   // reset the form and pass some options
   $scope.resetForm = function() {
-    new validationService().resetForm($scope.form1, { 
-      emptyAllInputValues: true,  // user filled some input already, do you want to empty all these input values? False by default
-      removeAllValidators: true   // do you want to remove all validators? False by default. 
-    });
+    new validationService().resetForm(
+      $scope.form1, 
+      { 
+        emptyAllInputValues: true,  // user filled some input already, do you want to empty all these input values? False by default
+        removeAllValidators: true   // do you want to remove all validators? False by default. 
+      }
+    );
   };
 });
 ```
