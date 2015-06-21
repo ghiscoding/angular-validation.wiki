@@ -1,16 +1,30 @@
-Angular-Validation is using the `$touched` property for showing/hiding the errors, so if you want to reset your form then you should call the `$setUntouched()` on your Form and you probably want to use the `$setPristine()` as well. As shown in the [Angular Guide](https://docs.angularjs.org/guide/forms), you can do the following
+Angular-Validation proposes multiple ways of resetting a form with subtle variations. You can reset the form without necessarily making the form ever valid (it will simply make it visually reset and untouched, but it is still an invalid form in the background), or you could also make it completely reset (remove all validators & make the form valid). The `resetForm()` function is called through the `validationService` and works with both the `Directive` & `Service`.
 
-HTML
-```html
-<input type="button" ng-click="reset(form)" value="Reset" />
-```
-Javascript (inside Controller)
+###Some examples (works for both the Directive & Service)
+#####Reset Form (visual reset, form remains invalid)
+This is the default behavior, you can see it in the [Plunker Live Demo](http://plnkr.co/jADq7H) under the Directive / Service. Click on Reset Form, then click on Submit will still show as invalid. 
 ```javascript
-$scope.reset = function(form) {
-    if (form) {
-      form.$setPristine();
-      form.$setUntouched();
-    }
-    $scope.user = angular.copy($scope.master);
-};
+myApp.controller('Ctrl', function ($scope) {
+  // reset the form without passing any options
+  $scope.resetForm = function() {
+    new validationService().resetForm($scope.form1);
+  };
+});
 ```
+
+#####Reset Form with options (remove all validators, everything becomes valid)
+You can see this behavior in the [Plunker Live Demo](http://plnkr.co/jADq7H) under `2 Forms` page. Once clicking on Reset Form, your form will never be invalid again and all input values will also be cleared.
+```javascript
+myApp.controller('Ctrl', function ($scope) {
+  // reset the form and pass some options
+  $scope.resetForm = function() {
+    new validationService().resetForm($scope.form1, { 
+      emptyAllInputValues: true,  // user filled some input already, do you want to empty all these input values? False by default
+      removeAllValidators: true   // do you want to remove all validators? False by default. 
+    });
+  };
+});
+```
+You have to be aware that passing the option of `removeAllValidators` to `true` will make your form always valid. So calling the `checkFormValidity()` would always be valid. In most cases, it's probably not what you want, so by default it is defined as `false`.
+#####Notes
+When no options are passed, it equals to having both options of `emptyAllInputValues` and `removeAllValidators` as being `false`.
