@@ -7,7 +7,7 @@ Step #1-4 are for explanation only, at the end we show the full regex (make sure
 
 1. Start &amp; end the filter with the following `regex: :regex` which tells the directive where to extract it.
 
-2. Custom error message `YYWW` (what do we want to display to the user, it will be appended to INVALID_PATTERN, refer to the translation file. In english it will display the following:  Must be following this format: YYWW)
+2. Custom error message `YYWW` (what do we want to display to the user, it will be appended to INVALID_PATTERN, please refer to the translation file. For example in English it will display the following:  `Must be following this format: YYWW`)
 
 3. Followed by a separator which basically says... after `:=` separator comes the regex pattern
 
