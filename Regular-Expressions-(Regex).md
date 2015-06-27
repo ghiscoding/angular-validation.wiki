@@ -26,7 +26,7 @@ Final code (without spaces):
 // pattern accepting 2 separate words
 var pattern = /(\w+)\s(\w+)/;
 
-// converting to a string and escaping it will be instead
+// converting to a string and escaping it will be transformed as
 var pattern = "(\\w+)\\s(\\w+)";
 var re = new RegExp(pattern);
 ```
