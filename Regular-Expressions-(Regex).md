@@ -23,10 +23,10 @@ Final code (without spaces):
 
 ######Example
 ```javascript
-// pattern accepting 2 separate words
+// pattern accepting 2 words separated by a space (example a person full name)
 var pattern = /(\w+)\s(\w+)/;
 
-// converting to a string and escaping it will be transformed as
+// converting the pattern to a string and escaping it will be
 var pattern = "(\\w+)\\s(\\w+)";
 var re = new RegExp(pattern);
 ```
@@ -34,7 +34,7 @@ var re = new RegExp(pattern);
 ######Test your RegExp before adding it to Angular-Validation
 To be sure of your regular expression, you could test it prior to add it as a validation
 ```javascript
-// pattern accepting 2 separate words (for example a person full name)
+// pattern accepting 2 words separated by a space (example a person full name)
 var regex = new RegExp("^(\\w+)\\s(\\w+)$");
 var result1 = regex.test("John Smith");   // will return True
 var result2 = regex.test("JohnSmith");    // will return False
