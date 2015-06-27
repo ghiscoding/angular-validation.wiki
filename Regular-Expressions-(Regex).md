@@ -18,7 +18,7 @@ Final code (without spaces):
 `regex:YYWW:=^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$:regex`
 
 ###Important note on Regexp
-Angular-Validation uses in the background `RegExp` constructor with the first argument defined as a string and there is a very important information to know about this and as mentioned from the great documentation of [Mozilla MDN - RegExp Wiki](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/RegExp) 
+`Angular-Validation` uses in the background `RegExp` constructor with the first argument defined as a string and there is a very important information to know about this and as mentioned from the great documentation of [Mozilla MDN - RegExp Wiki](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/RegExp) 
 > When using the constructor function, the normal string escape rules (preceding special characters with `\` when included in a string) are necessary. 
 
 ######Example
