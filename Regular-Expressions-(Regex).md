@@ -32,7 +32,7 @@ var re = new RegExp(pattern);
 ```
 
 ######Test your RegExp before adding it to Angular-Validation
-To be sure of your regular expression, you could test it prior to add it in as a validation
+To be sure of your regular expression, you could test it prior to add it as a validation
 ```javascript
 // pattern accepting 2 separate words (for example a person full name)
 var regex = new RegExp("(\\w+)\\s(\\w+)");
