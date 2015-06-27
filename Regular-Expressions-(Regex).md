@@ -43,5 +43,6 @@ var result2 = regex.test("JohnSmith");    // will return False
 ######Add it as a validation
 Alright we tested it, it works so let's use it
 ```html
-<input type="text" name="fullname" validation="regex:Firstname Lastname:=^(\\w+)\\s(\\w+)$:regex|required" />
+<input type="text" name="fullname" 
+    validation="regex:Firstname Lastname:=^(\\w+)\\s(\\w+)$:regex|required" />
 ```
