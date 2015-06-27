@@ -35,7 +35,13 @@ var re = new RegExp(pattern);
 To be sure of your regular expression, you could test it prior to add it as a validation
 ```javascript
 // pattern accepting 2 separate words (for example a person full name)
-var regex = new RegExp("(\\w+)\\s(\\w+)");
+var regex = new RegExp("^(\\w+)\\s(\\w+)$");
 var result1 = regex.test("John Smith");   // will return True
 var result2 = regex.test("JohnSmith");    // will return False
+```
+
+######Add it as a validation
+Alright we tested it, it works so let's use it
+```html
+<input type="text" name="fullname" validation="regex:Firstname Lastname:=^(\\w+)\\s(\\w+)$:regex|required" />
 ```
