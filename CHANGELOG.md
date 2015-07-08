@@ -1,4 +1,4 @@
-* [1.3.34](https://github.com/ghiscoding/angular-validation/commit/9c943c666f3cdc270542350ed54f9d210f07f00f) Merge pull request #44 - Adding support to brazilian portuguese language.
+* [1.3.34](https://github.com/ghiscoding/angular-validation/commit/9c943c666f3cdc270542350ed54f9d210f07f00f) `2015-07-08` Merge pull request #44 - Adding support to brazilian portuguese language.
 * [1.3.33](https://github.com/ghiscoding/angular-validation/commit/365cd178a6fb79125b3fdcd6862aebff24fb3445) `2015-07-02` Reset isolatedScope on route change
 * [1.3.32](https://github.com/ghiscoding/angular-validation/commit/5645bc7d995dd1933b8d2ea8ea273f03ac548cf1) `2015-06-24` Merged pull request #41 and fixed errors inside it, updated Protractor test as well.
 * [1.3.31](https://github.com/ghiscoding/angular-validation/commit/6492a18c9cc2c8b442402569ec0368fb3e5d7d50) `2015-06-20` Enhancement #39 - How to Reset a Form, added Protractor tests to cover this new functionality.
