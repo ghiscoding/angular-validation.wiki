@@ -2,7 +2,7 @@ Since version `1.3.35`
 
 With Angular-Validation you can also use custom regular expression, there is no limitation on this validator itself and you can even use the pipe `" | "` inside the regular expression without being scared of interfering with the other validation filters. The only thing required, is to prefix the validator with `pattern=` and then add your regular expression pattern and at the end use `:alt=` to provide an alternate text for showing the error message. There is also no need to escape anything, just use regular regular expression and you're good to go.
 
-######Examples
+####Directive
 ```html
 <input type="text" name="datecode" 
     validation="pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW" />
@@ -13,11 +13,29 @@ With Angular-Validation you can also use custom regular expression, there is no 
 
 <!-- more complicated expression to get a first & last name -->
 <input type="text" name="fullname"
-    validation="alpha_dash_spaces|pattern=/(\w+)\s(\w+)/:alt=You must provide your full name|required" />
+    validation="alpha_dash_spaces|pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required" />
 ```
+####Service
+```javascript
+Same thing but your validator rules are defined in the controller
+```javascript
+  // start by creating the service
+  var myValidation = new validationService();
 
-######Test your RegExp before adding it to Angular-Validation
-To be sure of your regular expression, you could test it prior to add it as a validation
+  // full definition
+  myValidation.addValidator({
+    elmName: 'datecode',
+    scope: $scope,
+    rules: 'pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW|required'
+  });
+
+  // or defined as 1 liner
+  myValidation
+    .addValidator('datecode', 'pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW|required');
+    .addValidator('fullname', 'pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required');
+```
+#####Test your Regular Expression Pattern before adding it to Angular-Validation
+Make sure they work before adding them as a validation
 ```javascript
 // pattern accepting 2 words separated by a space (example a person full name)
 var pattern = /(\w+)\s(\w+)/;
@@ -36,6 +54,6 @@ Alright we tested it, let's use it
 ######Deprecated
 [Previous (regex) implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` validator has been deprecated but it's still part of Angular-Validation, so don't be afraid it won't break your code even if you keep old implementation.
 ######Why?
-The usage of it was different and was requiring to escape everything, provide an error message directly inside the validator and was not close enough to regular expression to my taste. 
+The usage of it was different and was requiring to escape everything, provide an error message directly inside the validator and was not close enough to regular expression to my taste. Since I also created the `:alt=` ([alternate text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)) later, it also make sense to use it so it follows a more concise standard.
 ######Suggestion
-So I strongly suggest you to update your code and use the new `pattern=` validator, you will gain in term of how easy it is to add custom regular expression... but don't being afraid, your code still work with old implementation. It's just a suggestion ;)
+So I strongly suggest you to update your code and use the new `pattern=` validator, you will gain in term of how easy it is to add custom regular expression... but don't being afraid, your code still works with the old implementation. It's just a suggestion ;)
