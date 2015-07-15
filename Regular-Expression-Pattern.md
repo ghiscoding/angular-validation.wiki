@@ -1,10 +1,13 @@
-From the example displayed, I introduce the custom regular expression, there is no limitation on regex itself and you can even use the pipe `" | "` within it and not being scared of interfering with the other validation filters. The only thing required is to prefix the validator with `patter=` and then add your regular expression pattern, there is also no need to escape anything, just use regular regular expression and you're good to go.
+From the example displayed, I introduce the custom regular expression, there is no limitation on regex itself and you can even use the pipe `" | "` within it and not being scared of interfering with the other validation filters. The only thing required is to prefix the validator with `patter=` and then add your regular expression pattern and finally use at the end `:alt=` to provide alternate text. There is also no need to escape anything, just use regular regular expression and you're good to go.
 
 ######Example
 ```html
-<input type="text" validation="pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/" />
+<input type="text" validation="pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW" />
 
 <!-- you can also mix it with other validators -->
+<input type="text" validation="alpha|exact_len:4|pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW|required" />
+
+<!-- 
 ```
 
 
