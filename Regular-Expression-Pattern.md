@@ -52,7 +52,7 @@ Alright we tested it, let's use it
 
 ####Important Note
 ######Deprecated
-[Previous (regex) implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` has been deprecated but it's still part of Angular-Validation, so don't be afraid it won't break your code even if you keep old implementation.
+[Previous (regex) implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` has been deprecated but it's still part of Angular-Validation, so don't be afraid it won't break your code even if you keep old implementation (both old and new works).
 ######Why?
 The usage of it was different and was requiring to escape everything, provide an error message directly inside the validator and was not close enough to regular expression to my taste. Since I also created the `:alt=` ([alternate text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)) later, it also make sense to use it so it follows a more concise standard.
 ######Suggestion
