@@ -33,4 +33,9 @@ Alright we tested it, let's use it
 ```
 
 ####Important Note
-[Previous implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` validator has been deprecated but will still work. The usage of it was different and was requiring to escape everything, provide an error message directly inside the validator and was not close enough to regular expression to my taste. So I strongly suggest you to update your code and use the new `pattern=` validator but you can still update without being afraid of breaking your code, both implementation works.
+######Deprecated
+[Previous (regex) implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` validator has been deprecated but will still work. 
+######Why?
+The usage of it was different and was requiring to escape everything, provide an error message directly inside the validator and was not close enough to regular expression to my taste. 
+######Suggestion
+So I strongly suggest you to update your code and use the new `pattern=` validator but you can still update without being afraid of breaking your code, both implementation works.
