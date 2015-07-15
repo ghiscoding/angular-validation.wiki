@@ -4,6 +4,7 @@ With Angular-Validation you can also use custom regular expression, there is no 
 
 ####Directive
 ```html
+<!-- let's define a quick pattern for testing date code (YYWW) -->
 <input type="text" name="datecode" 
     validation="pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW" />
 
