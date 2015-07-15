@@ -43,7 +43,7 @@ var result1 = pattern.test("John Smith");   // will return True
 var result2 = pattern.test("JohnSmith");    // will return False
 ```
 
-######Add it as a validation
+#####Add it as a validation
 Alright we tested it, let's use it
 ```html
 <input type="text" name="fullname" 
