@@ -1,3 +1,5 @@
+Since version `1.3.35`
+
 With Angular-Validation you can also use custom regular expression, there is no limitation on this validator itself and you can even use the pipe `" | "` inside the regular expression without being scared of interfering with the other validation filters. The only thing required, is to prefix the validator with `pattern=` and then add your regular expression pattern and at the end use `:alt=` to provide an alternate text for showing the error message. There is also no need to escape anything, just use regular regular expression and you're good to go.
 
 ######Examples
