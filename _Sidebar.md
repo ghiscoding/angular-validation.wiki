@@ -24,7 +24,7 @@
     * [Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
 * Validators
     * [Available Validator Rules](/ghiscoding/angular-validation/wiki/Available-Validators-(rules))
-    * [Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex))
+    * [Regular Expression Pattern](/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern)
 * Tests
     * [End-to-End Tests with Protractor](/ghiscoding/angular-validation/wiki/Tested-with-Protractor)
 * Misc
