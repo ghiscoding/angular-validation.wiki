@@ -12,7 +12,7 @@ myApp.controller('Ctrl', function ($scope) {
     displayOnlyLastErrorMsg: false,
 
     // set which scope Angular-Validation will use
-    // mainly used by $validationSummary and some Service functions like checkFormValidity(), resetForm(), removeValidator()
+    // mainly used by $validationSummary and by checkFormValidity(), resetForm(), removeValidator()
     isolatedScope: $scope,         
 
     // pre-validate all form elements, false by default
