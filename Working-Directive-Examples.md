@@ -81,7 +81,7 @@ myApp.controller('Ctrl', function ($scope) {
   }; 
 });
 ```
-###What if you don't want the default behavior of error element displaying right after input (by Angular-Validation), what can I do?
+###What if the default behavior of error element displaying (by Angular-Validation) does not fit your needs?
 In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. Some examples are:
 * Using Bootstrap and `input-group` 
 * We don't want our error right after our element, we want it elsewhere
