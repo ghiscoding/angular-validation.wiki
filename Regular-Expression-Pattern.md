@@ -17,7 +17,6 @@ With Angular-Validation you can also use custom regular expression, there is no 
     validation="alpha_dash_spaces|pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required" />
 ```
 ####Service
-```javascript
 Same thing but your validator rules are defined in the controller
 ```javascript
   // start by creating the service
