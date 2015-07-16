@@ -1,3 +1,4 @@
+* [1.3.35](https://github.com/ghiscoding/angular-validation/commit/b58fbc1d806136c936ca878ab02fdb57308adc42) `2015-07-15` Deprecated old implentation of `regex:...:regex` (though it still works) by a new and much better implementation of `pattern=` validator. Converted all the rules from string pattern to regex pattern (when possible) defined in `angular-validation.js`. Also fixed issue #45 on email check.
 * [1.3.34](https://github.com/ghiscoding/angular-validation/commit/9c943c666f3cdc270542350ed54f9d210f07f00f) `2015-07-08` Merge pull request #44 - Adding support to brazilian portuguese language.
 * [1.3.33](https://github.com/ghiscoding/angular-validation/commit/365cd178a6fb79125b3fdcd6862aebff24fb3445) `2015-07-02` Reset isolatedScope on route change
 * [1.3.32](https://github.com/ghiscoding/angular-validation/commit/5645bc7d995dd1933b8d2ea8ea273f03ac548cf1) `2015-06-24` Merged pull request #41 and fixed errors inside it, updated Protractor test as well.
