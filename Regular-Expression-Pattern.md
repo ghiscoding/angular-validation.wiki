@@ -12,7 +12,7 @@ With Angular-Validation you can also use custom regular expression, there is no 
 <input type="text" name="datecode" 
     validation="alpha|exact_len:4|pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW|required" />
 
-<!-- more complicated expression to get a first & last name -->
+<!-- another sweet example, a person full name (first+last name) -->
 <input type="text" name="fullname"
     validation="alpha_dash_spaces|pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required" />
 ```
