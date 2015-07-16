@@ -11,7 +11,8 @@ myApp.controller('Ctrl', function ($scope) {
     // for example if 3 errors are on the element, only the last message would show up
     displayOnlyLastErrorMsg: false,
 
-    // set which scope Angular-Validation will use, mainly for $validationSummary and checkFormValidity()
+    // set which scope Angular-Validation will use
+    // mainly used by $validationSummary and some Service functions like checkFormValidity(), resetForm(), removeValidator()
     isolatedScope: $scope,         
 
     // pre-validate all form elements, false by default
