@@ -51,7 +51,7 @@ Alright we tested it, let's use it
     validation="pattern=/(\w+)\s(\w+)/:alt=You must provide your full name|required" />
 ```
 
-###Important Notice
+###Important Notice (on previous implementation)
 ######Deprecated
 [Previous (regex) implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` has been deprecated but it's still part of Angular-Validation, so don't be afraid it won't break your code even if you keep old implementation (both old and new works).
 ######Why?
