@@ -33,6 +33,7 @@ Well let's face it, having the `<span>` for error display right after the elemen
 
 ####Service
 ```javascript
+// inject the validationService inside your Controller
 myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
   var myValidation = new validationService();
