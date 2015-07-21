@@ -5,6 +5,16 @@
 4. [AngularJS 1.2.x / 1.3.x](https://angularjs.org/)
 
 ###Include all Scripts depencies
+######Bower
+```html
+<!-- Angular-Translate with the JSON loader -->
+<script type="text/javascript" src="/bower_components/angular-translate/angular-translate.min.js"></script>
+<script type="text/javascript" src="/bower_components/angular-translate-loader-static-files/angular-translate-loader-static-files.min.js"></script>
+
+<!-- Angular-Validation library -->
+<script type="text/javascript" src="/bower_components/angular-validation-ghiscoding/dist/angular-validation.min.js"></script>
+```
+######NuGet
 ```html
 <!-- Angular-Translate with the JSON loader -->
 <script type="text/javascript" src="Scripts/angular-translate.min.js"></script>
