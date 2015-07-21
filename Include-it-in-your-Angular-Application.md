@@ -14,7 +14,6 @@
 <!-- Angular-Validation library -->
 <script type="text/javascript" src="/bower_components/angular-validation-ghiscoding/dist/angular-validation.min.js"></script>
 
-<!-- or use the uncompressed files
 <!-- OR use uncompressed files for development, which are angular-validation, the directive and service are totally independent -->
 <!-- you can load one or the other or use them in parallel. But `-common.js` and `-rules.js` are mandatory. -->
 <script type="text/javascript" src="/bower_components/angular-validation-ghiscoding/src/validation-directive.js"></script>
