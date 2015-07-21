@@ -57,7 +57,7 @@ You need to inject both the Angular-Validation and Angular-Translate to your App
 
 ```javascript
 // include it your app module ( we need both Translate & Validation)
-var myApp = angular.module('myApp', ['ngRoute', 'ghiscoding.validation', 'pascalprecht.translate']);
+var myApp = angular.module('myApp', ['ghiscoding.validation', 'pascalprecht.translate']);
 ```
 
 ###5. Configure the Angular-Translate locale loader
