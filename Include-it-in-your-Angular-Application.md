@@ -41,7 +41,11 @@ myApp.config(function ($translateProvider) {
 <!-- Angular-Validation library -->
 <script type="text/javascript" src="Scripts/angular-validation/angular-validation.min.js"></script>
 ```
-
+###Dependencies
+1. Angular-Translate (https://github.com/PascalPrecht/angular-translate)
+1.1 Angular-Translate JSON loader [https://github.com/angular-translate/bower-angular-translate-loader-static-files](https://github.com/angular-translate/bower-angular-translate-loader-static-files)
+2. Bootstrap 3.x *is optional* (http://getbootstrap.com/)
+3. AngularJS 1.2.x / 1.3.x (https://angularjs.org/)
 ###Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
@@ -50,10 +54,6 @@ myApp.controller('Ctrl', function ($scope, validationService) {
     var myValidation = new validationService();
 });
 ```
-###Dependencies
-1. Angular-Translate (https://github.com/PascalPrecht/angular-translate)
-2. Bootstrap 3.x *is optional* (http://getbootstrap.com/)
-3. AngularJS 1.2.x / 1.3.x (https://angularjs.org/)
 
 ###Requirements
 Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
