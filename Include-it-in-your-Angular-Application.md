@@ -31,6 +31,14 @@ myApp.config(function ($translateProvider) {
 <script type="text/javascript" src="src/validation-common.js"></script>
 <script type="text/javascript" src="src/validation-rules.js"></script>
 ```
+
+###Service
+To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
+```javascript
+myApp.controller('Ctrl', function ($scope, validationService) {
+    var myValidation = new validationService();
+});
+```
 ###Dependencies
 1. Angular-Translate (https://github.com/PascalPrecht/angular-translate)
 2. Bootstrap 3.x *is optional* (http://getbootstrap.com/)
