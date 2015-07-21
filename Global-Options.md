@@ -26,7 +26,8 @@ myApp.controller('Ctrl', function ($scope) {
 
 -------------------------------------
 
-All of these options can also be defined with the Service **but** this will only works when all your elements have been defined by the Angular-Validation Service
+All of these options can also be defined using the Service. 
+
 ######Service Only
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
