@@ -35,6 +35,7 @@ myApp.config(function ($translateProvider) {
 ###Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
+// inject the validationService inside your Controller
 myApp.controller('Ctrl', function ($scope, validationService) {
     var myValidation = new validationService();
 });
