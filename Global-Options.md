@@ -4,8 +4,7 @@ For more details about the `ControllerAs` option, please refer to the [Wiki - Co
 
 ######Directive/Service
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+myApp.controller('Ctrl', function ($scope) {
   $scope.$validationOptions = { 
     // use the ControllerAs syntax
     controllerAs: vm,
