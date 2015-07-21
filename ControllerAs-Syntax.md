@@ -10,7 +10,7 @@ app.controller('MyController', function (validationService) {
   // declare the Angular-Validation global options BEFORE the functions declaration
   var myValidation = new validationService({ controllerAs: vm });
 
-  // you could also do it in 2 lines
+  // OR you could also do it in 2 lines
   var myValidation = new validationService();
   myValidation.setGlobalOptions({ controllerAs: vm });
 
