@@ -54,6 +54,8 @@ Then calling it inside the DOM with the Directive would be as easy as declaring 
 ####Service
 Same thing but your validator rules are defined in the controller
 ```javascript
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
   var myValidation = new validationService();
 
@@ -72,6 +74,7 @@ Same thing but your validator rules are defined in the controller
     scope: $scope,
     rules: 'alpha|min_len:2|remote:customRemoteValidationCheck|required'
   });
+});
 ```
 
 ####Loading... Advise user while processing...
