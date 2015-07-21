@@ -4,7 +4,7 @@ The library now also support the `ControllerAs` syntax, so there is no need to s
 
 ####Directive/Service
 ```javascript
-app.controller('MyController', ['validationService', function (validationService) {
+app.controller('MyController', function (validationService) {
   var vm = this;
 
   // declare the Angular-Validation global options BEFORE the functions declaration
@@ -18,7 +18,7 @@ app.controller('MyController', ['validationService', function (validationService
   vm.submit = function () {
      // and use the myValidation Service object previously created outside of this function
      myValidation.checkFormValidity(vm.myform);
-}]);
+});
 ```
 
 ####This would FAIL
