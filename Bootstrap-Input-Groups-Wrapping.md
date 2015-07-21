@@ -33,17 +33,19 @@ Well let's face it, having the `<span>` for error display right after the elemen
 
 ####Service
 ```javascript
-// start by creating the service
-var myValidation = new validationService();
+myApp.controller('Ctrl', function ($scope, validationService) {
+  // start by creating the service
+  var myValidation = new validationService();
 
-// when defining your validators, you can define the validationErrorTo property
-// same as html attribute validation-error-to, but camelCase: validationErrorTo
-myValidation.addValidator({
-  elmName: 'input2',
-  validationErrorTo: '.errorClassName' // for a class
-})
-.addValidator({
-  elmName: 'input3',
-  validationErrorTo: '.myErrorId' // for an ID or use '#myErrorId'
+  // when defining your validators, you can define the validationErrorTo property
+  // same as html attribute validation-error-to, but camelCase: validationErrorTo
+  myValidation.addValidator({
+    elmName: 'input2',
+    validationErrorTo: '.errorClassName' // for a class
+  })
+  .addValidator({
+    elmName: 'input3',
+    validationErrorTo: '.myErrorId' // for an ID or use '#myErrorId'
+  });
 });
 ```
