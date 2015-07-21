@@ -1,6 +1,6 @@
 Since version `1.3.36`
 
-The library now also support the `ControllerAs` syntax, so there is no need to specify the `$scope` anymore, however you will need use the `validationService` to specify the `ControllerAs` inside the Angular-Validation global options. It is very important that you declare and set your global validation options **before** any function declaration else it will fail. For more details on the global option, please refer to the [Wiki - Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
+The library now also support the `ControllerAs` syntax, so there is no need to specify the `$scope` anymore, however you will need use the `validationService` to specify the `ControllerAs` inside the Angular-Validation global options. It is very important that you declare and set your global validation options **before** any function declaration else it will fail. For more details on the other available global options, please refer to the [Wiki - Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
 
 ####Directive/Service
 ```javascript
