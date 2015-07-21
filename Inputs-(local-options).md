@@ -12,11 +12,14 @@ This property can also be redefined in the Global Options.
 ```
 ######Service
 ```javascript
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
   var myValidation = new validationService();
 
   // adding a validator and passing the debounce of 5sec
   myValidation.addValidator({ elmName: 'input2', debounce: 5000, rules: 'numeric_signed|required' });
+});
 ```
 ###Friendly-Name
 Friendly name as the name suggest is to give more friendly input names, because a name of "input1" might not mean much to the user, a name of "First Name" is a much more friendly name to read and could also be used in the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) as well.
