@@ -59,20 +59,14 @@ You could optionally add some styling to your elements, I personally prefer to h
     font-style: italic;
 }
 
-/* invalid and (dirty or touched) => red -- CSS3 only */
-input.ng-invalid.ng-dirty:not(:focus),
-input.ng-invalid.ng-touched:not(:focus),
-select.ng-invalid.ng-dirty:not(:focus),
-select.ng-invalid.ng-touched:not(:focus),
-textarea.ng-invalid.ng-dirty:not(:focus),
-textarea.ng-invalid.ng-touched:not(:focus) {
+/* invalid & (dirty or touched) => red -- CSS3 only */
+.ng-invalid.ng-dirty:not(:focus),
+.ng-invalid.ng-touched:not(:focus) {
     border-color: #e74c3c;
 }
 
-/* valid and dirty => green */
-input.ng-valid.ng-dirty,
-select.ng-valid.ng-dirty,
-textarea.ng-valid.ng-dirty {
+/* valid & dirty => green */
+.ng-valid.ng-dirty.ng-touched {
     border-color: #2ecc71;
 }
 
