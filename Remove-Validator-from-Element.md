@@ -41,6 +41,7 @@ myApp.controller('CtrlDirective', function($scope, validationService) {
 ####Service
 Almost identical, except that you probably already have a reference to your `validationService` object.
 ```javascript
+// inject the validationService inside your Controller
 myApp.controller('Ctrlservice', function($scope, validationService) {
     // you need reference to your previous Service object variable
     var myValidation = new validationService();
@@ -53,4 +54,3 @@ myApp.controller('Ctrlservice', function($scope, validationService) {
     myValidation.removeValidator($scope.form1, 'input1');
 });
 ```
-
