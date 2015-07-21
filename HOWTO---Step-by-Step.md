@@ -13,7 +13,7 @@ bower install angular-validation-ghiscoding
 // or as another alias
 bower install ghiscoding.angular-validation
 ```
-<br/>
+
 ######NuGet
 (see the [NuGet Package Here](http://www.nuget.org/packages/Angular-Validation-Ghiscoding))
 ```javascript
