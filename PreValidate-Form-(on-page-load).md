@@ -17,6 +17,7 @@ myApp.controller('Ctrl', function ($scope) {
 From the Service you can also change it by the following ways.
 *P.S. This only works when all your input elements have been defined by the Angular-Validation Service*
 ```javascript
+// inject the validationService inside your Controller
 myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
   var myValidation = new validationService();
