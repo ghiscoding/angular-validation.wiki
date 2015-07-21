@@ -19,6 +19,8 @@ With Angular-Validation you can also use custom regular expression, there is no 
 ####Service
 Same thing but your validator rules are defined in the controller
 ```javascript
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
   var myValidation = new validationService();
 
@@ -33,6 +35,7 @@ Same thing but your validator rules are defined in the controller
   myValidation
     .addValidator('datecode', 'pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW|required');
     .addValidator('fullname', 'pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required');
+});
 ```
 #####Test your Regular Expression Pattern before adding it to Angular-Validation
 Make sure they work before adding them as a validation
