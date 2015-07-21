@@ -5,6 +5,7 @@ Angular-Validation requires the element which will use validation to have an htm
 
 ####Service (ngController)
 ```javascript
+myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
   var myValidation = new validationService();
 
@@ -36,7 +37,7 @@ Angular-Validation requires the element which will use validation to have an htm
     //    OR you can also remove multiple elements through an array type .removeValidator($scope.form1, ['input2','input3'])
     myValidation.removeValidator($scope.form1, elmName);
   };
-
+});
 ```
 
 ###Display only last error message on each element
