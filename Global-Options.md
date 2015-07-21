@@ -1,6 +1,6 @@
 To change default options globally, you can use the `$scope.$validationOptions`. These global options can be defined for both the Directive and/or the Service. 
 
-For more details about the `ControllerAs`, please refer to the [Wiki - ControllerAs Syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
+For more details about the `ControllerAs` option, please refer to the [Wiki - ControllerAs Syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
 ######Directive/Service
 ```javascript
