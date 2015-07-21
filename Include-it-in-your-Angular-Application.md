@@ -32,6 +32,16 @@ myApp.config(function ($translateProvider) {
 <script type="text/javascript" src="src/validation-rules.js"></script>
 ```
 
+###Include all Scripts depencies
+```html
+<!-- Angular-Translate with the JSON loader -->
+<script type="text/javascript" src="Scripts/angular-translate.min.js"></script>
+<script type="text/javascript" src="Scripts/angular-translate-loader-static-files.min.js"></script>
+
+<!-- Angular-Validation library -->
+<script type="text/javascript" src="Scripts/angular-validation/angular-validation.min.js"></script>
+```
+
 ###Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
