@@ -1,10 +1,10 @@
-###Dependencies
+###1. Dependencies
 1. [Angular-Translate](https://github.com/PascalPrecht/angular-translate)
 2. [Angular-Translate JSON loader] (https://github.com/angular-translate/bower-angular-translate-loader-static-files)
 3. [Bootstrap 3.x](http://getbootstrap.com/) *is optional* 
 4. [AngularJS 1.2.x / 1.3.x](https://angularjs.org/)
 
-###Installing it through a Package Manager
+###2. Installing it through a Package Manager
 ######Bower
 ```javascript
 // You can install with
@@ -25,7 +25,7 @@ When used with **IIS**, also make sure to map the JSON type in your `Web.Config`
     <mimeMap fileExtension=".json" mimeType="application/json" />
 </staticContent>
 ```
-###Include all Scripts depencies
+###3. Include all Scripts depencies
 ######Bower
 ```html
 <!-- Angular-Translate with the JSON loader -->
@@ -52,7 +52,7 @@ When used with **IIS**, also make sure to map the JSON type in your `Web.Config`
 <script type="text/javascript" src="Scripts/angular-validation/angular-validation.min.js"></script>
 ```
 
-###Angular App
+###4. Angular App
 You need to inject both the Angular-Validation and Angular-Translate to your App module
 
 ```javascript
@@ -60,7 +60,7 @@ You need to inject both the Angular-Validation and Angular-Translate to your App
 var myApp = angular.module('myApp', ['ngRoute', 'ghiscoding.validation', 'pascalprecht.translate']);
 ```
 
-###Configure the Angular-Translate locale loader
+###5. Configure the Angular-Translate locale loader
 ######Bower
 ```javascript
 // include validation languages
@@ -93,21 +93,7 @@ myApp.config(function ($translateProvider) {
 });
 ```
 
-###Service
-To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
-```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
-    var myValidation = new validationService();
-});
-```
-
-###Requirements
-Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
-
-*The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
-
-###CSS Styling
+###6. CSS Styling
 You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text. So for my personal config, I use the following CSS:
 ```css
 /* AngularJS Form validation styling */
@@ -132,3 +118,20 @@ You could optionally add some styling to your elements, I personally prefer to h
     font-style: italic;
 }
 ```
+
+###7. Angular-Validation Service
+To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
+```javascript
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', function ($scope, validationService) {
+    var myValidation = new validationService();
+});
+```
+
+###8. Requirements
+Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
+
+*The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
+
+###9. Start coding
+That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionality**, so make sure to check in all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thanks!!!
