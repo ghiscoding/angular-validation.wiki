@@ -22,7 +22,7 @@
 * Properties & Options
     * [Inputs (all local options)](/ghiscoding/angular-validation/wiki/Inputs-(local-options))
     * [Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
-   * [ControllerAs Syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
+    * [ControllerAs Syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 * Validators
     * [Available Validator Rules](/ghiscoding/angular-validation/wiki/Available-Validators-(rules))
     * [Custom Regular Expression Pattern](/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern)
