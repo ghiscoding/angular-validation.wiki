@@ -22,6 +22,7 @@ app.controller('MyController', ['validationService', function (validationService
 ```
 
 ####This would FAIL
+The following code would would fail because the Directive already processed the validation before reaching your function and getting the controllerAs is already too late.
 ```javascript
 app.controller('MyController', ['validationService', function (validationService) {
   var vm = this;
@@ -31,7 +32,7 @@ app.controller('MyController', ['validationService', function (validationService
      // and use the myValidation Service object previously created outside of this function
      myValidation.checkFormValidity(vm.myform);
 
-     // this would would FAIL because the Directive already processed the validation before reaching your function and getting the controllerAs is already too late.
+     // calling the controllerAs here would would FAIL, it's too late in the process
      new validationService({ controllerAs: vm }).checkFormValidity(vm.myform);
   }
 }]);
