@@ -46,6 +46,7 @@ myApp.config(function ($translateProvider) {
 2. [Angular-Translate JSON loader] (https://github.com/angular-translate/bower-angular-translate-loader-static-files)
 3. [Bootstrap 3.x](http://getbootstrap.com/) *is optional* 
 4. [AngularJS 1.2.x / 1.3.x](https://angularjs.org/)
+
 ###Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
