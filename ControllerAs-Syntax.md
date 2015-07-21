@@ -6,7 +6,8 @@ From the [Live Plunker Demo](http://plnkr.co/jADq7H) you can see the `Controller
 
 ####Directive/Service
 ```javascript
-app.controller('MyController', function (validationService) {
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', function ($scope, validationService) {
   var vm = this;
 
   // declare the Angular-Validation global options BEFORE the functions declaration
@@ -26,7 +27,8 @@ app.controller('MyController', function (validationService) {
 ####This would FAIL
 The following code would would fail because the Directive already processed the validation before reaching your function and getting the controllerAs is already too late.
 ```javascript
-app.controller('MyController', ['validationService', function (validationService) {
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', function ($scope, validationService) {
   var vm = this;
 
   // then after, you can declare your functions
@@ -37,5 +39,5 @@ app.controller('MyController', ['validationService', function (validationService
      // calling the controllerAs here would would FAIL, it's too late in the process
      new validationService({ controllerAs: vm }).checkFormValidity(vm.myform);
   }
-}]);
+});
 ```
