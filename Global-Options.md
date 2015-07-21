@@ -4,7 +4,7 @@ For more details about the `ControllerAs` option, please refer to the [Wiki - Co
 
 ######Directive/Service
 ```javascript
-myApp.controller('Ctrl', function ($scope) {
+myApp.controller('Ctrl', function ($scope, validationService) {
   $scope.$validationOptions = { 
     // use the ControllerAs syntax
     controllerAs: vm,
@@ -32,7 +32,7 @@ All of these options can also be defined using the Service.
 
 ######Service Only
 ```javascript
-myApp.controller('Ctrl', function ($scope) {
+myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
   var myValidation = new validationService();
 
