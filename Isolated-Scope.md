@@ -29,6 +29,7 @@ From the Service you can also change it the following way.
 
 *P.S. This only works when all your elements have been defined by the Angular-Validation Service*
 ```javascript
+// inject the validationService inside your Controller
 myApp.controller('ModalCtrl', function ($modalInstance, $scope, validationService) {
 
   // start by creating the service
