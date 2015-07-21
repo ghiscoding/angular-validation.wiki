@@ -1,3 +1,19 @@
+###Dependencies
+1. [Angular-Translate](https://github.com/PascalPrecht/angular-translate)
+2. [Angular-Translate JSON loader] (https://github.com/angular-translate/bower-angular-translate-loader-static-files)
+3. [Bootstrap 3.x](http://getbootstrap.com/) *is optional* 
+4. [AngularJS 1.2.x / 1.3.x](https://angularjs.org/)
+
+###Include all Scripts depencies
+```html
+<!-- Angular-Translate with the JSON loader -->
+<script type="text/javascript" src="Scripts/angular-translate.min.js"></script>
+<script type="text/javascript" src="Scripts/angular-translate-loader-static-files.min.js"></script>
+
+<!-- Angular-Validation library -->
+<script type="text/javascript" src="Scripts/angular-validation/angular-validation.min.js"></script>
+```
+
 ###Angular App
 The angular-validation scripts are now available in 2 formats: uncompressed (`src/*.js`) or minified (`dist/angular-validation.min.js`). The minified script is encapsulating all uncompressed scripts. Also note that `angular-translate` (3rd party module) is also a [dependency](#dependencies).
 
@@ -31,21 +47,6 @@ myApp.config(function ($translateProvider) {
 <script type="text/javascript" src="src/validation-common.js"></script>
 <script type="text/javascript" src="src/validation-rules.js"></script>
 ```
-
-###Include all Scripts depencies
-```html
-<!-- Angular-Translate with the JSON loader -->
-<script type="text/javascript" src="Scripts/angular-translate.min.js"></script>
-<script type="text/javascript" src="Scripts/angular-translate-loader-static-files.min.js"></script>
-
-<!-- Angular-Validation library -->
-<script type="text/javascript" src="Scripts/angular-validation/angular-validation.min.js"></script>
-```
-###Dependencies
-1. [Angular-Translate](https://github.com/PascalPrecht/angular-translate)
-2. [Angular-Translate JSON loader] (https://github.com/angular-translate/bower-angular-translate-loader-static-files)
-3. [Bootstrap 3.x](http://getbootstrap.com/) *is optional* 
-4. [AngularJS 1.2.x / 1.3.x](https://angularjs.org/)
 
 ###Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
