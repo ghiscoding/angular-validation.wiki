@@ -4,7 +4,7 @@
 3. [Bootstrap 3.x](http://getbootstrap.com/) *is optional* 
 4. [AngularJS 1.2.x / 1.3.x](https://angularjs.org/)
 
-###Install
+###Installing it through a Package Manager
 ######Bower
 ```javascript
 // You can install with
