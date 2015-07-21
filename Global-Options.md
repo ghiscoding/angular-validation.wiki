@@ -4,6 +4,9 @@ To change default options globally, you can use the `$scope.$validationOptions`.
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
   $scope.$validationOptions = { 
+    // use the ControllerAs syntax
+    controllerAs: vm,
+
     // set the debounce globally
     debounce: 1500,
     
@@ -32,6 +35,9 @@ myApp.controller('Ctrl', function ($scope) {
 
   // define the scope and isolatedScope, the scope property always needs to be there
   myValidation.setGlobalOptions({ 
+    // use the ControllerAs syntax
+    controllerAs: vm,
+
     // set the debounce globally  
     debounce: 1500, 
 
