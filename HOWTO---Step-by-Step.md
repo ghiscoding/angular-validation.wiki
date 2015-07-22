@@ -21,9 +21,11 @@ PM> Install-Package Angular-Validation-Ghiscoding
 ```
 When used with **IIS**, also make sure to map the JSON type in your `Web.Config`
 ```html
-<staticContent>
-    <mimeMap fileExtension=".json" mimeType="application/json" />
-</staticContent>
+<system.webServer>
+    <staticContent>
+        <mimeMap fileExtension=".json" mimeType="application/json" />
+    </staticContent>
+</system.webServer>
 ```
 ###3. Include all Scripts depencies
 ######Bower
