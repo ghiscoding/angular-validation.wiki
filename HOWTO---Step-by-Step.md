@@ -130,6 +130,8 @@ myApp.controller('Ctrl', function ($scope, validationService) {
 });
 ```
 
+For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
+
 ###8. Requirements on Form Inputs
 Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
 
