@@ -13,4 +13,4 @@ $scope.switchLanguage = function (key) {
   });
 };
 ```
-*P.S. If you define a new Language set, please make a pull request and I would be happy to add them in current project... It would be nice to have Spanish, German or even Chinese :) Thank you.*
+*P.S. If you define a new Language set, please make a pull request and I would be happy to add them in current project... With support from some community members, the library now support over 7 languages, if your language is not in the list then I would be really happy to receive a pull request from your side... Thank you.*
