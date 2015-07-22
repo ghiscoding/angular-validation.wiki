@@ -25,7 +25,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
 ```
 
 ####This would FAIL
-The following code would would fail because the Directive already processed the validation before reaching your function and getting the controllerAs is already too late.
+The following code would would **fail** because the Directive already processed the validation before reaching your function and getting the controllerAs is already too late.
 ```javascript
 // inject the validationService inside your Controller
 myApp.controller('Ctrl', function ($scope, validationService) {
