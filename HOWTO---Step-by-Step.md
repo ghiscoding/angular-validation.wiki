@@ -135,5 +135,6 @@ Angular-Validation requires the element which will use validation to have an htm
 
 *The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
 
+For more examples, please refer to [Wiki - Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Wiki - Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 ###9. Start coding
 That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionality**, so make sure to check in all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thanks!!!
