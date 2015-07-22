@@ -129,6 +129,13 @@ myApp.controller('Ctrl', function ($scope, validationService) {
     var myValidation = new validationService();
 });
 ```
+or if you want to minify your code, you'll need to write it this way
+```javascript
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', ['$scope', 'validationService', function ($scope, validationService) {
+    var myValidation = new validationService();
+}]);
+```
 
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
