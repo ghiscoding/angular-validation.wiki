@@ -1,4 +1,6 @@
-You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text **but** if you want red border around your input, make sure to make it show **only** after it's dirty by using the CSS `ng-dirty`. So for my personal config, I use the following CSS:
+You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text 
+
+**Note:** If you want red border around your input, make sure to make it show after it's dirty and touched by using the CSS `ng-dirty` and `ng-touched`. So for my personal config, I use the following CSS:
 ```css
 /* AngularJS Form validation styling */
 .validation.help-block {
