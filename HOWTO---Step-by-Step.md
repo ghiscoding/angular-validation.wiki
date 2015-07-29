@@ -136,6 +136,12 @@ You might be interested in the `ControllerAs` syntax, for more details just go o
 [Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
 ##9. Angular-Validation Directive
+The most common way to use Angular-Validation is through a Directive, and this is so easy, just define the validators you want with the `validation=""` attribute and that's it, the library will take care of the rest (errors will automatically be displayed in your chosen locale translation just below your input). Here is some quick examples:
+```javascript
+<input type="text" name="username" ng-model="user.username" validation="min_len:3|max_len:8|required"  />
+<input type="text" name="firstname" ng-model="user.firstname" validation="alpha_dash|min_len:3|max_len:50|required"  />
+<input type="text" name="lastname" ng-model="user.lastname" validation="alpha_dash|min_len:2|max_len:50|required"  />
+```
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
 
 ###10. Angular-Validation Service
