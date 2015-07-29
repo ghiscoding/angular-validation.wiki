@@ -124,7 +124,21 @@ You could optionally add some styling to your elements, I personally prefer to h
 }
 ```
 
-###7. Angular-Validation Service
+###7. Requirements on Form Inputs
+Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
+
+*The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
+
+For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
+
+###8. ControllerAs syntax
+You might be interested in the `ControllerAs` syntax, for more details just go on the page
+[Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
+
+##9. Angular-Validation Directive
+For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
+
+###10. Angular-Validation Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
 // inject the validationService inside your Controller
@@ -139,14 +153,8 @@ myApp.controller('Ctrl', ['$scope', 'validationService', function ($scope, valid
     var myValidation = new validationService();
 }]);
 ```
-
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
-###8. Requirements on Form Inputs
-Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
 
-*The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
-
-For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
-###9. Start coding
+###11. Start coding
 That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionality**, so make sure to check in all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thanks!!!
