@@ -129,7 +129,7 @@ Angular-Validation requires the element which will use validation to have an htm
 
 *The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
 
-For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
+For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
 
 ###8. Angular-Validation Directive
 The most common way to use Angular-Validation is through a Directive, and this is so easy, just define the validators you want with the `validation=""` attribute and that's it, the library will take care of the rest (errors will automatically be displayed in your chosen locale translation just below your input). Here is some quick examples:
@@ -138,7 +138,7 @@ The most common way to use Angular-Validation is through a Directive, and this i
 <input type="text" name="firstname" ng-model="user.firstname" validation="alpha_dash|min_len:3|max_len:50|required"  />
 <input type="text" name="lastname" ng-model="user.lastname" validation="alpha_dash|min_len:2|max_len:50|required"  />
 ```
-For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
+For more example, see the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
 
 ###9. Angular-Validation Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
@@ -158,8 +158,8 @@ myApp.controller('Ctrl', ['$scope', 'validationService', function ($scope, valid
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
 ###10. ControllerAs syntax
-You might be interested in the `ControllerAs` syntax, for more details just go on the page
-[Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
+You might be interested in the `ControllerAs` syntax, for more details just go on the Wiki documentation
+[ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
 ###11. Start coding
 That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionality**, so make sure to check in all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thanks!!!
