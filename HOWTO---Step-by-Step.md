@@ -1,7 +1,7 @@
 ###1. Dependencies
+* [AngularJS 1.2.x - 1.4.x](https://angularjs.org/)
 * [Angular-Translate](https://github.com/PascalPrecht/angular-translate)
 * [Angular-Translate JSON loader] (https://github.com/angular-translate/bower-angular-translate-loader-static-files)
-* [AngularJS 1.2.x - 1.4.x](https://angularjs.org/)
 * [Bootstrap 3.x](http://getbootstrap.com/) *is optional* 
 
 ###2. Installing it through a Package Manager
