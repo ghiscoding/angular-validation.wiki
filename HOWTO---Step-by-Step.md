@@ -106,11 +106,13 @@ $translateProvider.useStaticFilesLoader({
       suffix: '.json'
     }, 
     {
-      prefix: 'yourOwnTranslationFolder/',
+      prefix: 'yourOwnTranslationFolder/locales/',
       suffix: '.json'
     }]
   });
 ```
+For more details about `Angular-Translate File Loader`, you can go on their website [Angular-Translate Asynchronous loading](https://github.com/angular-translate/angular-translate/wiki/Asynchronous-loading)
+
 ###6. CSS Styling
 You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text 
 
