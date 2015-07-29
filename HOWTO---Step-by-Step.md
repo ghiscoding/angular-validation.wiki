@@ -161,5 +161,8 @@ For more example, see the Wiki documentation [Service Examples](/ghiscoding/angu
 You might be interested in the `ControllerAs` syntax, for more details just go on the Wiki documentation
 [ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
-###11. Start coding
-That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionality**, so make sure to check in all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thanks!!!
+###11. Validators
+The list of validators is available in the Wiki document [Available Validators (rules)](/ghiscoding/angular-validation/wiki/Available-Validators-(rules)) and you could also define your own [Custom Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern) rules.
+
+###12. Start coding
+That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionality**, so make sure to check in all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thank you!!!
