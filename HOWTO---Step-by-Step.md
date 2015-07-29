@@ -63,7 +63,7 @@ var myApp = angular.module('myApp', ['ghiscoding.validation', 'pascalprecht.tran
 ```
 
 ###5. Configure the Angular-Translate Provider (JSON)
-Angular-Validation uses the popular Angular-Translate to load and use locale translations for error displaying.
+Angular-Validation uses the popular `Angular-Translate` to load and use locale translations for error displaying. You need to configure the provider by simply pointing it to the Angular-Validation locale JSON files.
 ######Bower
 ```javascript
 // include validation languages
@@ -125,10 +125,9 @@ You could optionally add some styling to your elements, I personally prefer to h
 ```
 
 ###7. Requirements on Form Inputs
-Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: 
-`<input name="input1" ng-model="input1" validation="required" />`.
+Angular-Validation requires the element which will use validation to have an html `name` attribute (if omitted, it will throw an error in the console) so that in the background, the library can use this name to create and show an error into a `<span>` which will show just below your input element. For example: 
 
-*The necessity of `name=""` attribute is new since version 1.3.4+, prior to this change we were asking the user to create his own `<span>` for error displaying. In other words, the `<span>` is now optional, but the `name=""` attribute becomes mandatory and will throw an error if omitted*
+`<input name="input1" ng-model="input1" validation="required" />`.
 
 For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
 
@@ -158,7 +157,7 @@ myApp.controller('Ctrl', ['$scope', 'validationService', function ($scope, valid
 ```
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
-###10. ControllerAs syntax
+###10. ControllerAs Syntax
 You might be interested in the `ControllerAs` syntax, for more details just go on the Wiki documentation
 [ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
