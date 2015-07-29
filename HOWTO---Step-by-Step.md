@@ -131,11 +131,7 @@ Angular-Validation requires the element which will use validation to have an htm
 
 For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
-###8. ControllerAs syntax
-You might be interested in the `ControllerAs` syntax, for more details just go on the page
-[Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
-
-##9. Angular-Validation Directive
+###8. Angular-Validation Directive
 The most common way to use Angular-Validation is through a Directive, and this is so easy, just define the validators you want with the `validation=""` attribute and that's it, the library will take care of the rest (errors will automatically be displayed in your chosen locale translation just below your input). Here is some quick examples:
 ```javascript
 <input type="text" name="username" ng-model="user.username" validation="min_len:3|max_len:8|required"  />
@@ -144,7 +140,7 @@ The most common way to use Angular-Validation is through a Directive, and this i
 ```
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
 
-###10. Angular-Validation Service
+###9. Angular-Validation Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
 // inject the validationService inside your Controller
@@ -161,6 +157,9 @@ myApp.controller('Ctrl', ['$scope', 'validationService', function ($scope, valid
 ```
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
+###10. ControllerAs syntax
+You might be interested in the `ControllerAs` syntax, for more details just go on the page
+[Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
 ###11. Start coding
 That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionality**, so make sure to check in all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thanks!!!
