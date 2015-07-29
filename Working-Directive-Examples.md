@@ -63,6 +63,9 @@ Angular-Validation requires the element which will use validation to have an htm
 <!-- EXCEPTIONS: We could also use our own custom <span> or <div> element when needed, for example input groups wrapper, see next step -->
 ```
 
+###ControllerAs syntax
+You might be interested in the `ControllerAs` syntax, for more details just go on the [Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
+
 ###Display only last error message on each element
 You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
