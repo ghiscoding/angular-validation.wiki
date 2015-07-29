@@ -41,6 +41,10 @@ myApp.controller('Ctrl', function ($scope, validationService) {
 });
 ```
 
+###ControllerAs syntax
+You might be interested in the `ControllerAs` syntax, for more details just go on the page
+[Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
+
 ###Display only last error message on each element
 You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
