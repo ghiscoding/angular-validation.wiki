@@ -71,7 +71,7 @@ $scope.$validationOptions = { displayOnlyLastErrorMsg: false };
 ```
 
 ###Global Options
-To change default options globally, you can use the `$scope.$validationOptions`. These global options can be defined for both the Directive and/or the Service.
+To change default options globally, you can use the `$scope.$validationOptions`. These global options can be defined for both the Directive and/or the Service. For more details, go on the [Wiki - Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
   $scope.$validationOptions = { 
