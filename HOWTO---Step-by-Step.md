@@ -97,7 +97,20 @@ myApp.config(function ($translateProvider) {
   $translateProvider.preferredLanguage('en');
 });
 ```
-
+######Do not mix your own locale translations with the Angular-Validation locales
+If you use `Angular-Translate` in your own project, please make sure to define your translation outside of the ones that Angular-Validation uses, so that you don't have any surprises of your translation being overwritten. To use multiple translations, you can write it this way:
+```javascript
+$translateProvider.useStaticFilesLoader({
+  files: [{
+      prefix: 'Scripts/angular-validation/locales/',
+      suffix: '.json'
+    }, 
+    {
+      prefix: 'yourOwnTranslationFolder/',
+      suffix: '.json'
+    }]
+  });
+```
 ###6. CSS Styling
 You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text 
 
