@@ -63,6 +63,7 @@ var myApp = angular.module('myApp', ['ghiscoding.validation', 'pascalprecht.tran
 ```
 
 ###5. Configure the Angular-Translate Provider (JSON)
+Angular-Validation uses the popular Angular-Translate to load and use locale translations for error displaying.
 ######Bower
 ```javascript
 // include validation languages
