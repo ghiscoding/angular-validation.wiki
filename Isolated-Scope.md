@@ -52,8 +52,14 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope, validationServic
 ```
 
 #####Special Note
-This is kind of a hack, in most cases, passing the isolated scope might actually not be the real scope where your Form is declared, and in that case this hack will work but then showing the `$scope.form1` in the console will present you with an object that does not hold much, it has the `$validationSummary` and the `$name` and a `specialNote` saying that this was created by the Angular-Validation. Something like: 
+This is kind of a hack, in most cases, passing the isolated scope might actually not equal to the real scope where your Form is declared, and in that case the hack will work perfectly for the Angular-Validation, but then showing the `$scope.form1` in the console will present you with an object that is probably much shorter than you expected, it will of course have the `$validationSummary` and the form `$name` and lastly a `specialNote` saying that this was created by the Angular-Validation. Something like the following: 
 
-`$scope.form1: { $name: "form1", $validationSummary: [], specialNote: "Created by Angular-Validation...." }`
+```javascript
+$scope.form1: { 
+  $name: "form1", 
+  $validationSummary: [], 
+  specialNote: "Created by Angular-Validation...." 
+}
+```
 
-All that to say, the hack makes this possible without any problems, go ahead use it, but please take in consideration that it was added specifically for `$validationSummary` and `checkFormValidity()` and of course the `Angular-Validation` itself... but please do not post any issues saying that the form object does not hold this or that, I know about it and it's normal behavior.
+All that to say, the hack of creating an `isolatedScope` is working great, so go ahead use it, but please take in consideration that it was added specifically for `$validationSummary` and `checkFormValidity()` and of course the `Angular-Validation` library itself... but please do not post any issue telling me that the form object does not hold this or that, I know about it and it's normal behavior.
