@@ -2,7 +2,7 @@ Since version `1.3.35`
 
 With Angular-Validation you can also use custom regular expression, there is no limitation on this validator itself and you can even use the pipe `" | "` inside the regular expression without being scared of interfering with the other validation filters. The only thing required, is to prefix the validator with `pattern=` and then add your regular expression pattern and at the end use `:alt=` to provide an [Alternate Text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators) for showing your custom error message. There is also no need to escape anything, just use regular expression and you're good to go. So in resume, the syntax would look like this `pattern=/.../:alt=Your error message`
 
-####Directive
+######Directive
 ```html
 <!-- let's define a quick pattern for testing date code (YYWW) -->
 <input type="text" name="datecode" 
@@ -16,7 +16,7 @@ With Angular-Validation you can also use custom regular expression, there is no 
 <input type="text" name="fullname"
     validation="alpha_dash_spaces|pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required" />
 ```
-####Service
+######Service
 Same thing but your validator rules are defined in the controller
 ```javascript
 // inject the validationService inside your Controller
@@ -37,7 +37,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
     .addValidator('fullname', 'pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required');
 });
 ```
-#####Test your Regular Expression Pattern before adding it to Angular-Validation
+####Test your Regular Expression Pattern before adding it to Angular-Validation
 Make sure they work before adding them as a validation
 ```javascript
 // pattern accepting 2 words separated by a space (example a person full name)
@@ -46,7 +46,7 @@ var result1 = pattern.test("John Smith");   // will return True
 var result2 = pattern.test("JohnSmith");    // will return False
 ```
 
-#####Add it as a validation
+####Add it as a validation
 Alright we tested it, let's use it
 ```html
 <input type="text" name="fullname" 
