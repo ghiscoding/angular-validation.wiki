@@ -30,7 +30,7 @@ myApp.controller('Ctrl', function ($scope) {
 
 All of these options can also be defined using the Service. 
 
-######Service Only
+######Service
 ```javascript
 // inject the validationService inside your Controller
 myApp.controller('Ctrl', function ($scope, validationService) {
@@ -59,4 +59,9 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   });
 
 }); 
+```
+Instead of calling the `setGlobalOptions()`, you could alternatively also directly use the `validationService` constructor, like the following: 
+```javascript
+// using the constructor
+var myValidation = new validationService({ controllerAs: vm, debounce: 1500 });
 ```
