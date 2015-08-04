@@ -60,7 +60,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
 
 }); 
 ```
-Instead of calling the `setGlobalOptions()`, you could alternatively also directly use the `validationService` constructor, like the following: 
+Instead of calling the `setGlobalOptions()`, you could alternatively also directly use the `validationService` Constructor which is much shorter syntax:
 ```javascript
 // using the constructor
 var myValidation = new validationService({ controllerAs: vm, debounce: 1500 });
