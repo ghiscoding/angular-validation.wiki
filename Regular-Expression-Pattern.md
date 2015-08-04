@@ -54,9 +54,9 @@ Alright we tested it, let's use it
 ```
 
 ###Important Notice (on previous implementation)
-######regex:...:regex is Deprecated
+######regex: ... :regex is DEPRECATED
 [Previous (regex) implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` has been deprecated but it's still part of Angular-Validation, so don't be afraid it won't break your code even if you keep old implementation (both old and new works).
 ######Why?
-The usage of it was different and was requiring to escape everything, provide an error message directly inside the validator and was not close enough to regular expression to my taste. Since I also created the `:alt=` ([alternate text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)) later, it also make sense to use it so it follows a more concise standard.
+The usage of it was different and was requesting a few things: required to escape everything, required providing an error message directly inside the validator and finally was not close enough (to my taste) to regular expression. Since I also created the `:alt=` ([alternate text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)) later in the development of the library, it also make sense to use it, so that it follows a much more concise standard.
 ######Suggestion
-So I strongly suggest you to update your code and use the new `pattern=` validator, you will gain in term of how easy it is to add custom regular expression... but don't being afraid, your code still works with the old implementation. It's just a suggestion ;)
+So I strongly suggest you to update your code and use the new `pattern=` validator, you will gain in term of how easy it is to add custom regular expression... but don't being afraid break changes, your code does still works with the old implementation. It's just a suggestion ;)
