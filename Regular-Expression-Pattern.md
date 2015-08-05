@@ -37,7 +37,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
     .addValidator('fullname', 'pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required');
 });
 ```
-####Test your Regular Expression Pattern before adding it to Angular-Validation
+####Test your Pattern before adding it to Angular-Validation
 Make sure they work before adding them as a validation
 ```javascript
 // pattern accepting 2 words separated by a space (example a person full name)
