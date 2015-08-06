@@ -1,6 +1,8 @@
 Since version `1.3.35`
 
-With Angular-Validation you can also use custom regular expression, there is no limitation on this validator itself and you can even use the pipe `" | "` inside the regular expression without being scared of interfering with the other validation filters. The only thing required, is to prefix the validator with `pattern=` and then add your regular expression pattern and at the end use `:alt=` to provide an [Alternate Text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators) for showing your custom error message. There is also no need to escape anything, just use regular expression and you're good to go. So in resume, the syntax would look like this `pattern=/.../:alt=Your error message`
+With Angular-Validation you can also use Custom Regular Expression Patterns, there is no limitation on the Validator itself and you can even use the pipe `" | "` inside the regular expression without being scared of interfering with the other validation filters. The only thing required, is to prefix the Validator with `pattern=` and then add your regular expression pattern and finally at the end use the `:alt=` to provide an [Alternate Text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators) for showing your custom error message. 
+
+There is also no need to escape anything, just use regular expression and you're good to go. So in resume, the syntax would look like this `pattern=/.../:alt=Your error message`
 ####Examples
 ######Directive
 ```html
