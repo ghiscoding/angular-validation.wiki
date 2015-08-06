@@ -96,7 +96,7 @@ myApp.controller('Ctrl', function ($scope) {
     });
     ```
 
-As you can see, it's not as easy as simply using the Alternate Text, but it's still an option. For example, I use it myself in my [Live Plunker Demo](http://plnkr.co/jADq7H) on the `input4` of both the Directive and Service. The reason being that I want a fixed and generic message for my Protractor tests. 
+As you can see, using the option(2) is not as easy as the option(1), but it's still an option. It could be useful in some cases, for example, I use it myself in my [Live Plunker Demo](http://plnkr.co/jADq7H) on the `input4` of both the Directive and Service. The reason being that I want a fixed and generic message for my Protractor tests. 
 
 ###Important Notice (on previous implementation)
 ######regex: ... :regex is Deprecated
