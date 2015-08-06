@@ -10,11 +10,11 @@ There is also no need to escape anything, just use regular expression and you're
 <input type="text" name="datecode" 
     validation="pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW" />
 
-<!-- you can also mix it with other validators -->
+<!-- you can mix it with other validators -->
 <input type="text" name="datecode" 
     validation="alpha|exact_len:4|pattern=/^(0[9]|1[0-9]|2[0-9]|3[0-9])(5[0-2]|[0-4][0-9])$/:alt=Pattern must be YYWW|required" />
 
-<!-- another sweet example, a person full name (first+last name) -->
+<!-- another sweet example, a person's full name (first+last name) -->
 <input type="text" name="fullname"
     validation="alpha_dash_spaces|pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required" />
 ```
