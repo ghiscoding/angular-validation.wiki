@@ -1,6 +1,6 @@
 Validators can now use alternate text instead of the usual defined locale $translate text, for example seeing "Field is Required" on a `<select>` might not always be useful, it might be more useful to see an alternate text that is "Please choose an option". Alternate text works on all type of validators and are defined by adding `:alt=` at the end of any Validator, it could be used on 1 or more Validator(s) directly inside the `validation=""` attribute. See the examples below.
 
-####Directive
+######Directive
 ```html
 <!-- You can use translate in your HTML -->
 <!-- Example #1 with 1 alternate text on 1 of the 2 validators -->
@@ -13,7 +13,7 @@ Validators can now use alternate text instead of the usual defined locale $trans
 <input name="input1" validation="min_len:5|required:alt={{ 'YOUR_TEXT' | translate }}" />
 ```
 
-####Service
+######Service
 ```javascript
 // inject the validationService inside your Controller
 myApp.controller('CtrlValidationService', function ($scope, $translate, validationService) {
