@@ -2,27 +2,33 @@ To change default options globally, you can use the `$scope.$validationOptions`.
 
 For more details about the `ControllerAs` option, please refer to the [Wiki - ControllerAs Syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
+####Available Global Options
+```javascript
+// use the ControllerAs syntax
+controllerAs: vm,
+
+// set the debounce globally
+debounce: 1500,
+    
+// display only last error message on each input element (False by default)
+// for example if 3 errors are on the element, only the last message would show up
+displayOnlyLastErrorMsg: false,
+
+// set which scope Angular-Validation will use
+// mainly used by $validationSummary and by checkFormValidity(), resetForm(), removeValidator()
+isolatedScope: $scope,         
+
+// pre-validate all form elements, False by default
+preValidateFormElements: false 
+
+// reset Global Options on Route Change, True by default
+resetGlobalOptionsOnRouteChange: true
+```
+####Examples
 ######Directive/Service
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
-  $scope.$validationOptions = { 
-    // use the ControllerAs syntax
-    controllerAs: vm,
-
-    // set the debounce globally
-    debounce: 1500,
-    
-    // display only last error message on each input element (false by default)
-    // for example if 3 errors are on the element, only the last message would show up
-    displayOnlyLastErrorMsg: false,
-
-    // set which scope Angular-Validation will use
-    // mainly used by $validationSummary and by checkFormValidity(), resetForm(), removeValidator()
-    isolatedScope: $scope,         
-
-    // pre-validate all form elements, false by default
-    preValidateFormElements: false 
-  }; 
+  $scope.$validationOptions = { debounce: 1500, /* etc... */ }; 
 });
 ```
 
@@ -38,25 +44,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   var myValidation = new validationService();
 
   // define the scope and isolatedScope, the scope property always needs to be there
-  myValidation.setGlobalOptions({ 
-    // use the ControllerAs syntax
-    controllerAs: vm,
-
-    // set the debounce globally  
-    debounce: 1500, 
-
-    // display only last error message on each input element (false by default)
-    // for example if 3 errors are on the element, only the last message would show up
-    displayOnlyLastErrorMsg: false,
-
-    // set which scope Angular-Validation will use, mainly for $validationSummary and checkFormValidity()
-    // scope & isolatedScope are equivalent but scope is mandatory while isolatedScope is not, so it is suggested to just use scope:
-    scope: $scope, 
-    isolatedScope: $scope, 
-
-    // pre-validate all form elements, false by default
-    preValidateFormElements: false 
-  });
+  myValidation.setGlobalOptions({ debounce: 1500, /* etc... */ });
 
 }); 
 ```
