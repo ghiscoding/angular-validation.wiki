@@ -82,7 +82,7 @@ Confirmation field does not match specified field "Password".
 * `not_in_list:foo,bar,..` Ensures the value is included inside the given list of values. The list must be separated by ',' and also accept words with spaces for example "ice cream".
 * `numeric` Only positive numeric value (float, integer).
 * `numeric_signed` Only numeric value (float, integer) can also be signed (-/+).
-* `pattern` Ensure it follows a regular expression pattern... please see [Regular Expression Pattern](https://github.com/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern)
+* `pattern` Ensure it follows a regular expression pattern... please see [Regular Expression Pattern](/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern)
 * `required` Ensures the specified key value exists and is not empty
 * `same` alias of `match`.
 * `size` will auto-detect value type then use proper validator. Numbers use `exact_num`, string use `exact_len`.
