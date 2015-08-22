@@ -48,7 +48,7 @@ All validators are written as `snake_case` but it's up to the user's taste and c
 * `integer_signed` Only integer, could be signed (-/+) positive/negative.
 * `ipv4` Check for valid IP (IPv4)
 * `ipv6` Check for valid IP (IPv6)
-* `match:n` Match another input field(n), where (n) must be the exact ngModel attribute of input field to compare to.
+* `match:n` Match another input field(n), where (n) must be the exact ngModel attribute of input field to compare to. The error message will use the `friendly-name` if it was provided on first input, ex.: `<input friendly-name="Password".../>` will display :: Confirmation field does not match specified field "Password".
 * `match:n,t` Match another input field(n), same as (match:n) but also include (t) for alternate input name to be displayed in the error message (it still uses a generic error message, if you really wish to replace the full error message then you should use `match:n:alt` see [:alt](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators))
 * `max_date_iso` alias of `date_iso_max`.
 * `max_date_euro_long` alias of `date_euro_long_max`.
