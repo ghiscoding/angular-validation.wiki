@@ -22,7 +22,7 @@ If you start using Angular-Validation, please click on the **Star** and add it a
 
 
 ## Tested with Protractor
-Angular-validation now has a full set of **End-to-End tests** with **Protractor**, there is over 1700+ assertions, it starts by testing the original live demo page and then goes on with a complete test suite of All Validators in both the Angular-Validation Directive and Service.
+Angular-validation now has a full set of **End-to-End tests** with **Protractor**, there is over 1800+ assertions, it starts by testing the original live demo page and then goes on with a complete test suite of All Validators in both the Angular-Validation Directive and Service.
 
 
 Why use angular-validation?
