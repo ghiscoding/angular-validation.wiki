@@ -52,7 +52,11 @@ Let's take again our code example defined previously:
         name="input1"
         ng-model="vm.tags1"
         validation="in_list:Tag4,Tag5|required"
-        validation-array-objprop="text">
+        validation-array-objprop="text"
+        
+        <!-- we could specify the argument validArrayRequireHowMany, but we could also skip it as it is defined as 'one' by default -->
+        valid-array-require-how-many="one"
+        >        
   </tags-input>
 ```
 If we provide a list which include 'Tag4' then our list becomes automatically Valid.
