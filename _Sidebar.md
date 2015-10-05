@@ -7,6 +7,7 @@
     * [CSS Styling](/ghiscoding/angular-validation/wiki/CSS-Styling)
     * [Locales (languages)](/ghiscoding/angular-validation/wiki/Locales-(languages))
 * Code Samples
+    * [3rd Party Addon Validation](/ghiscoding/angular-validation/wiki/3rd-Party-Addons)
     * [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
     * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
