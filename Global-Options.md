@@ -14,6 +14,10 @@ debounce: 1500,
 // for example if 3 errors are on the element, only the last message would show up
 displayOnlyLastErrorMsg: false,
 
+// providing a formName helps Angular-Validation with the validationSummary
+// mandatory when validating an external 3rd party addon
+formName: 'yourFormName',
+
 // set which scope Angular-Validation will use
 // mainly used by $validationSummary and by checkFormValidity(), resetForm(), removeValidator()
 isolatedScope: $scope,         
