@@ -1,6 +1,6 @@
 ## All the possible options that can be defined locally to each Form Elements (inputs)
 
-###Debounce
+####Debounce
 Debounce is the timeout delay after which the user stop typing, the validation will then come in play. By default Angular-Validation as a `debounce` of 1 second and so by default the user will not be annoyed by validation errors until he stops typing for a second. The number passed to the `debounce` is defined in millisecond (1000ms = 1sec).
 
 This property can also be redefined in the Global Options.
@@ -21,7 +21,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   myValidation.addValidator({ elmName: 'input2', debounce: 5000, rules: 'numeric_signed|required' });
 });
 ```
-###Friendly-Name
+####Friendly-Name
 Friendly name as the name suggest is to give more friendly input names, because a name of "input1" might not mean much to the user, a name of "First Name" is a much more friendly name to read and could also be used in the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) as well.
 ######Directive
 ```html
@@ -37,7 +37,7 @@ Friendly name as the name suggest is to give more friendly input names, because 
   myValidation.addValidator({ elmName: 'input2', friendlyName: $translate.instant('FIRST_NAME'), rules: 'required' });
 ```
 
-###Validation-Error-To
+####Validation-Error-To
 Angular-Validation create it's own <span> after your input element, but in some cases you might want to define your own since in some cases, it could break some of the UI display. I encounter the problem myself when using Bootstrap on inputs with `input-group`, it has so much wrapping around the input that the next available element might not be the one we want. In these special occasions, we will add a `<span>` or a `<div>` for displaying the possible error and give the this element an `id="someId"` or a `class="className"` and then reference it inside our input. We could actually move the error element anywhere we want with this method, just don't forget to name it with an `id` or a `className` and call the `validation-error-to` attribute. This attribute could be called in 3 different ways: with `'.'` (element error className) or with/without `'#'` (element error id) We could even do a validation summary with this...just saying hehe.
 
 ######Directive
@@ -84,4 +84,34 @@ myValidation.addValidator({
   elmName: 'input3',
   validationErrorTo: '.myErrorId' // for an ID or use '#myErrorId'
 });
+```
+
+####Validation-Array-Objprop
+Used only when validating an external 3rd party addon (like ngTagsInput)
+######Directive
+```html
+<!-- ngTagsInput external 3rd party addon -->
+<!-- reference 'manufacturer' as the object property -->
+<tags-input 
+        name="input1"
+        ng-model="vm.tags"
+        validation="in_list:Acer,Lenovo,Toshiba|required"
+        validation-array-objprop="manufacturer">
+  </tags-input>
+```
+
+####Valid-Array-Require-How-Many
+Used in combo with `validation-array-objprop', if user want to specify how many values it needs for the complete input to become valid. User can specify **one** or **all** in that argument.
+######Directive
+```html
+<!-- ngTagsInput external 3rd party addon -->
+<!-- all values will be validated against the following conditions -->
+<!-- accept only alphanumeric+space and maximum length of 50 characters -->
+<tags-input 
+        name="input1"
+        ng-model="vm.tags"
+        validation="alpha_space|max_len:50|required"
+        validation-array-objprop="manufacturer"
+        valid-array-require-how-many="all">
+  </tags-input>
 ```
