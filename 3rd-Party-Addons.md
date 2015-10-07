@@ -2,6 +2,9 @@ Since version `1.4.9`
 
 What if you want to validate an input which is an Array of Strings or is using a 3rd party addon? Well `Angular-Validation` can now validate that too. As long as you follow the requirement and the code examples, you should be fine.
 
+#####Demo
+You can find a [Plunker Demo here](http://plnkr.co/4qdsxAeV7zSRUf8Nk2u0)
+
 #####Requirements
 * Input element requires a `name` attributes.
 * ngModel needs to be filled and need to be an Array of Strings/Objects
