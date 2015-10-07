@@ -2,6 +2,9 @@ Let's start with a simple example and then let's get down to real business.
 
 P.S. For real live sample, see the [live Plunker demo](http://plnkr.co/jADq7H) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual forms are inside the `\templates\` folder for a better code separation.
 
+###Demo
+You can find a [Plunker Demo here](http://plnkr.co/jADq7H?p)
+
 ###Requirements
 Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
 
