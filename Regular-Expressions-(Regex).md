@@ -1,4 +1,4 @@
-####DEPRECATED
+###DEPRECATED (but still works, previous code is still in place)
 This implementation of using `regex: ... :regex` has been deprecated, please use the newer implementation of [Regular Expression Pattern](/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern) by writing `pattern=`.
 
 #####Previous implementation
