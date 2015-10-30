@@ -40,7 +40,7 @@ Then calling it inside the DOM with the Directive would be as easy as declaring 
 <input type="text" class="form-control" name="input1" ng-model="input1" 
     validation="remote:customRemoteValidationCheck|required" />
 
-<!-- or if you use the Controller As alias -->
+<!-- or if you use the ControllerAs alias -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
     validation="remote:vm.customRemoteValidationCheck|required" />
 
@@ -59,9 +59,9 @@ Same thing but your validator rules are defined in the controller
 // inject the validationService inside your Controller
 myApp.controller('Ctrl', function ($scope, validationService) {
   // start by creating the service
-  var myValidation = new validationService();
+  var vs = new validationService();
 
-  myValidation.addValidator({
+  vs.addValidator({
     elmName: 'input1',
     scope: $scope,
     rules: 'remote:customRemoteValidationCheck|required'
@@ -71,10 +71,14 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   // rules: 'remote:vm.customRemoteValidationCheck|required'
 
   // or combine it with multiple validators
-  myValidation.addValidator({
+  vs.addValidator({
     elmName: 'input1',
     scope: $scope,
     rules: 'alpha|min_len:2|remote:customRemoteValidationCheck|required'
+  });
+
+  // or as a 1 line
+  vs.addValidator('input1', 'alpha|min_len:2|remote:customRemoteValidationCheck|required');
   });
 });
 ```
