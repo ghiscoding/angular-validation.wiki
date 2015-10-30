@@ -4,6 +4,8 @@ For a Custom Validation function (custom rules validation) to work, it is expect
 
 If you want to create a custom function with `Promise` then you should probably look at the [Wiki - Remote Validation (AJAX)](https://github.com/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX)), it's the same implementation with promises.
 
+####Demo
+You can find a [Plunker Demo here](http://plnkr.co/GrZeyD)
 #####Custom Validation function
 Please note that there is 2 ways of defining a custom error message that will be displayed if an error occur.
 
