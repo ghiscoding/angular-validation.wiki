@@ -2,6 +2,8 @@ Since version `1.4.11`
 
 For a Custom Validation function (custom rules validation) to work, it is expected that you declare a custom function in your `Controller` which will return a `boolean` or an `Object`. Keep reading below to understand how to code your custom function.
 
+If you want to create a custom function with `Promise` then you should probably look at the [Wiki - Remote Validation (AJAX)](https://github.com/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX)), it's the same implementation with promises.
+
 #####Custom Validation function
 Please note that there is 2 ways of defining a custom error message that will be displayed if an error occur.
 
