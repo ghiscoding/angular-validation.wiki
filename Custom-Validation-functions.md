@@ -26,7 +26,6 @@ vm.myCustomValidation1 = function() {
     return { isValid: false, message: 'custom error' };
   }
 ```
-Then calling it inside the DOM with the Directive would be as easy as declaring another Validator inside your validation declaration (see below). For the error message display, it's preferable to deal with it directly inside your defined function (as we just saw on top) and resolve the promise with an object that will include your error message, for example: `deferred.resolve({ isValid: false, message: 'Server error message.'});` You could also use the alternate text but I would suggest not to and instead use the error message in the resolve. Please note that resolving the error message from the server will only show *after* the promise is finished (or should we say resolved), while on the other hand if you decide to use the `alt=`, this message would instead show right away (without waiting for server response) and is most probably not what you want (hence why I said, it's not a good suggestion). 
 
 ####Directive
 ```html
