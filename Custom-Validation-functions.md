@@ -6,7 +6,8 @@ If you want to create a custom function with `Promise` then you should probably 
 
 ####Demo
 You can find a [Plunker Demo here](http://plnkr.co/GrZeyD)
-#####Custom Validation function
+
+####Custom Validation function
 Please note that there is 2 ways of defining a custom error message that will be displayed if an error occur.
 
 1. Use the `:alt=` (alternate text) message through the validator, example: `validation="custom:myValidation:alt=Custom error"`
