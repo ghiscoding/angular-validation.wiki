@@ -14,6 +14,7 @@
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
     * [Isolated Scope](/ghiscoding/angular-validation/wiki/Isolated-Scope)
     * [PreValidate Form (on page load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
+    * [Custom Validation function](/ghiscoding/angular-validation/wiki/Custom-Validation-functions)
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
     * [Remove a Validator](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
     * [Reset Form](/ghiscoding/angular-validation/wiki/Reset-Form)
