@@ -84,3 +84,5 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   vs.addValidator('input1', 'alpha|min_len:2|custom:myCustomValidation|required');
 });
 ```
+
+For a complete test case example, you could also look at my code sample in my folder [more-examples/customJavascript](https://github.com/ghiscoding/angular-validation/tree/master/more-examples/customJavascript)
