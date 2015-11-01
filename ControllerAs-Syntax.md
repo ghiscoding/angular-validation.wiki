@@ -11,7 +11,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   var vm = this;
 
   // declare the Angular-Validation global options BEFORE the functions declaration
-  var myValidation = new validationService({ controllerAs: vm });
+  var vs = new validationService({ controllerAs: vm });
 
   // OR you could also do it in 2 lines
   var vs= new validationService();
