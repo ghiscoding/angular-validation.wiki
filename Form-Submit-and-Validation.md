@@ -1,6 +1,8 @@
 The Angular-Validation concept was first introduced with the use `ngDisabled` on the submit button, but you could also leave the submit button available but run an extra function to check the form validity before proceeding with our submit (that function is available through the ValidationService as `checkFormValidity()`).
 
 *You could also use the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) for displaying all errors as a header, footer or anywhere you want to place it*
+
+####Directive/Service
 ```html
 <!-- Option #1 - click on submit button will call a function -->
 <button type="submit" ng-click="submitForm()" ng-click="">Save</button>
@@ -35,5 +37,23 @@ myApp.controller('Ctrl', function ($scope, validationService) {
         event.preventDefault();
     }
   }
+});
+```
+
+####Using the ControllerAs syntax
+```javascript
+// inject the validationService inside your Controller
+myApp.controller('Ctrl', function ($scope, validationService) {
+  var vm = this;
+
+  // declare the Angular-Validation global options BEFORE the functions declaration
+  var vs = new validationService({ controllerAs: vm });
+
+  // then after, you can declare your functions
+  vm.submit = function () {
+     // and use the vs Service object previously created outside of this function
+     if(vs.checkFormValidity(vm.myform)) {
+         // proceed with submit
+     }
 });
 ```
