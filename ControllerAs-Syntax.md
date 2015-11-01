@@ -20,7 +20,9 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   // then after, you can declare your functions
   vm.submit = function () {
      // and use the vs Service object previously created outside of this function
-     vs.checkFormValidity(vm.myform);
+     if(vs.checkFormValidity(vm.myform)) {
+	      // proceed with submit
+     }
 });
 ```
 
