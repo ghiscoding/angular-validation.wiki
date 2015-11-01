@@ -14,7 +14,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   var vs = new validationService({ controllerAs: vm });
 
   // OR you could also do it in 2 lines
-  var vs= new validationService();
+  var vs = new validationService();
   vs.setGlobalOptions({ controllerAs: vm });
 
   // then after, you can declare your functions
