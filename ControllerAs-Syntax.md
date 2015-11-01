@@ -14,13 +14,13 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   var myValidation = new validationService({ controllerAs: vm });
 
   // OR you could also do it in 2 lines
-  var myValidation = new validationService();
-  myValidation.setGlobalOptions({ controllerAs: vm });
+  var vs= new validationService();
+  vs.setGlobalOptions({ controllerAs: vm });
 
   // then after, you can declare your functions
   vm.submit = function () {
-     // and use the myValidation Service object previously created outside of this function
-     myValidation.checkFormValidity(vm.myform);
+     // and use the vs Service object previously created outside of this function
+     vs.checkFormValidity(vm.myform);
 });
 ```
 
@@ -34,7 +34,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   // then after, you can declare your functions
   vm.submit = function () {
      // and use the myValidation Service object previously created outside of this function
-     myValidation.checkFormValidity(vm.myform);
+     vs.checkFormValidity(vm.myform);
 
      // calling the controllerAs here would would FAIL, it's too late in the process
      new validationService({ controllerAs: vm }).checkFormValidity(vm.myform);
