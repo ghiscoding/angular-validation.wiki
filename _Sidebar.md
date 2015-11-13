@@ -6,6 +6,8 @@
     * [Bower/NuGet Packages](/ghiscoding/angular-validation/wiki/Download-and-Install-it)
     * [CSS Styling](/ghiscoding/angular-validation/wiki/CSS-Styling)
     * [Locales (languages)](/ghiscoding/angular-validation/wiki/Locales-(languages))
+* Demo
+    * [Live Demo on Plunker](http://plnkr.co/jADq7H)
 * Code Samples
     * [3rd Party Addon Validation](/ghiscoding/angular-validation/wiki/3rd-Party-Addons)
     * [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
@@ -21,8 +23,6 @@
 * Custom Validations
     * [Custom Validation function](/ghiscoding/angular-validation/wiki/Custom-Validation-functions)
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
-* Demo
-    * [Live Demo on Plunker](http://plnkr.co/jADq7H)
 * Properties & Options
     * [Inputs (all local options)](/ghiscoding/angular-validation/wiki/Inputs-(local-options))
     * [Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
