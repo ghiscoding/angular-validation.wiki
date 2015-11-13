@@ -13,7 +13,7 @@
     * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
     * [Isolated Scope](/ghiscoding/angular-validation/wiki/Isolated-Scope)
-    * [PreValidate Form (on page load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
+    * [PreValidate Form (on load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
     * [Custom Validation function](/ghiscoding/angular-validation/wiki/Custom-Validation-functions)
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
     * [Reset Form](/ghiscoding/angular-validation/wiki/Reset-Form)
