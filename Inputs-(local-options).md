@@ -1,4 +1,4 @@
-## All the possible options that can be defined locally to each Form Elements (inputs)
+## All the possible options (or attributes) that can be defined locally to each Form Elements (inputs)
 
 ####Debounce
 Debounce is the timeout delay after which the user stop typing, the validation will then come in play. By default Angular-Validation as a `debounce` of 1 second and so by default the user will not be annoyed by validation errors until he stops typing for a second. The number passed to the `debounce` is defined in millisecond (1000ms = 1sec).
