@@ -135,9 +135,11 @@ You could optionally add some styling to your elements, I personally prefer to h
 ```
 
 ###7. Requirements on Form Inputs
-Angular-Validation requires the element which will use validation to have an html `name` attribute (if omitted, it will throw an error in the console) so that in the background, the library can use this name to create and show an error into a `<span>` which will show just below your input element. For example: 
+Angular-Validation requires the element which will use validation to have an html `name` attribute (if omitted, it will throw an error in the console). So that in the background, the library can use this name to create and show an error into a `<span>` which will show just below your input element. For example: 
 
 `<input name="input1" ng-model="input1" validation="required" />`.
+
+Also make sure that your form as a name as well when using Validation Summary.
 
 For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
