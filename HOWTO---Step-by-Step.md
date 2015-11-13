@@ -91,7 +91,7 @@ myApp.config(function ($translateProvider) {
 });
 ```
 ######Do not mix your own locale translations with the Angular-Validation locales
-If you use `Angular-Translate` in your own project, please make sure to define your translation outside of the ones that Angular-Validation uses, so that you don't have any surprises of your translation being overwritten. To use multiple translations, you can write it this way:
+If you use `Angular-Translate` in your own project, please make sure to define your translations outside of the ones used by Angular-Validation, to avoid unhappy surprises of overwriting your own translations. To use multiple translations, you can write it this way:
 ```javascript
 $translateProvider.useStaticFilesLoader({
   files: [{
