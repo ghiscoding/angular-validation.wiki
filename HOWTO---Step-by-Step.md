@@ -50,7 +50,7 @@ When used with **IIS**, also make sure to map the JSON type in your `Web.Config`
 ```
 
 ###4. Angular App
-You need to inject both the Angular-Validation and Angular-Translate to your App module
+You need to inject both the Angular-Validation and Angular-Translate modules to your App
 
 ```javascript
 // include it your app module ( we need both Translate & Validation)
