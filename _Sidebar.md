@@ -25,7 +25,7 @@
     * [Custom Validation (JS)](/ghiscoding/angular-validation/wiki/Custom-Validation-functions)
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
 * Properties & Options
-    * [Inputs (all local options)](/ghiscoding/angular-validation/wiki/Inputs-(local-options))
+    * [Element possible attributes](/ghiscoding/angular-validation/wiki/Inputs-(local-options))
     * [Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
     * [ControllerAs Syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 * Validators
