@@ -22,7 +22,7 @@
     * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
     * [Validator Remove](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
 * Custom Validations
-    * [Custom Validation function](/ghiscoding/angular-validation/wiki/Custom-Validation-functions)
+    * [Custom Validation (JS)](/ghiscoding/angular-validation/wiki/Custom-Validation-functions)
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
 * Properties & Options
     * [Inputs (all local options)](/ghiscoding/angular-validation/wiki/Inputs-(local-options))
