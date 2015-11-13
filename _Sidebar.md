@@ -13,7 +13,7 @@
     * [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 * Functionalities
-   * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
+    * [Alternate Text (on errors)](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
     * [Isolated Scope](/ghiscoding/angular-validation/wiki/Isolated-Scope)
     * [PreValidate Form (on load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
