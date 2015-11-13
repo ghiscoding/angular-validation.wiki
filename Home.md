@@ -1,5 +1,5 @@
 #Angular Validation (Directive/Service)
-### Form validation after user inactivity of default 1sec. (customizable timeout)
+### Form validation after user typing inactivity (default 1sec).
 
 Forms Validation with Angular made easy! Angular-Validation is an angular directive/service with locales (languages) with a very simple approach of defining your `validation=""` directly within your element to validate (input, textarea, etc) and...that's it!!! The directive/service will take care of the rest!
 
