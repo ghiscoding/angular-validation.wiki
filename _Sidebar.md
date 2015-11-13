@@ -12,7 +12,8 @@
     * [3rd Party Addon Validation](/ghiscoding/angular-validation/wiki/3rd-Party-Addons)
     * [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
-    * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
+* Functionalities
+   * [Alternate Text on Validators](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
     * [Isolated Scope](/ghiscoding/angular-validation/wiki/Isolated-Scope)
     * [PreValidate Form (on load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
