@@ -60,7 +60,7 @@ vm.myCustomValidation1 = function() {
 ```
 
 ####Service
-Same thing but your validator rules are defined in the controller
+Same thing, except that your validator rules are defined in the controller
 ```javascript
 // inject the validationService inside your Controller
 myApp.controller('Ctrl', function ($scope, validationService) {
