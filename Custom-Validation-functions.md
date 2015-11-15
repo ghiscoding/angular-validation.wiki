@@ -9,6 +9,7 @@ You can find a [Plunker Demo here](http://plnkr.co/GrZeyD)
 
 ####Note
 Please note, the function could be called with or without the parentheses `()`. 
+
 Meaning that this `validation="custom:myFunction"` is equal to this `validation="custom:myFunction()"`
 
 ####Defining your Custom Validation function
