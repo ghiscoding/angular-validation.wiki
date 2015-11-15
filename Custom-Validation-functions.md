@@ -7,6 +7,9 @@ If you want to create a custom function with `Promise` then you should probably 
 ####Demo
 You can find a [Plunker Demo here](http://plnkr.co/GrZeyD)
 
+####Note
+Please note that the function could be called with or without the bracket `()`. Meaning that this `validation="custom:myFunction"` is equal to this `validation="custom:myFunction()"`
+
 ####Defining your Custom Validation function
 Please note that there is 2 ways of defining a custom error message that will be displayed if an error occur.
 
