@@ -60,6 +60,13 @@ vm.myCustomValidation1 = function() {
             name="input1"
             ng-model="vm.model.input1"
             validation="alpha|min_len:2|custom:vm.myCustomValidation|required" />
+
+<!-- we could also pass argument(s) to the function -->
+<input type="text" class="form-control"
+            name="input1"
+            ng-model="vm.model.input1"
+            validation="custom:vm.myCustomValidation($index)|required" />
+
 ```
 
 ####Service
