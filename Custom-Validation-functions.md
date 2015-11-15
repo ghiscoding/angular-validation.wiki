@@ -1,4 +1,4 @@
-Since version `1.4.11` but improved in version `1.4.14.
+Since version `1.4.11` but improved in version `1.4.14`.
 
 For a Custom Validation function (custom rules validation) to work, it is expected that you declare a custom function in your `Controller` which will return a `boolean` or an `Object`. Keep reading below to understand how to code your custom function.
 
