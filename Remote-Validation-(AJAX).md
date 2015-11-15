@@ -1,4 +1,4 @@
-Implemented in version `1.3.25` but is more stable since version `1.3.27+`
+Implemented in version `1.3.25` but was improved in version `1.4.14`
 
 For a Remote Validation to work, it is expected that a declared function in your `Controller` will return a `Promise` in all cases. There is 2 ways of resolving a result, but the 2nd option is preferable, see them both below.
 
