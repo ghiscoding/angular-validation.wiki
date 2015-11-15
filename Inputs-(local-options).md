@@ -21,6 +21,13 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   myValidation.addValidator({ elmName: 'input2', debounce: 5000, rules: 'numeric_signed|required' });
 });
 ```
+####Validation-Callback
+Validation-callback is mainly use because `Angular-Validation` has a defauult `debounce` of a second which basically waits for the user inactivity. We basically run another function after the validation is done (or resolved since internally, it's a promise)
+######Directive
+```html
+<input name="input1" validation-callback="myCallback()" ng-model="input1" validation="required" />
+```
+
 ####Friendly-Name
 Friendly name as the name suggest is to give more friendly input names, because a name of "input1" might not mean much to the user, a name of "First Name" is a much more friendly name to read and could also be used in the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) as well.
 ######Directive
