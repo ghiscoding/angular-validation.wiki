@@ -19,8 +19,9 @@
     * [PreValidate Form (on load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
     * [Reset Form](/ghiscoding/angular-validation/wiki/Reset-Form)
     * [Submit and Validation](/ghiscoding/angular-validation/wiki/Form-Submit-and-Validation)
-    * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)
+    * [Validation Callback](/ghiscoding/angular-validation/wiki/Validation-Callback)
     * [Validator Remove](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
+    * [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary)    
 * Custom Validations
     * [Custom Validation (JS)](/ghiscoding/angular-validation/wiki/Custom-Validation-functions)
     * [Remote Validation (AJAX)](/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX))
