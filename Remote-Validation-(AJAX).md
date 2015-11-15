@@ -54,6 +54,10 @@ Please note that the function could be called with or without the parentheses `(
 <!-- You can combine that with other validators as well -->
 <input type="text" class="form-control" name="input1" ng-model="input1" 
     validation="alpha|min_len:2|remote:customRemoteValidationCheck|required" />
+
+<!-- we could also pass argument(s) to the function -->
+<input type="text" class="form-control" name="input1" ng-model="input1" 
+    validation="remote:customRemoteValidationCheck($index)|required" />
 ```
 
 ####Service
