@@ -18,7 +18,7 @@ displayOnlyLastErrorMsg: false,
 // mandatory when validating an external 3rd party addon
 formName: 'yourFormName',
 
-// hide error messages showing under input elements
+// hide error messages showing under input elements (False by default)
 // useful when we want to use Validation Summary only
 hideErrorUnderInputs: false,
 
@@ -26,10 +26,10 @@ hideErrorUnderInputs: false,
 // mainly used by $validationSummary and by checkFormValidity(), resetForm(), removeValidator()
 isolatedScope: $scope,         
 
-// pre-validate all form elements, False by default
+// pre-validate all form elements (False by default)
 preValidateFormElements: false 
 
-// reset Global Options on Route Change, True by default
+// reset Global Options on Route Change (True by default)
 resetGlobalOptionsOnRouteChange: true
 ```
 ####Examples
