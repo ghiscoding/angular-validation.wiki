@@ -18,6 +18,10 @@ displayOnlyLastErrorMsg: false,
 // mandatory when validating an external 3rd party addon
 formName: 'yourFormName',
 
+// hide error messages showing under input elements
+// useful when we want to use Validation Summary only
+hideErrorUnderInputs: false,
+
 // set which scope Angular-Validation will use
 // mainly used by $validationSummary and by checkFormValidity(), resetForm(), removeValidator()
 isolatedScope: $scope,         
