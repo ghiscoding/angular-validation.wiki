@@ -1,9 +1,11 @@
+<a name="step1"></a>
 ###1. Dependencies
 * [AngularJS 1.2.x - 1.4.x](https://angularjs.org/)
 * [Angular-Translate](https://github.com/PascalPrecht/angular-translate)
 * [Angular-Translate JSON loader] (https://github.com/angular-translate/bower-angular-translate-loader-static-files)
 * [Bootstrap 3.x](http://getbootstrap.com/) *\[optional\]* 
 
+<a name="step2"></a>
 ###2. Installing it through a Package Manager
 ######Bower
 ```javascript
@@ -29,6 +31,7 @@ When used with **IIS**, also make sure to map the JSON type in your `Web.Config`
 ```
 **Note:** The NuGet package uses `AngularJS.Core` and `AngularJS.Route` as depencies, but since AngularJS as multiple NuGet packages available, just make sure to not overwrite, or install in double, your AngularJS package. Choose whichever AngularJS package, as long as you have it, that's all it matters.
 
+<a name="step3"></a>
 ###3. Include all Scripts depencies
 ######Bower
 ```html
@@ -49,6 +52,7 @@ When used with **IIS**, also make sure to map the JSON type in your `Web.Config`
 <script type="text/javascript" src="Scripts/angular-validation/angular-validation.min.js"></script>
 ```
 
+<a name="step4"></a>
 ###4. Angular App
 You need to inject both the Angular-Validation and Angular-Translate modules to your App
 
@@ -57,6 +61,7 @@ You need to inject both the Angular-Validation and Angular-Translate modules to 
 var myApp = angular.module('myApp', ['ghiscoding.validation', 'pascalprecht.translate']);
 ```
 
+<a name="step5"></a>
 ###5. Configure the Angular-Translate Provider (JSON)
 Angular-Validation uses the popular `Angular-Translate` to load and use locale translations for error displaying. You need to configure the provider by simply pointing it to the Angular-Validation locale JSON files.
 ######Bower
@@ -106,6 +111,7 @@ $translateProvider.useStaticFilesLoader({
 ```
 For more details about `Angular-Translate File Loader`, you can go on their website [Angular-Translate Asynchronous loading](https://github.com/angular-translate/angular-translate/wiki/Asynchronous-loading)
 
+<a name="step6"></a>
 ###6. CSS Styling
 You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text 
 
@@ -134,6 +140,7 @@ You could optionally add some styling to your elements, I personally prefer to h
 }
 ```
 
+<a name="step7"></a>
 ###7. Requirements on Form Inputs
 Angular-Validation requires the element which will use validation to have an html `name` attribute (if omitted, it will throw an error in the console). So that in the background, the library can use this name to create and show an error into a `<span>` which will show just below your input element. For example: 
 
@@ -141,6 +148,7 @@ Angular-Validation requires the element which will use validation to have an htm
 
 For more examples, please refer to the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples) and [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
+<a name="step8"></a>
 ###8. Angular-Validation Directive
 The most common way to use Angular-Validation is through a Directive, and this is so easy, just define the validators you want with the `validation=""` attribute and that's it, the library will take care of the rest (errors will automatically be displayed in your chosen locale translation just below your input). Here is some quick examples:
 ```javascript
@@ -150,6 +158,7 @@ The most common way to use Angular-Validation is through a Directive, and this i
 ```
 For more example, see the Wiki documentation [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
 
+<a name="step9"></a>
 ###9. Angular-Validation Service
 To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
@@ -167,12 +176,15 @@ myApp.controller('Ctrl', ['$scope', 'validationService', function ($scope, valid
 ```
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
 
+<a name="step10"></a>
 ###10. ControllerAs Syntax
 You might be interested in the `ControllerAs` syntax, for more details just go on the Wiki documentation
 [ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
+<a name="step11"></a>
 ###11. Validators
 The list of validators is available in the Wiki document [Available Validators (rules)](/ghiscoding/angular-validation/wiki/Available-Validators-(rules)) and you could also define your own [Custom Regular Expression](/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern) rules.
 
+<a name="step12"></a>
 ###12. Start coding
 That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionalities**, so make sure to review all the Wiki sections before opening an issue. Enjoy the library and please click on the **Star** and make it your favorite if you like the library. Thank you!!!
