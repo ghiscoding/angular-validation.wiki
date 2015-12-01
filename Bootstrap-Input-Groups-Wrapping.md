@@ -46,7 +46,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   })
   .addValidator({
     elmName: 'input3',
-    validationErrorTo: '.myErrorId' // for an ID or use '#myErrorId'
+    validationErrorTo: 'myErrorId' // for an ID or use '#myErrorId'
   });
 });
 ```
