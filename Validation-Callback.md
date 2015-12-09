@@ -12,7 +12,7 @@ Internally the `validation-callback` is connected to a promise, it basically res
 
 ####Directive
 ```html
-<!-- defining the remote function call by using `custom:` -->
+<!-- defining the remote function call by using `validation-callback` -->
 <input type="text" class="form-control"
             name="input1"
             ng-model="vm.model.input1"
