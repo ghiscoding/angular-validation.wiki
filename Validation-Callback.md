@@ -12,19 +12,25 @@ Internally the `validation-callback` is connected to a promise, it basically res
 
 ####Directive
 ```html
-<!-- defining the remote function call by using `validation-callback` -->
+<!-- defining the callback function call by using `validation-callback` -->
 <input type="text" class="form-control"
-            name="input1"
-            ng-model="vm.model.input1"
-            validation="required"
-            validation-callback="myCallbackFunction()" />
-
-<!-- or if you use the Controller As alias -->
-<input type="text" class="form-control"
-            name="input1"
-            ng-model="vm.model.input1"
+            name="firstname"
+            ng-model="vm.user.firstname"
             validation="required"
             validation-callback="vm.myCallbackFunction()" />
 ```
 
+#####Callback
+```javascript
+myApp.controller('ctrlDirective', [function () {
+ var vm = this;
+
+ vm.myCallbackFunction = function() {
+    var isFormValid = vm.form1.$valid;
+    if(isFormValid) {
+        vm.fullName = vm.firstName + ' ' + vm.lastName;
+    }
+ }
+}]);
+```
 For a complete test case example, you could also look at my code sample in the folder [more-examples/validationCallback](https://github.com/ghiscoding/angular-validation/tree/master/more-examples/validationCallback)
