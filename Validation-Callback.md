@@ -6,9 +6,9 @@ Oh but wait a minute...
 * But why do we need that? 
 * Shouldn't the Validation be super fast anyway? 
 
-The answer is yes but no. The validation when it runs is indeed super fast but the problem is that `Angular-Validation` has a `debounce` of 1 sec by default. The debounce basically waits for the user inactivity before doing any kind of validation. So the `validation-callback` will help counter this problem. 
+The answer is yes but no. The validation when it runs is indeed super fast but the problem is that `Angular-Validation` has a `debounce` of 1 sec by default. The debounce basically waits for the user inactivity before doing any kind of validation. So the `validation-callback` will help dealing with this problem. 
 
-Internally the `validation-callback` is connected a promise, it basically resolves whenever the validation is finished. 
+Internally the `validation-callback` is connected to a promise, it basically resolves whenever the validation is finished. 
 
 ####Directive
 ```html
