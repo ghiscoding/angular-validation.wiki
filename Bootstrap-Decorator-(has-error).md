@@ -50,4 +50,4 @@ You can also provide the field name (ie. in case it's dynamic):
 <div class="form-group" bootstrap-validation-decorator="lastname">
 <div class="form-group" bootstrap-validation-decorator="{{fieldName}}">
 ```
-Name of the form field must be declared at all times.
+Please remember that each input must have a `name` attribute at all times.
