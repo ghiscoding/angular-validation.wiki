@@ -12,6 +12,7 @@
     * [3rd Party Addon Validation](/ghiscoding/angular-validation/wiki/3rd-Party-Addons)
     * [Directive Examples](/ghiscoding/angular-validation/wiki/Working-Directive-Examples)
     * [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
+    * [Bootstrap Decorator (has-error)](/ghiscoding/angular-validation/wiki/Bootstrap-Decorator-(has-error))
 * Functionalities
     * [Alternate Text (on errors)](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
