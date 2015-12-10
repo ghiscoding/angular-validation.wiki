@@ -1,4 +1,4 @@
-Thanks to @nettino for providing a way to have Bootstrap Decorator (comes from the [#88](https://github.com/ghiscoding/angular-validation/issues/88)). See below for his solution
+Thanks to @nettino for providing a way to have Bootstrap Decorator (comes from [#88](https://github.com/ghiscoding/angular-validation/issues/88)). See below for his solution
 
 I've quickly written simple decorator - in case someone needs that at any point:
 ```javascript
