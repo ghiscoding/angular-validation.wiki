@@ -1,4 +1,4 @@
-Thanks to [@nettino](https://github.com/nettino) for providing an easy way to have Bootstrap Decorator for `has-error` (source of the discussion [#88](https://github.com/ghiscoding/angular-validation/issues/88)). See below for his solution
+Thanks to [@nettino](https://github.com/nettino) for providing an easy way to have Bootstrap Decorator for `has-error` (discussion source [#88](https://github.com/ghiscoding/angular-validation/issues/88)). See below for his solution
 
 I've quickly written simple decorator - in case someone needs that at any point:
 ```javascript
