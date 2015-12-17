@@ -33,6 +33,16 @@ vm.myCustomValidation1 = function() {
     // this mean that you returning the error message here INSTEAD of the :alt= 
     return { isValid: false, message: 'custom error' };
   }
+
+// or like this with arguments
+vm.myCustomValidation2 = function(index) {
+    var isValid = false;
+
+    if(vm.model.input1 === "abc" && index === 1) {
+      isValid = true;
+    }
+    return { isValid: false, message: 'custom error' };
+}
 ```
 
 ####Directive
