@@ -79,17 +79,69 @@ Angular-Validation create it's own <span> after your input element, but in some 
 ######Service
 ```javascript
 // start by creating the service
-var myValidation = new validationService();
+var vs = new validationService();
 
 // when defining your validators, you can define the validationErrorTo property
 // same as html attribute validation-error-to, but camelCase: validationErrorTo
-myValidation.addValidator({
+vs.addValidator({
   elmName: 'input2',
   validationErrorTo: '.errorClassName' // for a class
 })
 .addValidator({
   elmName: 'input3',
+  scope: $scope,
   validationErrorTo: '.myErrorId' // for an ID or use '#myErrorId'
+});
+```
+
+####Valid-Require-How-Many
+Angular-Validation by default will loop through all Validators to validate the field and if 1 Validator fail, the field is then declared as invalid. But let say that we want to make the field valid as soon as 1 Validator (or more) is valid... how can we achieve that? Well we could use this attribute `valid-require-how-many="1"` to do just that, for example let's say we want to accept IPV4 or IPV6. 
+
+NOTE: You have to remember a simple thing though, if you add the Validator `required` to your list, you have to make your requirement to "2" since `required` is counted as 1... So that should be `valid-require-how-many="2"`
+
+######Directive
+```html
+<input type="text" 
+       name="input2"
+       ng-model="input2"
+       validation="ipv4|ipv6|required"
+       valid-require-how-many="2" />
+```
+######Service
+```javascript
+myApp.controller('CtrlService', function ($scope, validationService) {
+  // start by creating the service
+  var vs = new validationService();
+
+  vs.addValidator({
+    elmName: 'input2',
+    validRequireHowMany: 2,
+    scope: $scope,
+    rules: 'ipv4|ipv6|required'
+  });
+});
+```
+
+####Validate-On-Empty
+Sometime we don't want the field to always be `required` but we still want the field to validated (mostly useful for `custom` and `remote` validators). You can define it as an attribute on your input or via a Global Option.
+Don't forget to pass "true" or "false" to the attribute
+######Directive
+```html
+<input name="input1"
+       ng-model="vm.tags"
+       validation="custom:myCustomValidation"
+       Validate-On-Empty="true" />
+```
+######Service
+```javascript
+// start by creating the service
+var vs= new validationService();
+
+// when defining your validators, you can define the validationErrorTo property
+// same as html attribute validation-error-to, but camelCase: validationErrorTo
+vs.addValidator({
+  elmName: 'input2',
+  validateOnEmpty: true
 });
 ```
 
