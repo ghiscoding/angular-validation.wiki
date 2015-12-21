@@ -27,10 +27,14 @@ hideErrorUnderInputs: false,
 isolatedScope: $scope,         
 
 // pre-validate all form elements (False by default)
-preValidateFormElements: false 
+preValidateFormElements: false,
 
 // reset Global Options on Route Change (True by default)
-resetGlobalOptionsOnRouteChange: true
+resetGlobalOptionsOnRouteChange: true,
+
+// do we want to validate the field even when field is empty? False by default
+// could be useful on `custom` or `remote` Validators.
+validateOnEmpty: false
 ```
 ####Examples
 ######Directive/Service
