@@ -1,5 +1,6 @@
 ## All the possible options (or attributes) that can be defined locally to each Form Elements (inputs)
 
+<a name="debounce"></a>
 ####Debounce
 Debounce is the timeout delay after which the user stop typing, the validation will then come in play. By default Angular-Validation as a `debounce` of 1 second and so by default the user will not be annoyed by validation errors until he stops typing for a second. The number passed to the `debounce` is defined in millisecond (1000ms = 1sec).
 
@@ -21,6 +22,8 @@ myApp.controller('Ctrl', function ($scope, validationService) {
   myValidation.addValidator({ elmName: 'input2', debounce: 5000, rules: 'numeric_signed|required' });
 });
 ```
+
+<a name="validation-callback"></a>
 ####Validation-Callback
 Validation-callback is mainly use because `Angular-Validation` has a defauult `debounce` of a second which basically waits for the user inactivity. We basically run another function after the validation is done (or resolved since internally, it's a promise)
 ######Directive
@@ -28,6 +31,7 @@ Validation-callback is mainly use because `Angular-Validation` has a defauult `d
 <input name="input1" validation-callback="myCallback()" ng-model="input1" validation="required" />
 ```
 
+<a name="friendly-name"></a>
 ####Friendly-Name
 Friendly name as the name suggest is to give more friendly input names, because a name of "input1" might not mean much to the user, a name of "First Name" is a much more friendly name to read and could also be used in the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) as well.
 ######Directive
@@ -44,6 +48,7 @@ Friendly name as the name suggest is to give more friendly input names, because 
   myValidation.addValidator({ elmName: 'input2', friendlyName: $translate.instant('FIRST_NAME'), rules: 'required' });
 ```
 
+<a name="validation-error-to"></a>
 ####Validation-Error-To
 Angular-Validation create it's own <span> after your input element, but in some cases you might want to define your own since in some cases, it could break some of the UI display. I encounter the problem myself when using Bootstrap on inputs with `input-group`, it has so much wrapping around the input that the next available element might not be the one we want. In these special occasions, we will add a `<span>` or a `<div>` for displaying the possible error and give the this element an `id="someId"` or a `class="className"` and then reference it inside our input. We could actually move the error element anywhere we want with this method, just don't forget to name it with an `id` or a `className` and call the `validation-error-to` attribute. This attribute could be called in 3 different ways: with `'.'` (element error className) or with/without `'#'` (element error id) We could even do a validation summary with this...just saying hehe.
 
@@ -94,6 +99,7 @@ vs.addValidator({
 });
 ```
 
+<a name="valid-require-how-many"></a>
 ####Valid-Require-How-Many
 Angular-Validation by default will loop through all Validators to validate the field and if 1 Validator fail, the field is then declared as invalid. But let say that we want to make the field valid as soon as 1 Validator (or more) is valid... how can we achieve that? Well we could use this attribute `valid-require-how-many="1"` to do just that, for example let's say we want to accept IPV4 or IPV6. 
 
@@ -122,6 +128,7 @@ myApp.controller('CtrlService', function ($scope, validationService) {
 });
 ```
 
+<a name="validate-on-empty"></a>
 ####Validate-On-Empty
 Sometime we don't want the field to always be `required` but we still want the field to validated (mostly useful for `custom` and `remote` validators). You can define it as an attribute on your input or via a Global Option.
 Don't forget to pass "true" or "false" to the attribute
@@ -145,6 +152,7 @@ vs.addValidator({
 });
 ```
 
+<a name="validation-array-objprop"></a>
 ####Validation-Array-Objprop
 Used only when validating an external 3rd party addon (like ngTagsInput)
 ######Directive
@@ -159,6 +167,7 @@ Used only when validating an external 3rd party addon (like ngTagsInput)
   </tags-input>
 ```
 
+<a name="valid-array-require-how-many"></a>
 ####Valid-Array-Require-How-Many
 Used in combo with `validation-array-objprop', if user want to specify how many values it needs for the complete input to become valid. User can specify **one** or **all** in that argument.
 ######Directive
