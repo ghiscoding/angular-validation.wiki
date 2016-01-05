@@ -95,6 +95,7 @@ myApp.config(function ($translateProvider) {
   $translateProvider.preferredLanguage('en');
 });
 ```
+<a name="step5_2"></a>
 #####Do not mix your own locale translations with the Angular-Validation locales
 If you use `Angular-Translate` in your own project, please make sure to define your translations outside of the ones used by Angular-Validation, to avoid unhappy surprises of overwriting your own translations. To use multiple translations, you can write it this way:
 ```javascript
