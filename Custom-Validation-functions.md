@@ -4,6 +4,8 @@ For a Custom Validation function (custom rules validation) to work, it is expect
 
 If you want to create a custom function with `Promise` then you should probably look at the [Wiki - Remote Validation (AJAX)](https://github.com/ghiscoding/angular-validation/wiki/Remote-Validation-(AJAX)), it's the same implementation with promises.
 
+A good example of a custom validation could be IBAN validation through an external library like [Github - arhs/iban.js](https://github.com/arhs/iban.js). This IBAN check was also added to the demo.
+
 ####Demo
 You can find a [Plunker Demo here](http://plnkr.co/GrZeyD)
 
