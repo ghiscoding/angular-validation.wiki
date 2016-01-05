@@ -35,14 +35,10 @@ vm.myCustomValidation1 = function() {
     return { isValid: false, message: 'custom error' };
   }
 
-// or like this with arguments
-vm.myCustomValidation2 = function(index) {
-    var isValid = false;
-
-    if(vm.model.input1 === "abc" && index === 1) {
-      isValid = true;
-    }
-    return { isValid: false, message: 'custom error' };
+// or like with an argument
+// IBAN external library available at https://github.com/arhs/iban.js
+vm.myIbanCheck = function(inputModel) {
+    return { isValid: IBAN.isValid(inputModel), message: 'Invalid IBAN.' };
 }
 ```
 
@@ -76,7 +72,7 @@ vm.myCustomValidation2 = function(index) {
 <input type="text" class="form-control"
             name="input1"
             ng-model="vm.model.input1"
-            validation="custom:vm.myCustomValidation($index)|required" />
+            validation="custom:vm.myIbanCheck(vm.model.input1)|required" />
 
 ```
 
@@ -104,7 +100,7 @@ myApp.controller('Ctrl', function ($scope, validationService) {
     rules: 'alpha|min_len:2|custom:myCustomValidation|required'
   });
 
-  // or make it on a 1 line
+  // or on 1 line
   vs.addValidator('input1', 'alpha|min_len:2|custom:myCustomValidation|required');
 });
 ```
