@@ -14,7 +14,7 @@ Please note that the function could be called with or without the parentheses `(
 Please note that there is 2 ways of defining a custom error message that will be displayed if an error occur.
 
 1. Use the `:alt=` (alternate text) message through the validator, example: `validation="custom:myValidation:alt=Custom error"`
-2. Or define error message directly inside the custom function by returning an object instead of boolean, example: 
+2. Or define an error message directly inside the custom function by returning an object instead of boolean, example: 
 `myValidation() { return { isValid: false, message: 'custom error' }; }`
 
 The custom function declared in your controller could look like this.
