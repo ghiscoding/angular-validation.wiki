@@ -11,7 +11,7 @@ controllerAs: vm,
 debounce: 1500,
     
 // display only last error message on each input element (False by default)
-// for example if 3 errors are on the element, only the last message would show up
+// for example if 3 errors are on the element, only the last error would show up
 displayOnlyLastErrorMsg: false,
 
 // providing a formName helps Angular-Validation with the validationSummary
