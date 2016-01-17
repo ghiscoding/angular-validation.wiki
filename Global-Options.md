@@ -9,8 +9,11 @@ controllerAs: vm,
 
 // set the debounce globally
 debounce: 1500,
+
+// separator used between each error messages (default to space ' ')
+errorMessageSeparator: ' ',
     
-// display only last error message on each input element (False by default)
+// display only last error message on each input element (False default)
 // for example if 3 errors are on the element, only the last error would show up
 displayOnlyLastErrorMsg: false,
 
@@ -28,6 +31,9 @@ isolatedScope: $scope,
 
 // pre-validate all form elements (False by default)
 preValidateFormElements: false,
+
+// pre-validate Validation Summary, if set to True then all errors show up instantly (True by default)
+preValidateValidationSummary: true,
 
 // reset Global Options on Route Change (True by default)
 resetGlobalOptionsOnRouteChange: true,
