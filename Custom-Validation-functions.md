@@ -37,8 +37,7 @@ vm.myCustomValidation1 = function() {
     return { isValid: false, message: 'custom error' };
   }
 
-// or like with an argument
-// IBAN external library available at https://github.com/arhs/iban.js
+// or argument(s), i.e. IBAN external library available at https://github.com/arhs/iban.js
 vm.myIbanCheck = function(inputModel) {
     return { isValid: IBAN.isValid(inputModel), message: 'Invalid IBAN.' };
 }
@@ -52,13 +51,13 @@ vm.myIbanCheck = function(inputModel) {
             ng-model="vm.model.input1"
             validation="custom:myCustomValidation|required" />
 
-<!-- or if you use the Controller As alias -->
+<!-- or use the Controller As alias -->
 <input type="text" class="form-control"
             name="input1"
             ng-model="vm.model.input1"
             validation="custom:vm.myCustomValidation|required" />
 
-<!-- using `:alt=` alternate text as error message -->
+<!-- using `:alt=` for alternate text as error message -->
 <input type="text" class="form-control"
             name="input1"
             ng-model="vm.model.input1"
