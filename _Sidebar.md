@@ -19,6 +19,7 @@
     * [Isolated Scope](/ghiscoding/angular-validation/wiki/Isolated-Scope)
     * [PreValidate Form (on load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
     * [Reset Form](/ghiscoding/angular-validation/wiki/Reset-Form)
+    * [Revalite Input](/ghiscoding/angular-validation/wiki/Revalidate-Input)
     * [Submit and Validation](/ghiscoding/angular-validation/wiki/Form-Submit-and-Validation)
     * [Validation Callback](/ghiscoding/angular-validation/wiki/Validation-Callback)
     * [Validator Remove](/ghiscoding/angular-validation/wiki/Remove-Validator-from-Element)
