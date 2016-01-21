@@ -2,7 +2,7 @@ Since version `1.4.21`
 
 What if you want to validate one element by changing the value of another element?
 
-If your validation function depends on multiple values / multiple fields you can configure validation for one element and revalidate in the change event of another element.
+If your validation function depends on multiple values / multiple fields you can configure validation for one element and revalidate it in the change event of another element.
 
 ####Demo
 Don't select too many entries for the same day.
