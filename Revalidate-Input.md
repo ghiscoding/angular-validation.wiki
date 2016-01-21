@@ -10,7 +10,7 @@ The validation function depends on the given day **and** the selected absence ty
 * Having the same day two times with the absence type `1 Day Holiday` is invalid.
 * Having the same day two times with one absence type `Visit to the doctor` and on absence type `1/2 Day Sick Day` is valid.
 
-Validation executed when changing text **or** absence type.
+Validation is executed when changing text **or** absence type.
 You can find a [Plunker Demo here](http://plnkr.co/o1fftbnmRfjScEDmi7ZH?p=preview)
 
 ####Requirements
