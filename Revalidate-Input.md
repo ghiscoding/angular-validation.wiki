@@ -34,6 +34,7 @@ HTML Code
 JavaScript Code
 ```javascript
 $scope.absenceTypeChanged = function() {
+  // do it with a timeout because you can't say that the model is updated by now
   $timeout(function() { revalidate('absence_day'); }, 1);
 };
 
