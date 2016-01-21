@@ -15,10 +15,10 @@ Validation is executed when changing text **or** absence type.
 You can find a [Plunker Demo here](http://plnkr.co/o1fftbnmRfjScEDmi7ZH?p=preview)
 
 ####Requirements
-* Validation is created via Directive.
+* Validation is created via Directive
 
 ####Code Sample
-This only work with the Directive for now.
+This only work with Directives for now.
 #####HTML
 HTML Code
 ```html
