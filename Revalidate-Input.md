@@ -23,12 +23,10 @@ This only work with Directives for now.
 HTML Code
 ```html
 <input type="text" name="absence_day" ng-model="absence.day"
-         validation="{{absence.absenceType ? 'required' : ''}}|custom:checkCompleteInputIsValid(absence)"
-         myValidationGroup="absence" />
+         validation="{{absence.absenceType ? 'required' : ''}}|custom:checkCompleteInputIsValid(absence)" />
 <select name="absence_type" ng-model="absence.absenceType"
         ng-change="absenceTypeChanged()"
-        validation="{{ absence.day && absence.day != '' && absence.day != null ? 'required' : ''}}"
-        myValidationGroup="absence_{{absence.id}}">
+        validation="{{ absence.day && absence.day != '' && absence.day != null ? 'required' : ''}}">
         <option></option>
         <option ng-repeat="absenceType in absenceTypes" value="{{absenceType.id}}">{{absenceType.description}}</option>
 </select>
