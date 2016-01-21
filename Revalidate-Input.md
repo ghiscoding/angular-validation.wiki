@@ -51,4 +51,4 @@ function revalidate(srcElementName, myValidationGroup) {
 
 ####Revalidate
 #####Trigger event
-You can trigger the validation of an element by calling `$scope.$broadcast('angularValidation.revalidate', ELEMENTNAME);`, and giving the name of the element to revalidate as the second parameter.
+You can trigger the validation of an element by calling `$scope.$broadcast('angularValidation.revalidate', ELEMENTNAME);` and giving the name of the element to revalidate as the second parameter.
