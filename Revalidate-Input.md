@@ -26,7 +26,7 @@ HTML Code
          validation="{{absence.absenceType ? 'required' : ''}}|custom:checkCompleteInputIsValid(absence)"
          myValidationGroup="absence" />
 <select name="absence_type" ng-model="absence.absenceType"
-        ng-change="absenceTypeChanged('absence_type', 'absence')"
+        ng-change="absenceTypeChanged()"
         validation="{{ absence.day && absence.day != '' && absence.day != null ? 'required' : ''}}"
         myValidationGroup="absence_{{absence.id}}">
         <option></option>
@@ -35,17 +35,12 @@ HTML Code
 ```
 JavaScript Code
 ```javascript
-$scope.absenceTypeChanged = function(srcElementName, myValidationGroup) {
-  $timeout(function() { revalidate(srcElementName, myValidationGroup); }, 1);
+$scope.absenceTypeChanged = function() {
+  $timeout(function() { revalidate('absence_day'); }, 1);
 };
 
-function revalidate(srcElementName, myValidationGroup) {
-  var elementsToValidate = $("[myValidationGroup='" + myValidationGroup + "']");
-  elementsToValidate.each(function (index) {
-    var element = $(this)[0];
-    if (element.name != srcElementName)
-      $scope.$broadcast('angularValidation.revalidate', element.name);
-  });
+function revalidate(elementName) {
+  $scope.$broadcast('angularValidation.revalidate', elementName);
 }
 ```
 
