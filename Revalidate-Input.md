@@ -5,8 +5,12 @@ What if you want to validate one element by changing the value of another elemen
 If your validation function depends on multiple values / multiple fields you can configure validation for one element and revalidate it in the change event of another element.
 
 ####Demo
-Don't select too many entries for the same day.
-Validation rule is executed when changing text or absence type.
+In the demo you get a validation message by selecting too many entries for the same day.
+The validation function depends on the given day **and** the selected absence type.
+* Having the same day two times with the absence type `1 Day Holiday` is invalid.
+* Having the same day two times with one absence type `Visit to the Doctor` and on absence type `1/2 Day Sick Day` is valid.
+
+Validation executed when changing text **or** absence type.
 You can find a [Plunker Demo here](http://plnkr.co/o1fftbnmRfjScEDmi7ZH?p=preview)
 
 ####Requirements
