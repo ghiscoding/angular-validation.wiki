@@ -137,7 +137,7 @@ Don't forget to pass "true" or "false" to the attribute
 <input name="input1"
        ng-model="vm.tags"
        validation="custom:myCustomValidation"
-       Validate-On-Empty="true" />
+       validate-on-empty="true" />
 ```
 ######Service
 ```javascript
