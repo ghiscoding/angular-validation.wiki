@@ -13,10 +13,10 @@ This property can also be redefined in the Global Options.
 ```
 ######Service
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // adding a validator and passing the debounce of 5sec
   myValidation.addValidator({ elmName: 'input2', debounce: 5000, rules: 'numeric_signed|required' });
@@ -41,7 +41,7 @@ Friendly name as the name suggest is to give more friendly input names, because 
 ######Service
 ```javascript
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // adding a validator and passing the friendlyName of 5sec
   // NOTE: in the Service, properties are declared as camelCase as every AngularJS
@@ -84,7 +84,7 @@ Angular-Validation create it's own <span> after your input element, but in some 
 ######Service
 ```javascript
 // start by creating the service
-var vs = new validationService();
+var vs = new ValidationService();
 
 // when defining your validators, you can define the validationErrorTo property
 // same as html attribute validation-error-to, but camelCase: validationErrorTo
@@ -115,9 +115,9 @@ NOTE: You have to remember a simple thing though, if you add the Validator `requ
 ```
 ######Service
 ```javascript
-myApp.controller('CtrlService', function ($scope, validationService) {
+myApp.controller('CtrlService', function ($scope, ValidationService) {
   // start by creating the service
-  var vs = new validationService();
+  var vs = new ValidationService();
 
   vs.addValidator({
     elmName: 'input2',
@@ -142,7 +142,7 @@ Don't forget to pass "true" or "false" to the attribute
 ######Service
 ```javascript
 // start by creating the service
-var vs= new validationService();
+var vs= new ValidationService();
 
 // when defining your validators, you can define the validationErrorTo property
 // same as html attribute validation-error-to, but camelCase: validationErrorTo
