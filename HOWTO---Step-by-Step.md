@@ -164,18 +164,18 @@ For more example, see the Wiki documentation [Directive Examples](/ghiscoding/an
 
 <a name="step9"></a>
 ###9. Angular-Validation Service
-To use the `validationService` you will need to inject it as well in your Controller since that is the way to use a Service
+To use the `ValidationService` you will need to inject it as well in your Controller since that is the way to use a Service
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
-    var myValidation = new validationService();
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
+    var myValidation = new ValidationService();
 });
 ```
 or if you want to minify your code, you'll need to write it this way
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', ['$scope', 'validationService', function ($scope, validationService) {
-    var myValidation = new validationService();
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', ['$scope', 'ValidationService', function ($scope, ValidationService) {
+    var myValidation = new ValidationService();
 }]);
 ```
 For more example, see the Wiki documentation [Service Examples](/ghiscoding/angular-validation/wiki/Working-Service-Examples)
