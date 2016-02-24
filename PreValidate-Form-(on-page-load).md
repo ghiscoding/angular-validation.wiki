@@ -17,10 +17,10 @@ myApp.controller('Ctrl', function ($scope) {
 From the Service you can also change it by the following ways.
 *P.S. This only works when all your input elements have been defined by the Angular-Validation Service*
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // set property of preValidateFormElements (false by default)
   myValidation.setGlobalOptions({ debounce: 1500, scope: $scope, preValidateFormElements: true });
