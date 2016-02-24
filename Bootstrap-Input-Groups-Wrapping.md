@@ -33,10 +33,10 @@ Well let's face it, having the `<span>` for error display right after the elemen
 
 ######Service
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // when defining your validators, you can define the validationErrorTo property
   // same as html attribute validation-error-to, but camelCase: validationErrorTo
