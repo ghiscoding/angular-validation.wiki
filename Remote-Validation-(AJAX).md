@@ -63,10 +63,10 @@ Please note that the function could be called with or without the parentheses `(
 ####Service
 Same thing but your validator rules are defined in the controller
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var vs = new validationService();
+  var vs = new ValidationService();
 
   vs.addValidator({
     elmName: 'input1',
