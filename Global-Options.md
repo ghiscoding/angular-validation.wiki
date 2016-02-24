@@ -56,18 +56,18 @@ All of these options can also be defined using the Service.
 
 ######Service
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // define the scope and isolatedScope, the scope property always needs to be there
   myValidation.setGlobalOptions({ debounce: 1500, /* etc... */ });
 
 }); 
 ```
-Instead of calling the `setGlobalOptions()`, you could alternatively also directly use the `validationService` Constructor which is much shorter syntax:
+Instead of calling the `setGlobalOptions()`, you could alternatively also directly use the `ValidationService` Constructor which is much shorter syntax:
 ```javascript
 // using the constructor
-var myValidation = new validationService({ controllerAs: vm, debounce: 1500 });
+var myValidation = new ValidationService({ controllerAs: vm, debounce: 1500 });
 ```
