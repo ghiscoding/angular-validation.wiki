@@ -1,4 +1,4 @@
-Angular-Validation proposes multiple ways of resetting a form with subtle variations. You can reset the form without necessarily making the form ever valid (it will simply make it visually reset and untouched, but it is still an invalid form in the background), or you could also make it completely reset (remove all validators & make the form valid). The `resetForm()` function is called through the `validationService` and requires at least 1 argument being your form object, and function works with both the `Directive` & `Service`.
+Angular-Validation proposes multiple ways of resetting a form with subtle variations. You can reset the form without necessarily making the form ever valid (it will simply make it visually reset and untouched, but it is still an invalid form in the background), or you could also make it completely reset (remove all validators & make the form valid). The `resetForm()` function is called through the `ValidationService` and requires at least 1 argument being your form object, and function works with both the `Directive` & `Service`.
 
 ###Some examples (works for both the Directive & Service)
 #####Reset Form (visual reset, form remains invalid)
@@ -7,7 +7,7 @@ This is the default behavior, you can see it in the [Plunker Live Demo](http://p
 myApp.controller('Ctrl', function ($scope) {
   // reset the form without passing any options
   $scope.resetForm = function() {
-    new validationService().resetForm($scope.form1);
+    new ValidationService().resetForm($scope.form1);
   };
 });
 ```
@@ -15,11 +15,11 @@ myApp.controller('Ctrl', function ($scope) {
 #####Reset Form with options (remove all validators, everything becomes valid)
 You can see this behavior in the [Plunker Live Demo](http://plnkr.co/jADq7H) under `2 Forms` page. Once clicking on Reset Form, all input values will be cleared and your form will never be invalid again since there is no more validators associated.
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // reset the form and pass some options
   $scope.resetForm = function() {
-    new validationService().resetForm(
+    new ValidationService().resetForm(
       $scope.form1, 
       { 
         emptyAllInputValues: true,  // user filled some input already, do you want to empty all these input values? False by default
