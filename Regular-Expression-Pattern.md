@@ -21,10 +21,10 @@ There is also no need to escape anything, just use regular expression and you're
 ######Service
 Same thing but your validator rules are defined in the controller
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // full definition
   myValidation.addValidator({
@@ -88,10 +88,10 @@ myApp.controller('Ctrl', function ($scope) {
    ######Service
    As for the Service, we could write it on 1 line of code. 
    ```javascript
-    // inject the validationService inside your Controller
-    myApp.controller('Ctrl', function ($scope, validationService) {
+    // inject the ValidationService inside your Controller
+    myApp.controller('Ctrl', function ($scope, ValidationService) {
         // start by creating the service
-        var myValidation = new validationService();
+        var myValidation = new ValidationService();
         myValidation.addValidator('mac', 'pattern=/^[0-9A-F]{12}$/:alt=' + $translate.instant('INVALID_PATTERN_DATA', { data: 'Hexadecimal' }) + '|required');
     });
     ```
