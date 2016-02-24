@@ -11,20 +11,20 @@ The Angular-Validation concept was first introduced with the use `ngDisabled` on
 <button type="submit" ng-disabled="form1.$invalid">Save</button>
 ```
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
 
   // Option #1 requires a call to `checkFormValidity()`. checking the form before doing a real submit
   // $validationSummary can be found in 2 variables (depending if your form has a name or not)
   // you can use `checkFormValidity($scope.yourFormName)` or this `checkFormValidity($scope)`
   // If your form does not have a name attribute, your only choice is `checkFormValidity($scope)`
   $scope.submitForm = function() {
-    if(new validationService().checkFormValidity($scope.form1)) {
+    if(new ValidationService().checkFormValidity($scope.form1)) {
       // proceed with submit
     }
 
     // or without a form name, use the $scope alone
-    if(new validationService().checkFormValidity($scope)) {
+    if(new ValidationService().checkFormValidity($scope)) {
       // proceed with submit
     }
   }
@@ -42,12 +42,12 @@ myApp.controller('Ctrl', function ($scope, validationService) {
 
 ####Using the ControllerAs syntax
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   var vm = this;
 
   // declare the Angular-Validation global options BEFORE the functions declaration
-  var vs = new validationService({ controllerAs: vm });
+  var vs = new ValidationService({ controllerAs: vm });
 
   // then after, you can declare your functions
   vm.submit = function () {
