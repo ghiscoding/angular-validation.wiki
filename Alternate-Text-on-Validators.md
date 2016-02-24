@@ -15,8 +15,8 @@ Validators can now use alternate text instead of the usual generic locale error 
 
 ######Service
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('CtrlValidationService', function ($scope, $translate, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('CtrlValidationService', function ($scope, $translate, ValidationService) {
   // Example #1 with 1 alternate text on 1 of the 2 validators
   myValidationService.addValidator('input1', 'alpha|required:alt=Your Alternate Required Text.');
 
