@@ -9,13 +9,13 @@
 ###2. Installing it through a Package Manager
 ######Bower
 ```javascript
-// You can install with
+// bower install with
 bower install angular-validation-ghiscoding
 ```
 
 ######NPM
 ```javascript
-// You can install with
+// NPM install with
 npm install angular-validation-ghiscoding
 ```
 
