@@ -17,7 +17,7 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
 
   // now calling the checkFormValidity() is possible
   $scope.save = function() {
-    if(new validationService().checkFormValidity($scope.form1)) {
+    if(new ValidationService().checkFormValidity($scope.form1)) {
       // proceed with submit
     }
   }
@@ -29,11 +29,11 @@ From the Service you can also change it the following way.
 
 *P.S. This only works when all your elements have been defined by the Angular-Validation Service*
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('ModalCtrl', function ($modalInstance, $scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('ModalCtrl', function ($modalInstance, $scope, ValidationService) {
 
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // define the scope and isolatedScope, the scope property always needs to be there
   myValidation.setGlobalOptions({ scope: $scope, isolatedScope: $scope });
@@ -44,7 +44,7 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope, validationServic
 
    // now calling the checkFormValidity() is possible
    $scope.save = function() {
-    if(new validationService().checkFormValidity($scope.form1)) {
+    if(new ValidationService().checkFormValidity($scope.form1)) {
       // proceed with submit
     }
   }
