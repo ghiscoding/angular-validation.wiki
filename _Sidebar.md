@@ -3,7 +3,7 @@
 * [Angular-Validation Wiki](/ghiscoding/angular-validation/wiki)
 * Installation
     * [HOWTO - Step by Step](/ghiscoding/angular-validation/wiki/HOWTO---Step-by-Step)
-    * [Bower/NuGet Packages](/ghiscoding/angular-validation/wiki/Download-and-Install-it)
+    * [Bower/NuGet/NPM Packages](/ghiscoding/angular-validation/wiki/Download-and-Install-it)
     * [CSS Styling](/ghiscoding/angular-validation/wiki/CSS-Styling)
     * [Locales (languages)](/ghiscoding/angular-validation/wiki/Locales-(languages))
 * Demo
