@@ -9,7 +9,7 @@ You can find a [Plunker Demo here](http://plnkr.co/4qdsxAeV7zSRUf8Nk2u0)
 * Input element requires a `name` attributes.
 * ngModel needs to be filled and need to be an Array of Strings/Objects
   * Array of Objects, for `Angular-Validation` to work it needs to know which object property you want to reference. Example `var laptops = [{ id: 0, manufacturer: 'Acer' }, { id: 1, manufacturer: 'Lenovo' }];` The property we would most probably like to to validate is `manufacturer` and so we will define `validation-array-objprop="manufacturer"` in our html code.
-* We need to use the `validationService` and provide the `formName`, this is very important because 3rd party addon use so much wrapper that we cannot find the form name easily.
+* We need to use the `ValidationService` and provide the `formName`, this is very important because 3rd party addon use so much wrapper that we cannot find the form name easily.
 
 ####Code Sample
 This only work with the Directive for now.
@@ -28,11 +28,11 @@ HTML Code
 ```
 JavaScript Code
 ```javascript
-myApp.controller('Ctrl', ['validationService', function (validationService) {
+myApp.controller('Ctrl', ['ValidationService', function (ValidationService) {
   // we can use the `controllerAs` syntax if we want
   // VERY IMPORTANT, we need to provide the `formName`
   var vm = this;
-  var myValidation = new validationService({ controllerAs: vm, formName: 'vm.test' });
+  var myValidation = new ValidationService({ controllerAs: vm, formName: 'vm.test' });
 
   vm.tags1 = [
     { id: 1, text: 'Tag1' },
