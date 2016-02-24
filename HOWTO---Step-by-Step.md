@@ -11,9 +11,12 @@
 ```javascript
 // You can install with
 bower install angular-validation-ghiscoding
+```
 
-// or as another alias
-bower install ghiscoding.angular-validation
+######NPM
+```javascript
+// You can install with
+npm install angular-validation-ghiscoding
 ```
 
 ######NuGet
