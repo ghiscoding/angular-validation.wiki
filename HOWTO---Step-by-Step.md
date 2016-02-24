@@ -1,6 +1,6 @@
 <a name="step1"></a>
 ###1. Dependencies
-* [AngularJS 1.2.x - 1.4.x](https://angularjs.org/)
+* [AngularJS >= 1.3.x](https://angularjs.org/)
 * [Angular-Translate](https://github.com/PascalPrecht/angular-translate)
 * [Angular-Translate JSON loader] (https://github.com/angular-translate/bower-angular-translate-loader-static-files)
 * [Bootstrap 3.x](http://getbootstrap.com/) *\[optional\]* 
