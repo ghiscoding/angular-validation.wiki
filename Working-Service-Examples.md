@@ -8,10 +8,10 @@ Angular-Validation requires the element which will use validation to have an htm
 
 ####Service (ngController)
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var myValidation = new validationService();
+  var myValidation = new ValidationService();
 
   // you can create indepent call to the validation service
   myValidation.addValidator({
