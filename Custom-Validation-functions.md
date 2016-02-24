@@ -80,10 +80,10 @@ vm.myIbanCheck = function(inputModel) {
 ####Service
 Same thing, except that your validator rules are defined in the controller
 ```javascript
-// inject the validationService inside your Controller
-myApp.controller('Ctrl', function ($scope, validationService) {
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
   // start by creating the service
-  var vs = new validationService({ controllerAs: vms });
+  var vs = new ValidationService({ controllerAs: vms });
 
   vs.addValidator({
     elmName: 'input1',
