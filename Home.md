@@ -1,5 +1,5 @@
 #Angular Validation (Directive/Service)
-### Forms Validation with Angular made easy (same approach as the amazing Laravel)!
+### Forms Validation with Angular made easy (same approach as Laravel)!
 
 Form validation after user stop typing (default 1sec). Angular-Validation is an angular directive/service with locales (languages) with a very simple approach of defining your `validation=""` directly within your element to validate (input, textarea, etc) and...that's it!!! The directive/service will take care of the rest!
 
