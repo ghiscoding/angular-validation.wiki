@@ -191,4 +191,4 @@ The list of validators is available in the Wiki document [Available Validators (
 
 <a name="step12"></a>
 ###12. Start coding
-That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionalities**, so make sure to review all the Wiki sections before opening an issue. Enjoy the library and please click on the :star:Star and make it your favorite if you like the library. Thank you!!!
+That would be it for the step by step, you can start using Angular-Validation. This library has a **lot of functionalities**, so make sure to review all the Wiki sections before opening an issue. Enjoy the library and please click on the :star:**Star** and make it your favorite if you like the library. Thank you!!!
