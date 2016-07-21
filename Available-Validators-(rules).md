@@ -90,7 +90,7 @@ All validators are written as `snake_case` but it's up to the user's taste and c
 * `not_in_list:foo,bar,..` Ensures the value is included inside the given list of values. The list must be separated by ',' and also accept words with spaces for example "ice cream".
 * `numeric` Only positive numeric value (float, integer).
 * `numeric_signed` Only numeric value (float, integer) can also be signed (-/+).
-* `pattern` Ensure it follows a regular expression pattern... Please look at [Regular Expression Pattern](https://github.com/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern) on how to use it.
+* `pattern` Ensure it follows a regular expression pattern... Look at [Regular Expression Pattern](https://github.com/ghiscoding/angular-validation/wiki/Regular-Expression-Pattern) on how to use it.
 * `range` Alias of `between`
 * `required` Ensures the specified key value exists and is not empty
 * `same` Alias of `match`.
