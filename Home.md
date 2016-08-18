@@ -19,7 +19,7 @@ Huge rewrite to have a better code separation and also adding support to Service
 [Plunker](http://plnkr.co/jADq7H)
 
 ##Like the project?
-If you start using Angular-Validation, please click on the :star: and add it as a favorite. The more star ratings there is, the more chances it could be found by other users inside the popular trend section. That is the only support I ask you... thanks ;)
+If you use `Angular-Validation` and love the package, then please click on the :star: and add it as to your favorites. The more star ratings there is, the more chances it could be found by other users inside the popular trend section. That is the only support I ask you... thanks ;)
 
 
 ## Tested with Protractor
