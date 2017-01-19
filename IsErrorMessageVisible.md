@@ -1,4 +1,4 @@
-`version 1.5.14+`
+`version 1.5.15+`
 
 In some cases, you might to know if the error message is shown or not and depending on that do other things. Thanks to the user @Gusi you can now do it in a simple way. A new flag `isErrorMessageVisible` was created for that usage, see below for a use case.
 
