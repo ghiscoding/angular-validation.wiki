@@ -16,6 +16,7 @@
 * Functionalities
     * [Alternate Text (on errors)](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)
     * [DisplayErrorTo](/ghiscoding/angular-validation/wiki/Bootstrap-Input-Groups-Wrapping)
+    * [IsErrorMessageVisible](/ghiscoding/angular-validation/wiki/IsErrorMessageVisible)
     * [Isolated Scope](/ghiscoding/angular-validation/wiki/Isolated-Scope)
     * [PreValidate Form (on load)](/ghiscoding/angular-validation/wiki/PreValidate-Form-(on-page-load))
     * [Reset Form](/ghiscoding/angular-validation/wiki/Reset-Form)
