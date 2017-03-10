@@ -1,6 +1,8 @@
-The Angular-Validation concept was first introduced with the use `ngDisabled` on the submit button, but you could also leave the submit button available but run an extra function to check the form validity before proceeding with our submit (that function is available through the ValidationService as `checkFormValidity()`).
+The Angular-Validation concept was first introduced with the use `ngDisabled` on the submit button, but you could also leave the submit button available and then run an extra function to check the form validity before proceeding with a form submit (that function is available through the ValidationService as `checkFormValidity()`).
 
 *You could also use the [Validation Summary](/ghiscoding/angular-validation/wiki/Validation-Summary) for displaying all errors as a header, footer or anywhere you want to place it*
+
+**Note** Since version `1.5.17`, you can now call a validation silently with 2nd argument set to `true` `checkFormValidity(myForm, true)`. This is convenient if we want to trigger a form validation without displaying the errors right away. However please note that the `validationSummary`, if used, will still be shown at all time, unless you customize it's behavior by using `ngShow`.
 
 ####Directive/Service
 ```html
@@ -55,5 +57,21 @@ myApp.controller('Ctrl', function ($scope, ValidationService) {
      if(vs.checkFormValidity(vm.form1)) {
          // proceed with submit
      }
+});
+```
+
+#### Call a validation check silently
+This is available since version `1.5.17`
+```javascript
+// inject the ValidationService inside your Controller
+myApp.controller('Ctrl', function ($scope, ValidationService) {
+  var vm = this;
+
+  // declare the Angular-Validation global options BEFORE the functions declaration
+  var vs = new ValidationService({ controllerAs: vm });
+
+  // call/trigger a validation check silently
+  // you simply need to put the 2nd argument to true
+  vs.checkFormValidity(vm.form1, true);
 });
 ```
