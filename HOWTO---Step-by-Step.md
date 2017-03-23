@@ -65,7 +65,7 @@ var myApp = angular.module('myApp', ['ghiscoding.validation', 'pascalprecht.tran
 ```
 
 <a name="step5"></a>
-###5. Configure the Angular-Translate Provider (JSON)
+### 5. Configure the Angular-Translate Provider (JSON)
 Angular-Validation uses the popular `Angular-Translate` to load and use locale translations for error displaying. You need to configure the provider by simply pointing it to the Angular-Validation locale JSON files.
 ###### Bower
 ```javascript
@@ -116,7 +116,7 @@ $translateProvider.useStaticFilesLoader({
 For more details about `Angular-Translate File Loader`, you can go on their website [Angular-Translate Asynchronous loading](https://github.com/angular-translate/angular-translate/wiki/Asynchronous-loading)
 
 <a name="step6"></a>
-###6. CSS Styling
+### 6. CSS Styling
 You could optionally add some styling to your elements, I personally prefer to have my valid elements with a green border and my invalid elements with a red border and red italic text 
 
 **Note:** If you want red border around your input, make sure to make it show after it's dirty and touched by using the CSS `ng-dirty` and `ng-touched`. So for my personal config, I use the following CSS:
