@@ -6,7 +6,7 @@ The problem is more obvious when you want to run the `checkFormValidity()` or ge
 
 The way to go around this is to alternatively pass your own isolated scope to the Angular-Validation through the global options as shown below. Then after that, you could even use `$compileProvider.debugInfoEnabled(false);` without any problems.
 
-####Directive
+#### Directive
 Change the Angular-Validation default options inside your controller with the isolated, for example a Modal Window Controller
 ```javascript
 myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
@@ -24,7 +24,7 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope) {
 });
 ```
 
-####Service
+#### Service
 From the Service you can also change it the following way.
 
 *P.S. This only works when all your elements have been defined by the Angular-Validation Service*
@@ -51,7 +51,7 @@ myApp.controller('ModalCtrl', function ($modalInstance, $scope, ValidationServic
 });
 ```
 
-#####Special Note
+##### Special Note
 This is kind of a hack, in most cases, passing the isolated scope might actually not equal to the real scope where your Form is declared, and in that case the hack will work perfectly for the Angular-Validation, but then showing the `$scope.form1` in the console will present you with an object that is probably much shorter than you expected, it will of course have the `$validationSummary` and the form `$name` and lastly a `specialNote` saying that this was created by the Angular-Validation. Something like the following: 
 
 ```javascript
