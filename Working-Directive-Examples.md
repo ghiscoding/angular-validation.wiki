@@ -2,13 +2,13 @@ Let's start with a simple example and then let's get down to real business.
 
 P.S. For real live sample, see the [live Plunker demo](http://plnkr.co/jADq7H) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual forms are inside the `\templates\` folder for a better code separation.
 
-###Demo
+### Demo
 You can find a [Plunker Demo here](http://plnkr.co/jADq7H?p)
 
-###Requirements
+### Requirements
 Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
 
-####Directive (html)
+#### Directive (html)
 ```html
 <!-- example 1 -->
 <!-- optionally add a friendly-name to your elements, will be used in ValidationSummary  -->
@@ -66,18 +66,18 @@ Angular-Validation requires the element which will use validation to have an htm
 <!-- EXCEPTIONS: We could also use our own custom <span> or <div> element when needed, for example input groups wrapper, see next step -->
 ```
 
-###ControllerAs syntax
+### ControllerAs syntax
 You might be interested in the `ControllerAs` syntax, for more details just go on the page:
 [Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
-###Display only last error message on each element
+### Display only last error message on each element
 You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
 // simply specify it inside your Global Options
 $scope.$validationOptions = { displayOnlyLastErrorMsg: false };
 ```
 
-###Global Options
+### Global Options
 To change default options globally, you can use the `$scope.$validationOptions`. These global options can be defined for both the Directive and/or the Service. For more details, go on the [Wiki - Global Options](/ghiscoding/angular-validation/wiki/Global-Options)
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
@@ -88,7 +88,7 @@ myApp.controller('Ctrl', function ($scope) {
   }; 
 });
 ```
-###What if the default behavior of error element displaying (by Angular-Validation) does not fit your needs?
+### What if the default behavior of error element displaying (by Angular-Validation) does not fit your needs?
 In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. Some examples are:
 * Using Bootstrap and `input-group` 
 * We don't want our error right after our element, we want it elsewhere
