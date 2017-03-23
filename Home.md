@@ -1,4 +1,4 @@
-#Angular Validation (Directive/Service)
+# Angular Validation (Directive/Service)
 ### Forms Validation with Angular made easy!
 ##### (Concept comes from the amazing Laravel)
 
@@ -18,7 +18,7 @@ Huge rewrite to have a better code separation and also adding support to Service
 ## Live Demo
 [Plunker](http://plnkr.co/jADq7H)
 
-##Like the project?
+## Like the project?
 If you use `Angular-Validation` and love the package, then please click on the :star: and add it as to your favorites. The more star ratings there is, the more chances it could be found by other users inside the popular trend section. That is the only support I ask you... thanks ;)
 
 
@@ -55,5 +55,5 @@ into the following (errors will automatically be displayed in your chosen locale
 ```
 The Angular-Validation will create, by itself, the necessary error message. Now imagine your form having 10 inputs, using the documented Angular way will end up being 30 lines of code, while on the other hand `Angular-Validation` will stay with 10 lines of code, no more... so what are you waiting for? Use Angular-Validation!!!  Don't forget to add it to your favorite, click on the :star: on top :)
 
-##Where to start?
+## Where to start?
 So you want to use it, where do we start with all this? The best is to read the [Wiki - Step by Step](https://github.com/ghiscoding/angular-validation/wiki/HOWTO---Step-by-Step)
