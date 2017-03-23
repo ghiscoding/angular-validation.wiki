@@ -4,7 +4,7 @@ What if you want to validate one element by changing the value of another elemen
 
 If your validation function depends on multiple values / multiple fields you can configure validation for one element and revalidate it in the change event of another element.
 
-####Demo
+#### Demo
 In the demo you get a validation message by selecting too many entries for the same day.
 The validation function depends on the given day **and** the selected absence type.
 * Having the same day two times with the absence type `1 Day Holiday` is invalid.
@@ -14,12 +14,12 @@ Validation is executed when changing text **or** absence type.
 
 You can find a [Plunker Demo here](http://plnkr.co/o1fftbnmRfjScEDmi7ZH?p=preview)
 
-####Requirements
+#### Requirements
 * Validation is created via Directive
 
-####Code Sample
+#### Code Sample
 This only work with Directives for now.
-#####HTML
+##### HTML
 HTML Code
 ```html
 <input type="text" name="absence_day" ng-model="absence.day"
@@ -43,6 +43,6 @@ function revalidate(elementName) {
 }
 ```
 
-####Revalidate
-#####Trigger event
+#### Revalidate
+##### Trigger event
 You can trigger the validation of an element by calling `$scope.$broadcast('angularValidation.revalidate', ELEMENTNAME);` and giving the name of the element to revalidate as the second parameter.
