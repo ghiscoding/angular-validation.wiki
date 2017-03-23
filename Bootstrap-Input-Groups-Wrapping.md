@@ -1,9 +1,9 @@
-####DisplayErrorTo
+#### DisplayErrorTo
 Well let's face it, having the `<span>` for error display right after the element to be validated is not always ideal and I encounter the problem myself when using Bootstrap on inputs with `input-group`, it had so much wrapping around the input that the next available element might not be the one we want. In these special occasions, we will add a `<span>` or a `<div>` for displaying the possible error and give the this element an `id="someId"` or a `class="className"` and then reference it inside our input. We could actually move the error element anywhere we want with this method, just don't forget to name it with an `id` or a `className` and call the `validation-error-to` attribute. This attribute could be called in 3 different ways: with `'.'` (element error className) or with/without `'#'` (element error id) We could even do a validation summary with this...just saying hehe.
 
 > Use `$scope.$validationOptions = { hideErrorUnderInputs: true };` to hide original error message.
 
-######Directive
+###### Directive
 ```html
 <div class="form-group" ng-hide="trsn.isDividend">
     <label for="input1">Search Input with BS input-groups</label>
