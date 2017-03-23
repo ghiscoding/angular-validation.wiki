@@ -42,7 +42,7 @@ myApp.controller('Ctrl', ['ValidationService', function (ValidationService) {
 ```
 
 #### Validation
-##### 2 available attribute
+##### 2 available attributes
 * `valid-array-require-how-many="one"`, this is the Default and is not required to be type. 
 * `valid-array-require-how-many="all"` 
 
