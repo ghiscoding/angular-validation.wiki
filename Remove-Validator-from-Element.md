@@ -23,7 +23,7 @@ possibly make a remove function inside your controller
   };
 ```
 -------------------------------
-####Directive
+#### Directive
 ```html
 <!-- a simple input that we want to remove a validator -->
 <form name="form1"
@@ -38,7 +38,7 @@ myApp.controller('CtrlDirective', function($scope, ValidationService) {
 });
 ```
 
-####Service
+#### Service
 Almost identical, except that you probably already have a reference to your `ValidationService` object.
 ```javascript
 // inject the ValidationService inside your Controller
