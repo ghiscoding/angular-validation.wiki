@@ -3,8 +3,8 @@ Since version `1.3.35`
 With Angular-Validation you can also use Custom Regular Expression Patterns, there is no limitation on the Validator itself and you can even use the pipe `" | "` inside the regular expression without being scared of interfering with the other validation filters. The only thing required, is to prefix the Validator with `pattern=` and then add your regular expression pattern and finally at the end use the `:alt=` to provide an [Alternate Text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators) for showing your custom error message. 
 
 There is also no need to escape anything, just use regular expression and you're good to go. So in resume, the syntax would look like this `pattern=/.../:alt=Your error message`
-###Examples
-######Directive
+### Examples
+###### Directive
 ```html
 <!-- let's define a quick pattern for testing date code (YYWW) -->
 <input type="text" name="datecode" 
@@ -18,7 +18,7 @@ There is also no need to escape anything, just use regular expression and you're
 <input type="text" name="fullname"
     validation="alpha_dash_spaces|pattern=/(\w+)\s(\w+)/:alt=Provide your full name|required" />
 ```
-######Service
+###### Service
 Same thing but your validator rules are defined in the controller
 ```javascript
 // inject the ValidationService inside your Controller
@@ -40,7 +40,7 @@ myApp.controller('Ctrl', function ($scope, ValidationService) {
 });
 ```
 
-###Test your Pattern before adding it to Angular-Validation
+### Test your Pattern before adding it to Angular-Validation
 Make sure they work before adding them as a validation
 ```javascript
 // pattern accepting 2 words separated by a space (example a person full name)
@@ -56,7 +56,7 @@ Alright we tested it, let's use it
     validation="pattern=/(\w+)\s(\w+)/:alt=You must provide your full name|required" />
 ```
 
-###Error Message displaying
+### Error Message displaying
 In the introduction, I told you to use the `:alt` for providing the error message, but in reality there is actually 2 ways of providing the message. The [Alternate Text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators) with `:alt` is the preferred and most common option (which is why I mentioned it in the introduction). The second option is through generic locale error message. 
 
 1. **Alternate Text** (*preferred option*)
@@ -85,7 +85,7 @@ myApp.controller('Ctrl', function ($scope) {
     });
     ```
 
-   ######Service
+   ###### Service
    As for the Service, we could write it on 1 line of code. 
    ```javascript
     // inject the ValidationService inside your Controller
@@ -98,10 +98,10 @@ myApp.controller('Ctrl', function ($scope) {
 
 As you can see, using the option(2) is not as easy as the option(1), but it's still an option. It could be useful in some cases, for example, I use it myself in my [Live Plunker Demo](http://plnkr.co/jADq7H) on the `input4` of both the Directive and Service. The reason being that I want a fixed and generic message for my Protractor tests. 
 
-###Important Notice (on previous implementation)
-######regex: ... :regex is Deprecated
+### Important Notice (on previous implementation)
+###### regex: ... :regex is Deprecated
 [Previous (regex) implementation](/ghiscoding/angular-validation/wiki/Regular-Expressions-(Regex)) of `regex: ... :regex` has been deprecated but is still part of Angular-Validation, so don't be afraid as it won't break your code, even if you keep the old implementation (both implementations old/new works).
-######Why?
+###### Why?
 The usage of it was different and was requesting a few things: required to escape everything, required providing an error message directly inside the validator and finally was not close enough (to my taste) to regular expression. Since I also created the `:alt=` ([alternate text](/ghiscoding/angular-validation/wiki/Alternate-Text-on-Validators)) later in the development of the library, it also make sense to use it, so that it follows a much more concise standard.
-######Suggestion
+###### Suggestion
 So I strongly suggest you to update your code and use the new `pattern=` validator, you will gain in term of how easy it is to add custom regular expression... but don't being afraid break changes, your code does still works with the old implementation. It's just a suggestion ;)
