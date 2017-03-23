@@ -33,7 +33,7 @@ Well let's face it, having the `<span>` for error display right after the elemen
 <span class="validation-input1 validation text-danger"></span>
 ```
 
-######Service
+###### Service
 ```javascript
 // inject the ValidationService inside your Controller
 myApp.controller('Ctrl', function ($scope, ValidationService) {
