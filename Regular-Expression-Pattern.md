@@ -71,30 +71,32 @@ In the introduction, I told you to use the `:alt` for providing the error messag
    Similar to all the other Validators, it uses a generic locale translation (coming from the Angular-Translate locales translation JSON files) for displaying the error message. Generic because it's a default message, which is `Must be following this format: {{ yourFormat }}`, but to use it is a little harder, you need to provide an extra variable to pass the format and it's different in both the Directive and Service. The funny thing is that we still need the `alt:` to use it anyway. See the example below:
    ######Directive
    The directive needs to add an extra variable, in our case named `translationData`, passed as an argument to the `translate` function. And then you need to fill that variable inside your Controller. For example:
-   ```html
+
+```html
 <!-- Example of a MAC address -->
 <!-- let's define a quick pattern for testing date code (YYWW) -->
 <input type="text" name="mac" 
    validation="pattern=/^[0-9A-F]{12}$/:alt={{ 'INVALID_PATTERN_DATA' | translate:translationData }}|required"
-   ```
-   ```javascript
+```
+```javascript
 myApp.controller('Ctrl', function ($scope) {
         // if we want to use the invalid_pattern_data locale translation as an alternateText (:alt=)
         // then we need to supply an extra 'data' variable (as defined in the JSON locale) of what we expect the search pattern on our input4
         $scope.translationData = { data: 'Hexadecimal' };
     });
-    ```
+```
 
-   ###### Service
-   As for the Service, we could write it on 1 line of code. 
-   ```javascript
+###### Service
+As for the Service, we could write it on 1 line of code. 
+
+```javascript
     // inject the ValidationService inside your Controller
     myApp.controller('Ctrl', function ($scope, ValidationService) {
         // start by creating the service
         var myValidation = new ValidationService();
         myValidation.addValidator('mac', 'pattern=/^[0-9A-F]{12}$/:alt=' + $translate.instant('INVALID_PATTERN_DATA', { data: 'Hexadecimal' }) + '|required');
     });
-    ```
+```
 
 As you can see, using the option(2) is not as easy as the option(1), but it's still an option. It could be useful in some cases, for example, I use it myself in my [Live Plunker Demo](http://plnkr.co/jADq7H) on the `input4` of both the Directive and Service. The reason being that I want a fixed and generic message for my Protractor tests. 
 
