@@ -4,7 +4,7 @@ The Angular-Validation concept was first introduced with the use `ngDisabled` on
 
 **Note** Since version `1.5.17`, you can now call a validation silently with 2nd argument set to `true` `checkFormValidity(myForm, true)`. This is convenient if we want to trigger a form validation without displaying the errors right away. However please note that the `validationSummary`, if used, will still be shown at all time, unless you customize it's behavior by using `ngShow`.
 
-####Directive/Service
+#### Directive/Service
 ```html
 <!-- Option #1 - click on submit button will call a function -->
 <button type="submit" ng-click="submitForm()" ng-click="">Save</button>
@@ -42,7 +42,7 @@ myApp.controller('Ctrl', function ($scope, ValidationService) {
 });
 ```
 
-####Using the ControllerAs syntax
+#### Using the ControllerAs syntax
 ```javascript
 // inject the ValidationService inside your Controller
 myApp.controller('Ctrl', function ($scope, ValidationService) {
