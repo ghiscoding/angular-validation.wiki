@@ -10,7 +10,7 @@ The answer is yes but no. The validation when it runs is indeed super fast but t
 
 Internally the `validation-callback` is connected to a promise, it basically resolves whenever the validation is finished. 
 
-####Directive
+#### Directive
 ```html
 <!-- defining the callback function call by using `validation-callback` -->
 <input type="text" class="form-control"
@@ -20,7 +20,7 @@ Internally the `validation-callback` is connected to a promise, it basically res
             validation-callback="vm.myCallbackFunction()" />
 ```
 
-#####Callback
+##### Callback
 ```javascript
 myApp.controller('ctrlDirective', [function () {
  var vm = this;
