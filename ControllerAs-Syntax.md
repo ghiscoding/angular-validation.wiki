@@ -4,7 +4,7 @@ The library now also support the `ControllerAs` syntax, so there is no need to s
 
 From the [Live Plunker Demo](http://plnkr.co/jADq7H) you can see the `ControllerAs` in action on the `2 Forms` page (just click on the type "2 Forms")
 
-####Directive/Service
+#### Directive/Service
 ```javascript
 // inject the ValidationService inside your Controller
 myApp.controller('Ctrl', function ($scope, ValidationService) {
@@ -26,7 +26,7 @@ myApp.controller('Ctrl', function ($scope, ValidationService) {
 });
 ```
 
-####This would FAIL
+#### This would FAIL
 The following code would **fail** because the Directive already processed the validation before reaching your function and getting the controllerAs is already too late.
 ```javascript
 // inject the ValidationService inside your Controller
