@@ -1,12 +1,12 @@
 P.S. For real live sample, see the [live Plunker demo](http://plnkr.co/jADq7H) or download the Github project and run the `index.html` (on the exception of Chrome who doesn't want to run http outside of webserver) while the actual forms are inside the `\templates\` folder for a better code separation.
 
-###Demo
+### Demo
 You can find a [Plunker Demo here](http://plnkr.co/jADq7H?p)
 
-###Requirements
+### Requirements
 Angular-Validation requires the element which will use validation to have an html `name=""` attribute, so that in the background it can use this name to create and show an error into a `<span>` which will directly follow your form input. For example: `<input name="input1" ng-model="input1" validation="required" />`.
 
-####Service (ngController)
+#### Service (ngController)
 ```javascript
 // inject the ValidationService inside your Controller
 myApp.controller('Ctrl', function ($scope, ValidationService) {
@@ -44,18 +44,18 @@ myApp.controller('Ctrl', function ($scope, ValidationService) {
 });
 ```
 
-###ControllerAs syntax
+### ControllerAs syntax
 You might be interested in the `ControllerAs` syntax, for more details just go on the page
 [Wiki - ControllerAs syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
-###Display only last error message on each element
+### Display only last error message on each element
 You might find that there is too many error messages showing on your elements, you could optionally only display the last error message with the following: 
 ```javascript
 // simply specify it inside your setGlobalOptions
 myValidation.setGlobalOptions({ scope: $scope, displayOnlyLastErrorMsg: false })
 ```
 
-###What if the default behavior of error element displaying (by Angular-Validation) does not fit your needs?
+### What if the default behavior of error element displaying (by Angular-Validation) does not fit your needs?
 In some cases the default behavior (by Angular-Validation) of creating a `<span>` for error display right after our element to validate, does not always work. Some examples are:
 * Using Bootstrap and `input-group` 
 * We don't want our error right after our element, we want it elsewhere
