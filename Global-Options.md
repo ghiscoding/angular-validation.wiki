@@ -2,7 +2,7 @@ To change default options globally, you can use the `$scope.$validationOptions`.
 
 For more details about the `ControllerAs` option, please refer to the [Wiki - ControllerAs Syntax](/ghiscoding/angular-validation/wiki/ControllerAs-Syntax)
 
-####Available Global Options
+#### Available Global Options
 ```javascript
 // use the ControllerAs syntax
 controllerAs: vm,
@@ -42,8 +42,8 @@ resetGlobalOptionsOnRouteChange: true,
 // could be useful on `custom` or `remote` Validators.
 validateOnEmpty: false
 ```
-####Examples
-######Directive/Service
+#### Examples
+###### Directive/Service
 ```javascript
 myApp.controller('Ctrl', function ($scope) {
   $scope.$validationOptions = { debounce: 1500, /* etc... */ }; 
@@ -54,7 +54,7 @@ myApp.controller('Ctrl', function ($scope) {
 
 All of these options can also be defined using the Service. 
 
-######Service
+###### Service
 ```javascript
 // inject the ValidationService inside your Controller
 myApp.controller('Ctrl', function ($scope, ValidationService) {
