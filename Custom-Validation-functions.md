@@ -6,13 +6,13 @@ If you want to create a custom function with `Promise` then you should probably 
 
 A good example of a custom validation could be IBAN validation through an external library like [Github - arhs/iban.js](https://github.com/arhs/iban.js). This IBAN check was also added to the demo.
 
-####Demo
+#### Demo
 You can find a [Plunker Demo here](http://plnkr.co/GrZeyD)
 
-####Note
+#### Note
 Please note that the function could be called with or without the parentheses `()`. Meaning this `validation="custom:myFunction"` is equal to this `validation="custom:myFunction()"`
 
-####Defining your Custom Validation function
+#### Defining your Custom Validation function
 Please note that there is 2 ways of defining a custom error message that will be displayed if an error occur.
 
 1. Use the `:alt=` (alternate text) message through the validator, example: `validation="custom:myValidation:alt=Custom error"`
@@ -43,7 +43,7 @@ vm.myIbanCheck = function(inputModel) {
 }
 ```
 
-####Directive
+#### Directive
 ```html
 <!-- defining the remote function call by using `custom:` -->
 <input type="text" class="form-control"
