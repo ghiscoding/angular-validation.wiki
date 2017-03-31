@@ -73,7 +73,7 @@ vm.tags1 = [
 ```
 
 ##### What if I want to validate all the list?
-In some cases, we might want to validate **all** of the values from the list. A better example would be an input that accept only tags which start by the word 'Tag' and are followed by a number 0-9, anything else should be invalid. So the example would be:
+In some cases, we might want to validate **all** of the values from the list. A better example would be an input that accept only tags which start by the prefix 'Tag' and are followed by a number 0-9, anything else should be invalid. So the validation to define would be:
 ```html
 <tags-input name="input2"
             ng-model="vm.tags2"
