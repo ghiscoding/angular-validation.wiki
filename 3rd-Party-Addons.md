@@ -43,7 +43,7 @@ myApp.controller('Ctrl', ['ValidationService', function (ValidationService) {
 
 #### Validation
 ##### 2 available attributes
-* `valid-array-require-how-many="one"`, this is the Default and is not required to be type. 
+* `valid-array-require-how-many="one"`, this is the `default` entered 
 * `valid-array-require-how-many="all"` 
 
 You can use any validators that you which, it should all work the same. What you will probably use the most are `in_list:...` as it convenient for dropdown multiselect list. But what you need to know is that by default, the complete input becomes valid as soon as you have 1 valid value. It's probably confuses you, so let's code some examples.
