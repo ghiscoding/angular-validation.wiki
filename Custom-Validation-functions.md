@@ -77,7 +77,7 @@ vm.myIbanCheck = function(inputModel) {
 
 ```
 
-####Service
+#### Service
 Same thing, except that your validator rules are defined in the controller
 ```javascript
 // inject the ValidationService inside your Controller
