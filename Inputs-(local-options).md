@@ -130,8 +130,9 @@ myApp.controller('CtrlService', function ($scope, ValidationService) {
 
 <a name="validate-on-empty"></a>
 #### Validate-On-Empty
-Sometime we don't want the field to always be `required` but we still want the field to validated (mostly useful for `custom` and `remote` validators). You can define it as an attribute on your input or via a Global Option.
+Sometime we don't want the field to always be `required` but we still want the field to be validated (mostly useful for `custom` and `remote` validators). You can define it as an attribute on your input or via a Global Option.
 Don't forget to pass "true" or "false" to the attribute
+
 ###### Directive
 ```html
 <input name="input1"
