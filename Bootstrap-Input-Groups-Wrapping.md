@@ -19,17 +19,17 @@ Well let's face it, having the `<span>` for error display right after the elemen
 
 <!-- 3 ways of writting it, 2 ways for ID, 1 way for className -->
 <!-- with an ID -->
-<input name="input1" validation="validator1" validation-error-to="myErrorId" />
-<input name="input1" validation="validator1" validation-error-to="#myErrorId" />
+<input name="input1" validation="required" validation-error-to="myErrorId" />
+<input name="input1" validation="required" validation-error-to="#myErrorId" />
 <span id="myErrorId" class="validation text-danger"></span>
 
 <!-- or with a className -->
-<input name="input1" validation="validator1" validation-error-to=".errorClassName" />
+<input name="input1" validation="required" validation-error-to=".errorClassName" />
 <span class="errorClassName validation text-danger"></span>
 
 <!-- or even better, since this directive use a pattern of className named as "validation-yourInputName" -->
 <!-- you could create only the `<span>` and ommit/skip the `validation-error-to=""` attribute within the input -->
-<input name="input1" validation="validator1" />
+<input name="input1" validation="required" />
 <span class="validation-input1 validation text-danger"></span>
 ```
 
