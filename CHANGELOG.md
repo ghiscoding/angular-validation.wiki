@@ -1,3 +1,4 @@
+* [1.5.24](https://github.com/ghiscoding/angular-validation/commit/2da692349ffaffca5b66ef7708659f281aa47741) `2017-09-01` Fix [#160](https://github.com/ghiscoding/angular-validation/issues/160), validate on empty not working in angular-service 
 * [1.5.23](https://github.com/ghiscoding/angular-validation/commit/c7114fc6acfb606eb4049843afbda14ddf95b18b) `2017-08-17` Merged PR [#162](https://github.com/ghiscoding/angular-validation/pull/162) and [#163](https://github.com/ghiscoding/angular-validation/pull/163)
 * [1.5.22](https://github.com/ghiscoding/angular-validation/pull/157) `2017-06-07` Merged PR [#157](https://github.com/ghiscoding/angular-validation/pull/157) to add Simplified Chinese locale.
 * [1.5.21](https://github.com/ghiscoding/angular-validation/commit/25993a6a3cd44a68b0bd5e93ccfd8adf21409ad6) `2017-05-14` Fix [#151](https://github.com/ghiscoding/angular-validation/issues/151) validation rule "different" disables rule "required".
