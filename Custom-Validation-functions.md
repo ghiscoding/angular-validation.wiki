@@ -28,7 +28,7 @@ vm.myCustomValidation1 = function() {
       isValid = true;
     }
 
-    // you can return a boolean for isValid or an objec (see the next function)
+    // you can return a boolean for isValid or an object (see the next function)
     // for this to work, you NEED to use the :alt= inside your validator
     return isValid;
 
