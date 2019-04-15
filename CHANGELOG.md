@@ -1,3 +1,4 @@
+* [1.5.27](https://github.com/ghiscoding/angular-validation/commit/a34dc1874d7ad88235d8aee607a4f810d5760d49) `2019-04-14` Merged PR #182 to fix Radio button required field validation not working, closes #181
 * [1.5.26](https://github.com/ghiscoding/angular-validation/pull/178/files) `2018-11-13` Merged PR [#178](https://github.com/ghiscoding/angular-validation/pull/178/files) to fix [#177](https://github.com/ghiscoding/angular-validation/issues/177) revalidateAndAttachOnBlur method to handle zeroes appropriately
 * [1.5.25](https://github.com/ghiscoding/angular-validation/commit/8c0cc9efda4051af61df5edef2585947184ec50a) `2018-10-29` add Chinese locale translation "cn.json"
 * [1.5.24](https://github.com/ghiscoding/angular-validation/commit/2da692349ffaffca5b66ef7708659f281aa47741) `2017-09-01` Fix [#160](https://github.com/ghiscoding/angular-validation/issues/160), validate on empty not working in angular-service 
